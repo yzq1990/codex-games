@@ -1,0 +1,11 @@
+tasks 84 Counter({'done': 68, 'blocked': 10, 'proposed': 6})
+plan []
+registered 84 all checks mapped
+tests/agent-routing.py {'QA-ARCHITECTURE': ['done', 'architecture']}
+tests/architecture.mjs {'QA-ARCHITECTURE': ['done', 'architecture']}
+tests/suites.mjs {'QA-ARCHITECTURE': ['done', 'architecture']}
+QA-ARCHITECTURE done ['reports/agents/architecture.log']
+QA-COMPAT blocked ['reports/agents/compat.log']
+QA-CURRENT done ['reports/agents/current.log']
+QA-LEGACY blocked []
+all 84 unavailable for real dispatch

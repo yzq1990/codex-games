@@ -1,0 +1,27 @@
+{
+  "id": "S1-02",
+  "status": "done",
+  "owner": "world",
+  "goal": "定义三岛、地面、洞穴和通道图",
+  "depends_on": [],
+  "read": [
+    "docs/GDD.md",
+    "docs/ARCHITECTURE.md",
+    "contracts"
+  ],
+  "write": [
+    "data/layers"
+  ],
+  "acceptance": [
+    "所有锚点有效",
+    "从起点可达三层并返回"
+  ],
+  "check": "s1-02",
+  "evidence": [
+    "2026-12-17 node --test tests/s1-02.mjs · 锚点与三层有向往返 2 项通过（假设层内互通） · reports/batch1/tests.txt",
+    "2026-12-17 扩图后 node --test tests/s1-02.mjs 3 项通过，含岛间距、锚点边距。见 reports/expanded/tests.txt",
+    "2026-12-17 node --test tests/s1-0[25].mjs 9 项通过，三层扩图、失败回滚、重复触发、取消、模拟十轮往返见 reports/journey/regions.txt",
+    "2026-12-18 三岛共线与锚点检查通过，见 reports/straight/checks.txt",
+    "2026-12-18 node --test tests/s1-02.mjs 十倍名义面积、244 米岛间距及锚点可达性通过，见 reports/tenfold/checks.txt"
+  ]
+}

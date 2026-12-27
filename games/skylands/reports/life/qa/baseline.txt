@@ -1,0 +1,247 @@
+node:internal/modules/esm/resolve:272
+    throw new ERR_MODULE_NOT_FOUND(
+          ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/src/systems/life.ts' imported from /Users/yu/code/vibe-coding/codex-gen-games/games/skylands/tests/life-01.mjs
+    at finalizeResolution (node:internal/modules/esm/resolve:272:11)
+    at moduleResolve (node:internal/modules/esm/resolve:879:10)
+    at defaultResolve (node:internal/modules/esm/resolve:1006:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:705:20)
+    at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:725:38)
+    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:763:56)
+    at #resolve (node:internal/modules/esm/loader:687:17)
+    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:607:35)
+    at ModuleJob.syncLink (node:internal/modules/esm/module_job:276:33)
+    at ModuleJob.link (node:internal/modules/esm/module_job:381:17) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///Users/yu/code/vibe-coding/codex-gen-games/games/skylands/src/systems/life.ts'
+}
+
+Node.js v24.24.0
+✖ tests/life-01.mjs (20.923958ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 23.663084
+
+✖ failing tests:
+
+test at tests/life-01.mjs:1:1
+✖ tests/life-01.mjs (20.923958ms)
+  'test failed'
+✔ 空槽从溪水村起步，旧版首槽锚点和所得保留，三个存档相互独立 (0.964542ms)
+✔ 村道两旁布置可收获菜畦与县集摊位，主路不被碰撞体截断 (2.11975ms)
+✖ 浏览器标题和开场界面明确《山河行》，不以悬案或修行为主题 (1.429375ms)
+✔ 舆图允许地点追踪，不显示或处理瞬移入口 (0.209208ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 3
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 62.50875
+
+✖ failing tests:
+
+test at tests/life-town.mjs:6:1
+✖ 浏览器标题和开场界面明确《山河行》，不以悬案或修行为主题 (1.429375ms)
+  AssertionError [ERR_ASSERTION]: The input was expected to not match the regular expression /驿路疑云|三界初醒|修仙|灵石|抽卡/. Input:
+  
+  "import { createPanorama } from '../art/panorama.ts'\n" +
+    "import { profile } from '../save/profiles.ts'\n" +
+    "import { MAX_SAVE_CHARS, parseSave } from '../save/index.ts'\n" +
+    "import type { LoadResult } from '../../contracts/save.ts'\n" +
+    "import { options, preferredSlot, selectSlot, confirmAction, sheet, showSettings } from './settings.ts'\n" +
+    "import { names } from './map.ts'\n" +
+    '\n' +
+    'function slotSummary(file: LoadResult) {\n' +
+    "  if (file.status !== 'ok') return {\n" +
+    "    unavailable: '存储不可用，当前进度无法保存', unsupported: '需要更新版本的游戏',\n" +
+    "    empty: '尚未启程', invalid: '记录损坏，已保留原文件',\n" +
+    '  }[file.status]\n' +
+    '  const { safeAnchor, events, played, savedAt } = file.data\n' +
+    "  const elapsed = played === undefined ? '' : Math.floor(played / 60) + ' 分钟'\n" +
+    "  const date = savedAt ? new Date(savedAt).toLocaleString('zh-CN',{year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}) : ''\n" +
+    "  const realm = events?.includes('seal') ? '义士' : '乡民'\n" +
+    "  return [names[safeAnchor.layer],realm,elapsed,date].filter(Boolean).join('　·　')\n" +
+    '}\n' +
+    '\n' +
+    'function play(slot:number) {\n' +
+    '  selectSlot(slot)\n' +
+    "  location.assign('?trial&slot='+slot)\n" +
+    '}\n' +
+    '\n' +
+    'async function exportFile(text:string, slot:number) {\n' +
+    '  if (window.skylandsDesktop) return window.skylandsDesktop.exportSave(text)\n' +
+    "  const anchor = document.createElement('a')\n" +
+    "  anchor.href = URL.createObjectURL(new Blob([text],{type:'application/json'}))\n" +
+    "  anchor.download = 'Skylands-'+slot+'.json'\n" +
+    '  anchor.click()\n' +
+    '  setTimeout(()=>URL.revokeObjectURL(anchor.href),10000)\n' +
+    '  return true\n' +
+    '}\n' +
+    '\n' +
+    'function showProfiles(refresh:()=>void) {\n' +
+    '  const dialog = sheet(\'profiles\',\'旅程存档\',\'本机记录\',`<div class="files"></div>\n' +
+    '    <p>每个档位保留上一次保存的记录。重开前可导出存档，返回游戏时从最近的安全点继续。</p>`)\n' +
+    "  const files = dialog.querySelector<HTMLElement>('.files')!\n" +
+    "  const note = dialog.querySelector('output')!\n" +
+    '  function render() {\n' +
+    '    files.replaceChildren()\n' +
+    '    for (const slot of [1,2,3]) {\n' +
+    '      const entry = profile(slot)\n' +
+    '      const current = entry.load()\n' +
+    '      const backup = entry.backup()\n' +
+    "      const ready = current.status==='ok'\n" +
+    "      const empty = current.status==='empty'\n" +
+    "      const unlocked = (ready || empty) && backup.status !== 'unsupported'\n" +
+    "      const row = document.createElement('section')\n" +
+    '      row.dataset.slot=String(slot)\n' +
+    "      row.innerHTML=`<div><b>卷 ${['一','二','三'][slot-1]}</b>\n" +
+    '        <span>${slotSummary(current)}</span></div><div class="sheet-actions"></div>`\n' +
+    "      const bar=row.querySelector<HTMLElement>('.sheet-actions')!\n" +
+    '      function add(name:string,action:string,run:()=>void) {\n' +
+    "        const btn=document.createElement('button')\n" +
+    '        btn.textContent=name\n' +
+    '        btn.dataset.profile=action\n' +
+    '        btn.onclick=run\n' +
+    '        bar.append(btn)\n' +
+    '      }\n' +
+    '      function finish(ok:boolean,text:string) {\n' +
+    '        if(!dialog.open) return\n' +
+    "        note.textContent=ok ? text : '未能更新存档。请检查存储空间，关闭其他游戏窗口后重试。'\n" +
+    '        refresh()\n' +
+    '        render()\n' +
+    '      }\n' +
+    "      if(unlocked) add(ready?'继续':'开始','play',()=>play(slot))\n" +
+    "      if(ready) add('导出','export',async()=>{\n" +
+    '        const payload=entry.exportText()\n' +
+    '        try {\n' +
+    '          const done = payload && await exportFile(payload,slot)\n' +
+    "          note.textContent=done?'已导出本机存档。':'未导出文件。'\n" +
+    "        } catch { note.textContent='未能导出文件。' }\n" +
+    '      })\n' +
+    "      if(unlocked) add('导入','import',()=>{\n" +
+    "        const picker = document.createElement('input')\n" +
+    "        picker.type='file'\n" +
+    "        picker.accept='.json,application/json'\n" +
+    '        picker.onchange=async()=>{\n' +
+    '          const file=picker.files?.[0]\n' +
+    '          if (!file) return\n' +
+    '          try {\n' +
+    '            if (file.size>MAX_SAVE_CHARS*4) throw Error()\n' +
+    '            const text=await file.text()\n' +
+    '            const parsed=parseSave(text)\n' +
+    "            if(parsed.status!=='ok') throw Error()\n" +
+    '            if(!dialog.open) return\n' +
+    "            confirmAction('导入存档',`确认将记录导入第 ${slot} 卷？${ready?'现有进度会移入备份。':''}　${slotSummary(parsed)}`,'确认导入',()=>finish(entry.importText(text),'已导入。'))\n" +
+    "          } catch {note.textContent='无法读取此文件，请选择兼容的山河行 JSON 存档。'}\n" +
+    '        }\n' +
+    '        picker.click()\n' +
+    '      })\n' +
+    "      if(backup.status==='ok' && current.status!=='unsupported' && current.status!=='unavailable')\n" +
+    "        add('恢复备份','restore',()=>confirmAction('恢复上次记录',`第 ${slot} 卷将恢复到上次存档。　${slotSummary(backup)}`,'恢复',()=>finish(entry.restore(),'已恢复上次存档。')))\n" +
+    "      if(ready && unlocked) add('重开','restart',()=>confirmAction('重新启程',`第 ${slot} 卷的当前记录将移入备份。开始新旅程后，后续保存会替换这个备份。其他卷保持原样。`,'确认重开',()=>finish(entry.restart(),'当前卷已重置，选择开始即可启程。')))\n" +
+    "      if(backup.status==='unsupported') {\n" +
+    "        const warning=document.createElement('span')\n" +
+    "        warning.textContent='备份版本较新，已暂停写入。'\n" +
+    '        row.append(warning)\n' +
+    '      }\n' +
+    '      files.append(row)\n' +
+    '    }\n' +
+    '  }\n' +
+    '  render()\n' +
+    '}\n' +
+    '\n' +
+    'function credits() {\n' +
+    "  sheet('credits','制作与鸣谢','山河行　/　驿路疑云',\n" +
+    '    `<div class="credits"><p>给每一位在驿路上停下来，听过市声的旅人。</p>\n' +
+    '    <h3>山河与声音</h3><p>体素建筑、人物和草木由 Blender 建模，光影与山雾实时绘制。六首五声音阶乐曲随旅程变换。</p>\n' +
+    '    <h3>制作工具</h3><p>Three.js · Rapier · Web Audio · TypeScript · Vite · Electron</p>\n' +
+    '    <p>题字采用 Ma Shan Zheng，遵循 SIL Open Font License 1.1。桌面版随附第三方许可。游戏制作使用了生成式 AI 辅助创作，全程可离线游玩。</p>\n' +
+    '    <p>游戏保存在本机。卸载或换设备前，请在「旅程存档」中导出记录。</p></div>`)\n' +
+    '}\n' +
+    '\n' +
+    'export function showTitle() {\n' +
+    "  const root = document.querySelector('main')!\n" +
+    '  root.innerHTML = `<section id="title-screen">\n' +
+    '    <div class="panorama" aria-hidden="true"></div><div class="vignette"></div>\n' +
+    '    <div class="title-column">\n' +
+    '      <div class="wordmark">\n' +
+    '        <div class="lettering">SHAN HE XING</div>\n' +
+    '        <h1>山河行</h1>\n' +
+    '        <div class="subtitle"><i></i>驿路疑云<i></i></div>\n' +
+    '      </div>\n' +
+    '      <div class="title-menu">\n' +
+    '        <button data-menu="play"></button>\n' +
+    '        <button data-menu="slots">旅程存档</button>\n' +
+    '        <button data-menu="atlas">山河图</button>\n' +
+    '        <button data-menu="settings">游戏设置</button>\n' +
+    '        <button data-menu="credits">制作与鸣谢</button>\n' +
+    '        ${window.skylandsDesktop?\'<button data-menu="quit">退出游戏</button>\':\'\'}\n' +
+    '      </div>\n' +
+    '    </div>\n' +
+    '    <div class="title-foot"><span>↑ ↓ 选择　　Enter 确认</span><span>v1.0.0-rc.1</span></div>\n' +
+    '  </section>`\n' +
+    "  const start=root.querySelector<HTMLButtonElement>('[data-menu=play]')!\n" +
+    "  const buttons = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-menu]'))\n" +
+    '  let slot = preferredSlot()\n' +
+    '  function refresh() {\n' +
+    '    slot=preferredSlot()\n' +
+    '    const current=profile(slot).load()\n' +
+    "    const ready=current.status==='ok'\n" +
+    "    const blocked=current.status==='invalid'||current.status==='unsupported'\n" +
+    "    start.innerHTML=`<b>${ready?'继续旅程':blocked?'检查存档':'开始旅程'}</b>${ready?`<span>卷${['一','二','三'][slot-1]}　·　${names[current.data.safeAnchor.layer]}</span>`:''}`\n" +
+    '  }\n' +
+    '  refresh()\n' +
+    '  start.focus({preventScroll:true})\n' +
+    "  window.addEventListener('storage',refresh)\n" +
+    "  window.addEventListener('pageshow',refresh)\n" +
+    '  root.onclick=e=>{\n' +
+    "    const btn = (e.target as Element).closest<HTMLButtonElement>('button')\n" +
+    '    switch (btn?.dataset.menu) {\n' +
+    "      case 'play': {\n" +
+    '        const state=profile(slot).load()\n' +
+    "        if(state.status==='unsupported'||state.status==='invalid') showProfiles(refresh)\n" +
+    "        else if(state.status==='unavailable') confirmAction('存储不可用','本次游玩无法保存进度，是否继续？','继续',()=>play(slot))\n" +
+    '        else play(slot)\n' +
+    '        break\n' +
+    '      }\n' +
+    "      case 'slots': showProfiles(refresh); break\n" +
+    "      case 'settings': showSettings(); break\n" +
+    "      case 'atlas': location.assign('?atlas&slot='+slot); break\n" +
+    "      case 'credits': credits(); break\n" +
+    "      case 'quit': window.skylandsDesktop?.quit()\n" +
+    '    }\n' +
+    '  }\n' +
+    "  window.addEventListener('keydown',e=>{\n" +
+    "    if(document.querySelector('dialog[open]') || e.ctrlKey || e.metaKey || e.altKey) return\n" +
+    "    const delta=e.code==='ArrowDown'||e.code==='KeyS'?1:e.code==='ArrowUp'||e.code==='KeyW'?-1:0\n" +
+    '    if(delta) {\n' +
+    '      e.preventDefault()\n' +
+    '      const index=buttons.indexOf(document.activeElement as HTMLButtonElement)\n' +
+    '      buttons[(index+delta+buttons.length)%buttons.length].focus()\n' +
+    "    } else if(e.code==='Enter' && !buttons.includes(document.activeElement as HTMLButtonElement)) start.click()\n" +
+    '  })\n' +
+    "  const pano = createPanorama(root.querySelector<HTMLElement>('.panorama')!,options.reduced)\n" +
+    "  window.addEventListener('skylands-options',()=>pano.setReduced(options.reduced))\n" +
+    "  window.addEventListener('pagehide',e=>{ if(!e.persisted) pano.dispose() })\n" +
+    '}\n'
+  
+      at TestContext.<anonymous> (file:///Users/yu/code/vibe-coding/codex-gen-games/games/skylands/tests/life-town.mjs:10:12)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.start (node:internal/test_runner/test:1292:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'import { createPanorama } from \'../art/panorama.ts\'\nimport { profile } from \'../save/profiles.ts\'\nimport { MAX_SAVE_CHARS, parseSave } from \'../save/index.ts\'\nimport type { LoadResult } from \'../../contracts/save.ts\'\nimport { options, preferredSlot, selectSlot, confirmAction, sheet, showSettings } from \'./settings.ts\'\nimport { names } from \'./map.ts\'\n\nfunction slotSummary(file: LoadResult) {\n  if (file.status !== \'ok\') return {\n    unavailable: \'存储不可用，当前进度无法保存\', unsupported: \'需要更新版本的游戏\',\n    empty: \'尚未启程\', invalid: \'记录损坏，已保留原文件\',\n  }[file.status]\n  const { safeAnchor, events, played, savedAt } = file.data\n  const elapsed = played === undefined ? \'\' : Math.floor(played / 60) + \' 分钟\'\n  const date = savedAt ? new Date(savedAt).toLocaleString(\'zh-CN\',{year:\'numeric\',month:\'2-digit\',day:\'2-digit\',hour:\'2-digit\',minute:\'2-digit\',hour12:false}) : \'\'\n  const realm = events?.includes(\'seal\') ? \'义士\' : \'乡民\'\n  return [names[safeAnchor.layer],realm,elapsed,date].filter(Boolean).join(\'　·　\')\n}\n\nfunction play(slot:number) {\n  selectSlot(slot)\n  location.assign(\'?trial&slot=\'+slot)\n}\n\nasync function exportFile(text:string, slot:number) {\n  if (window.skylandsDesktop) return window.skylandsDesktop.exportSave(text)\n  const anchor = document.createElement(\'a\')\n  anchor.href = URL.createObjectURL(new Blob([text],{type:\'application/json\'}))\n  anchor.download = \'Skylands-\'+slot+\'.json\'\n  anchor.click()\n  setTimeout(()=>URL.revokeObjectURL(anchor.href),10000)\n  return true\n}\n\nfunction showProfiles(refresh:()=>void) {\n  const dialog = sheet(\'profiles\',\'旅程存档\',\'本机记录\',`<div class="files"></div>\n    <p>每个档位保留上一次保存的记录。重开前可导出存档，返回游戏时从最近的安全点继续。</p>`)\n  const files = dialog.querySelector<HTMLElement>(\'.files\')!\n  const note = dialog.querySelector(\'output\')!\n  function render() {\n    files.replaceChildren()\n    for (const slot of [1,2,3]) {\n      const entry = profile(slot)\n      const current = entry.load()\n      const backup = entry.backup()\n      const ready = current.status===\'ok\'\n      const empty = current.status===\'empty\'\n      const unlocked = (ready || empty) && backup.status !== \'unsupported\'\n      const row = document.createElement(\'section\')\n      row.dataset.slot=String(slot)\n      row.innerHTML=`<div><b>卷 ${[\'一\',\'二\',\'三\'][slot-1]}</b>\n        <span>${slotSummary(current)}</span></div><div class="sheet-actions"></div>`\n      const bar=row.querySelector<HTMLElement>(\'.sheet-actions\')!\n      function add(name:string,action:string,run:()=>void) {\n        const btn=document.createElement(\'button\')\n        btn.textContent=name\n        btn.dataset.profile=action\n        btn.onclick=run\n        bar.append(btn)\n      }\n      function finish(ok:boolean,text:string) {\n        if(!dialog.open) return\n        note.textContent=ok ? text : \'未能更新存档。请检查存储空间，关闭其他游戏窗口后重试。\'\n        refresh()\n        render()\n      }\n      if(unlocked) add(ready?\'继续\':\'开始\',\'play\',()=>play(slot))\n      if(ready) add(\'导出\',\'export\',async()=>{\n        const payload=entry.exportText()\n        try {\n          const done = payload && await exportFile(payload,slot)\n          note.textContent=done?\'已导出本机存档。\':\'未导出文件。\'\n        } catch { note.textContent=\'未能导出文件。\' }\n      })\n      if(unlocked) add(\'导入\',\'import\',()=>{\n        const picker = document.createElement(\'input\')\n        picker.type=\'file\'\n        picker.accept=\'.json,application/json\'\n        picker.onchange=async()=>{\n          const file=picker.files?.[0]\n          if (!file) return\n          try {\n            if (file.size>MAX_SAVE_CHARS*4) throw Error()\n            const text=await file.text()\n            const parsed=parseSave(text)\n            if(parsed.status!==\'ok\') throw Error()\n            if(!dialog.open) return\n            confirmAction(\'导入存档\',`确认将记录导入第 ${slot} 卷？${ready?\'现有进度会移入备份。\':\'\'}　${slotSummary(parsed)}`,\'确认导入\',()=>finish(entry.importText(text),\'已导入。\'))\n          } catch {note.textContent=\'无法读取此文件，请选择兼容的山河行 JSON 存档。\'}\n        }\n        picker.click()\n      })\n      if(backup.status===\'ok\' && current.status!==\'unsupported\' && current.status!==\'unavailable\')\n        add(\'恢复备份\',\'restore\',()=>confirmAction(\'恢复上次记录\',`第 ${slot} 卷将恢复到上次存档。　${slotSummary(backup)}`,\'恢复\',()=>finish(entry.restore(),\'已恢复上次存档。\')))\n      if(ready && unlocked) add(\'重开\',\'restart\',()=>confirmAction(\'重新启程\',`第 ${slot} 卷的当前记录将移入备份。开始新旅程后，后续保存会替换这个备份。其他卷保持原样。`,\'确认重开\',()=>finish(entry.restart(),\'当前卷已重置，选择开始即可启程。\')))\n      if(backup.status===\'unsupported\') {\n        const warning=document.createElement(\'span\')\n        warning.textContent=\'备份版本较新，已暂停写入。\'\n        row.append(warning)\n      }\n      files.append(row)\n    }\n  }\n  render()\n}\n\nfunction credits() {\n  sheet(\'credits\',\'制作与鸣谢\',\'山河行　/　驿路疑云\',\n    `<div class="credits"><p>给每一位在驿路上停下来，听过市声的旅人。</p>\n    <h3>山河与声音</h3><p>体素建筑、人物和草木由 Blender 建模，光影与山雾实时绘制。六首五声音阶乐曲随旅程变换。</p>\n    <h3>制作工具</h3><p>Three.js · Rapier · Web Audio · TypeScript · Vite · Electron</p>\n    <p>题字采用 Ma Shan Zheng，遵循 SIL Open Font License 1.1。桌面版随附第三方许可。游戏制作使用了生成式 AI 辅助创作，全程可离线游玩。</p>\n    <p>游戏保存在本机。卸载或换设备前，请在「旅程存档」中导出记录。</p></div>`)\n}\n\nexport function showTitle() {\n  const root = document.querySelector(\'main\')!\n  root.innerHTML = `<section id="title-screen">\n    <div class="panorama" aria-hidden="true"></div><div class="vignette"></div>\n    <div class="title-column">\n      <div class="wordmark">\n        <div class="lettering">SHAN HE XING</div>\n        <h1>山河行</h1>\n        <div class="subtitle"><i></i>驿路疑云<i></i></div>\n      </div>\n      <div class="title-menu">\n        <button data-menu="play"></button>\n        <button data-menu="slots">旅程存档</button>\n        <button data-menu="atlas">山河图</button>\n        <button data-menu="settings">游戏设置</button>\n        <button data-menu="credits">制作与鸣谢</button>\n        ${window.skylandsDesktop?\'<button data-menu="quit">退出游戏</button>\':\'\'}\n      </div>\n    </div>\n    <div class="title-foot"><span>↑ ↓ 选择　　Enter 确认</span><span>v1.0.0-rc.1</span></div>\n  </section>`\n  const start=root.querySelector<HTMLButtonElement>(\'[data-menu=play]\')!\n  const buttons = Array.from(root.querySelectorAll<HTMLButtonElement>(\'[data-menu]\'))\n  let slot = preferredSlot()\n  function refresh() {\n    slot=preferredSlot()\n    const current=profile(slot).load()\n    const ready=current.status===\'ok\'\n    const blocked=current.status===\'invalid\'||current.status===\'unsupported\'\n    start.innerHTML=`<b>${ready?\'继续旅程\':blocked?\'检查存档\':\'开始旅程\'}</b>${ready?`<span>卷${[\'一\',\'二\',\'三\'][slot-1]}　·　${names[current.data.safeAnchor.layer]}</span>`:\'\'}`\n  }\n  refresh()\n  start.focus({preventScroll:true})\n  window.addEventListener(\'storage\',refresh)\n  window.addEventListener(\'pageshow\',refresh)\n  root.onclick=e=>{\n    const btn = (e.target as Element).closest<HTMLButtonElement>(\'button\')\n    switch (btn?.dataset.menu) {\n      case \'play\': {\n        const state=profile(slot).load()\n        if(state.status===\'unsupported\'||state.status===\'invalid\') showProfiles(refresh)\n        else if(state.status===\'unavailable\') confirmAction(\'存储不可用\',\'本次游玩无法保存进度，是否继续？\',\'继续\',()=>play(slot))\n        else play(slot)\n        break\n      }\n      case \'slots\': showProfiles(refresh); break\n      case \'settings\': showSettings(); break\n      case \'atlas\': location.assign(\'?atlas&slot=\'+slot); break\n      case \'credits\': credits(); break\n      case \'quit\': window.skylandsDesktop?.quit()\n    }\n  }\n  window.addEventListener(\'keydown\',e=>{\n    if(document.querySelector(\'dialog[open]\') || e.ctrlKey || e.metaKey || e.altKey) return\n    const delta=e.code===\'ArrowDown\'||e.code===\'KeyS\'?1:e.code===\'ArrowUp\'||e.code===\'KeyW\'?-1:0\n    if(delta) {\n      e.preventDefault()\n      const index=buttons.indexOf(document.activeElement as HTMLButtonElement)\n      buttons[(index+delta+buttons.length)%buttons.length].focus()\n    } else if(e.code===\'Enter\' && !buttons.includes(document.activeElement as HTMLButtonElement)) start.click()\n  })\n  const pano = createPanorama(root.querySelector<HTMLElement>(\'.panorama\')!,options.reduced)\n  window.addEventListener(\'skylands-options\',()=>pano.setReduced(options.reduced))\n  window.addEventListener(\'pagehide\',e=>{ if(!e.persisted) pano.dispose() })\n}\n',
+    expected: /驿路疑云|三界初醒|修仙|灵石|抽卡/,
+    operator: 'doesNotMatch',
+    diff: 'simple'
+  }

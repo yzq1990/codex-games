@@ -1,0 +1,30 @@
+{
+  "id": "C-02",
+  "status": "done",
+  "owner": "architect",
+  "goal": "天空宫城建筑及步行路线",
+  "depends_on": [
+    "C-01"
+  ],
+  "read": [
+    "contracts/world.ts",
+    "data/layers/index.ts"
+  ],
+  "write": [
+    "src/core/court.ts",
+    "src/core/palaces.ts",
+    "src/core/relief.ts"
+  ],
+  "acceptance": [
+    "十殿首层可通行",
+    "保留桥路和任务",
+    "双尺寸视野检查"
+  ],
+  "check": "c-02",
+  "evidence": [
+    "2026-12-18 node --test tests/c-02.mjs 通过，见 reports/court/checks.txt",
+    "reports/court/plan.png 十殿布局",
+    "reports/court/qa/browser.txt 与 reports/court/west/browser.txt 双尺寸键盘实走十殿",
+    "reports/court/journey.txt 十轮三层往返与刷新通过"
+  ]
+}

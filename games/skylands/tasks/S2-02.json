@@ -1,0 +1,24 @@
+{
+  "id": "S2-02",
+  "status": "proposed",
+  "owner": "content",
+  "goal": "布置地标和可持久化宝箱",
+  "depends_on": [
+    "S1-07"
+  ],
+  "read": [
+    "docs/GDD.md",
+    "docs/ARCHITECTURE.md",
+    "contracts"
+  ],
+  "write": [
+    "data/entities"
+  ],
+  "acceptance": [
+    "ID 唯一",
+    "三层路径可达",
+    "读档不重复领取"
+  ],
+  "check": "s2-02",
+  "evidence": []
+}

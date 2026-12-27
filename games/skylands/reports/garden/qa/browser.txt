@@ -1,0 +1,177 @@
+159.0.8154.59 D from meadow then W up stairs, S down, no jump. Accelerated RAF.
+1440-view {
+  layer: 'surface',
+  x: '-23.802',
+  z: '-0.000',
+  yaw: '0.0000',
+  distance: '16.00',
+  state: '接地',
+  colliders: '2140',
+  geometries: '3',
+  textures: '0'
+}
+1440-stairs {
+  layer: 'surface',
+  x: '-23.802',
+  z: '-6.000',
+  yaw: '0.0000',
+  distance: '16.00',
+  state: '接地',
+  colliders: '2140',
+  geometries: '3',
+  textures: '0'
+}
+1440-landing {
+  layer: 'surface',
+  x: '-23.802',
+  z: '-12.029',
+  yaw: '0.0000',
+  distance: '16.00',
+  state: '接地',
+  colliders: '2140',
+  geometries: '3',
+  textures: '0'
+}
+1440-top {
+  layer: 'surface',
+  x: '-23.801',
+  z: '-17.909',
+  yaw: '0.0000',
+  distance: '16.00',
+  state: '接地',
+  colliders: '2140',
+  geometries: '3',
+  textures: '0'
+}
+1440-back {
+  layer: 'surface',
+  x: '-23.801',
+  z: '0.089',
+  yaw: '0.0000',
+  distance: '16.00',
+  state: '接地',
+  colliders: '2140',
+  geometries: '3',
+  textures: '0'
+}
+1440-hall {
+  layer: 'surface',
+  x: '24.155',
+  z: '-6.200',
+  yaw: '0.0000',
+  distance: '16.00',
+  state: '接地',
+  colliders: '2140',
+  geometries: '3',
+  textures: '0'
+}
+1440-gallery {
+  layer: 'surface',
+  x: '24.155',
+  z: '-16.032',
+  yaw: '0.0000',
+  distance: '16.00',
+  state: '接地',
+  colliders: '2140',
+  geometries: '3',
+  textures: '0'
+}
+1440-inside {
+  layer: 'surface',
+  x: '24.155',
+  z: '-21.910',
+  yaw: '0.0000',
+  distance: '16.00',
+  state: '接地',
+  colliders: '2140',
+  geometries: '3',
+  textures: '0'
+}
+960-view {
+  layer: 'surface',
+  x: '-23.802',
+  z: '-0.000',
+  yaw: '0.0000',
+  distance: '16.00',
+  state: '接地',
+  colliders: '2140',
+  geometries: '3',
+  textures: '0'
+}
+960-stairs {
+  layer: 'surface',
+  x: '-23.802',
+  z: '-6.000',
+  yaw: '0.0000',
+  distance: '16.00',
+  state: '接地',
+  colliders: '2140',
+  geometries: '3',
+  textures: '0'
+}
+960-landing {
+  layer: 'surface',
+  x: '-23.802',
+  z: '-12.029',
+  yaw: '0.0000',
+  distance: '16.00',
+  state: '接地',
+  colliders: '2140',
+  geometries: '3',
+  textures: '0'
+}
+960-top {
+  layer: 'surface',
+  x: '-23.801',
+  z: '-17.909',
+  yaw: '0.0000',
+  distance: '16.00',
+  state: '接地',
+  colliders: '2140',
+  geometries: '3',
+  textures: '0'
+}
+960-back {
+  layer: 'surface',
+  x: '-23.801',
+  z: '0.089',
+  yaw: '0.0000',
+  distance: '16.00',
+  state: '接地',
+  colliders: '2140',
+  geometries: '3',
+  textures: '0'
+}
+960-hall {
+  layer: 'surface',
+  x: '24.155',
+  z: '-6.200',
+  yaw: '0.0000',
+  distance: '16.00',
+  state: '接地',
+  colliders: '2140',
+  geometries: '3',
+  textures: '0'
+}
+960-gallery {
+  layer: 'surface',
+  x: '24.155',
+  z: '-16.032',
+  yaw: '0.0000',
+  distance: '16.00',
+  state: '接地',
+  colliders: '2140',
+  geometries: '3',
+  textures: '0'
+}
+960-inside {
+  layer: 'surface',
+  x: '24.155',
+  z: '-21.910',
+  yaw: '0.0000',
+  distance: '16.00',
+  state: '接地',
+  colliders: '2140',
+  geometries: '3',
+  textures: '0'
+}

@@ -1,0 +1,9 @@
+
+> skylands@1.0.0-rc.1 desktop:check
+> node desktop/check.mjs
+
+macos-arm64 1.0.0-rc.1 274873291 verified
+windows-x64 1.0.0-rc.1 380331717 verified
+isolated 1 1.0.0-rc.1 45.8.2
+isolated 2 1.0.0-rc.1 45.8.2
+Cold start, chapter save, cross-process resume and exit passed on darwin arm64

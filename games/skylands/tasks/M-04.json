@@ -1,0 +1,30 @@
+{
+  "id": "M-04",
+  "status": "done",
+  "owner": "architect",
+  "goal": "林地亭台楼阁、石阶与主路支线",
+  "depends_on": [
+    "M-03"
+  ],
+  "read": [
+    "contracts/world.ts",
+    "contracts/runtime.ts",
+    "src/systems/story.ts",
+    "data/layers/garden.ts"
+  ],
+  "write": [
+    "src/core/landmarks.ts",
+    "src/core/relief.ts"
+  ],
+  "acceptance": [
+    "各支路无需跳跃往返台面",
+    "保留主路与药箱可达性",
+    "双尺寸实景检查"
+  ],
+  "check": "m-04",
+  "evidence": [
+    "2026-12-18 node --test tests/m-04.mjs 通过，见 reports/garden/checks.txt",
+    "reports/garden/journey.txt 十轮三层往返及刷新通过",
+    "reports/garden/qa/browser.txt 双尺寸实景复测，reports/garden/views.png 四款建筑"
+  ]
+}

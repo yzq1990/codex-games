@@ -1,0 +1,29 @@
+{
+  "id": "B-01",
+  "status": "done",
+  "owner": "artist",
+  "goal": "曲面瓦顶、格窗、柱灯与桥柱",
+  "depends_on": [
+    "M-05"
+  ],
+  "read": [
+    "contracts/runtime.ts"
+  ],
+  "write": [
+    "assets/models/architecture.py",
+    "assets/models/architecture.blend",
+    "assets/models/architecture.glb",
+    "assets/models/estate.py",
+    "assets/models/Skylands.blend"
+  ],
+  "acceptance": [
+    "曲面瓦顶、格窗、柱灯与桥柱",
+    "双尺寸实景检查"
+  ],
+  "check": "b-01",
+  "evidence": [
+    "2026-12-18 node --test tests/b-01.mjs 通过，见 reports/blender/checks.txt",
+    "Chrome 双尺寸 reports/blender/browser.txt 和 reports/blender/qa/browser.txt",
+    "Blender 5.3.1 源文件及 Cycles 出图 reports/blender/assembly.png"
+  ]
+}

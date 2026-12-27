@@ -1,0 +1,34 @@
+{
+  "id": "R-05",
+  "status": "done",
+  "goal": "启动、主界面和设置",
+  "owner": "architect",
+  "read": [
+    "contracts"
+  ],
+  "write": [
+    "index.html",
+    "src/core/preview.ts",
+    "src/core/launch.ts",
+    "src/core/title.ts",
+    "src/core/menu.css",
+    "src/core/settings.ts",
+    "src/core/index.ts",
+    "public",
+    "vite.config.ts"
+  ],
+  "acceptance": [
+    "首次直接开局、有档可继续、明确选择存档以及重开确认",
+    "离线首页、调整音画、窗口和按键，失焦与刷新恢复"
+  ],
+  "depends_on": [
+    "R-02",
+    "R-03"
+  ],
+  "evidence": [
+    "2026-12-21 npm test 与 npm run build 及 r-05 r-08 s1-01 见 reports/release/shell/menu-test.txt",
+    "reports/release/shell/title-1280.png",
+    "reports/release/shell/settings-390.png"
+  ],
+  "check": "r-05"
+}

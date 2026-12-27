@@ -1,0 +1,47 @@
+{
+  "id": "FOLK-01",
+  "status": "done",
+  "goal": "垂钓、烹饪、赠汤、交易和次日回礼，写失败撤销",
+  "owner": "systems",
+  "depends_on": [
+    "LIFE-01",
+    "LIFE-TOWN",
+    "LIFE-ART"
+  ],
+  "read": [
+    "docs/STATE.md",
+    "contracts/save.ts",
+    "src/save/index.ts"
+  ],
+  "write": [
+    "src/systems/folk.ts",
+    "src/systems/folkSheet.ts",
+    "src/systems/folkSheet.css",
+    "src/systems/chapter.ts",
+    "src/systems/chapter.css",
+    "src/main.ts",
+    "src/systems/life.ts"
+  ],
+  "acceptance": [
+    "垂钓、烹饪、赠汤、交易和次日回礼，写失败撤销",
+    "独立验证 folk-01"
+  ],
+  "check": "folk-01",
+  "evidence": [
+    "reports/life/verified.txt",
+    "reports/life/qa/README.md",
+    "reports/life/qa/folk-browser.txt",
+    "reports/life/qa/kitchen-390.png",
+    "reports/life/qa/gift-rollback.png"
+  ],
+  "brief": {
+    "kind": "implement",
+    "decisions": [
+      "项目 docs/STATE.md#ledger，沿用 SKY-021 民间生活基线。"
+    ],
+    "pitfalls": [
+      "刷新和过夜不能重复送礼、补货或扣款。"
+    ],
+    "user_requirements": []
+  }
+}

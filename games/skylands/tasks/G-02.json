@@ -1,0 +1,24 @@
+{
+  "id": "G-02",
+  "status": "done",
+  "owner": "systems",
+  "goal": "十层战斗、预警、闪避、三选一与树妖首领",
+  "depends_on": [
+    "V-06"
+  ],
+  "read": [
+    "contracts/runtime.ts",
+    "contracts/save.ts"
+  ],
+  "write": [
+    "src/systems/battle.ts"
+  ],
+  "acceptance": [
+    "十层战斗、预警、闪避、三选一与树妖首领"
+  ],
+  "check": "g-02",
+  "evidence": [
+    "2026-12-19 node --test tests/g-02.mjs 通过，见 reports/grove/final.txt",
+    "reports/grove/run.txt"
+  ]
+}

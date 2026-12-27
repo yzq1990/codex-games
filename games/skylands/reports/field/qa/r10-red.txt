@@ -1,0 +1,28 @@
+✖ 战斗静音使用重绑键，弹窗内输入不会触发静音 (906.982292ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1024.603917
+
+✖ failing tests:
+
+test at tests/r-10.mjs:9:1
+✖ 战斗静音使用重绑键，弹窗内输入不会触发静音 (906.982292ms)
+  AssertionError [ERR_ASSERTION]: 旧键仍然触发静音
+  
+  true !== false
+  
+      at TestContext.<anonymous> (file:///Users/yu/code/vibe-coding/codex-gen-games/games/skylands/tests/r-10.mjs:33:10)
+      at async Test.run (node:internal/test_runner/test:1439:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: true,
+    expected: false,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

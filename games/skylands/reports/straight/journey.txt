@@ -1,0 +1,13 @@
+159.0.8154.59 http://localhost:5179/?trial 1440x900, accelerated RAF, 5 physics steps/frame
+1 01-camp {"layer":"sky","x":"-88.000","z":"0.000","yaw":"0.0000","distance":"16.00","state":"接地","colliders":"984","geometries":"4","textures":"0"}
+1 02-ridge {"layer":"sky","x":"-0.003","z":"0.000","yaw":"0.0000","distance":"16.00","state":"接地","colliders":"984","geometries":"4","textures":"0"}
+1 03-drop {"layer":"sky","x":"87.490","z":"0.004","yaw":"0.0000","distance":"16.00","state":"接地","colliders":"984","geometries":"4","textures":"0"}
+1 04-meadow {"layer":"surface","x":"-34.000","z":"0.000","yaw":"0.0000","distance":"16.00","state":"接地","colliders":"690","geometries":"4","textures":"0"}
+1 05-cave-mouth {"layer":"surface","x":"39.231","z":"-0.004","yaw":"0.0000","distance":"16.00","state":"接地","colliders":"690","geometries":"4","textures":"0"}
+1 06-grotto {"layer":"depths","x":"-30.000","z":"0.000","yaw":"0.0000","distance":"16.00","state":"接地","colliders":"452","geometries":"4","textures":"0"}
+1 07-exit {"layer":"depths","x":"29.284","z":"0.006","yaw":"0.0000","distance":"16.00","state":"接地","colliders":"452","geometries":"4","textures":"0"}
+1 08-trail {"layer":"surface","x":"34.000","z":"0.000","yaw":"0.0000","distance":"16.00","state":"接地","colliders":"690","geometries":"4","textures":"0"}
+1 09-updraft {"layer":"surface","x":"-39.195","z":"-0.001","yaw":"0.0000","distance":"16.00","state":"接地","colliders":"690","geometries":"4","textures":"0"}
+1 10-return {"layer":"sky","x":"82.000","z":"0.000","yaw":"0.0000","distance":"16.00","state":"接地","colliders":"984","geometries":"4","textures":"0"}
+round 1 ok
+2 reload {"layer":"sky","x":"82.000","z":"0.000","yaw":"0.0000","distance":"16.00","state":"接地","colliders":"984","geometries":"3","textures":"0"}

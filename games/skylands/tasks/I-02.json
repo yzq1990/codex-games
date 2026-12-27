@@ -1,0 +1,30 @@
+{
+  "id": "I-02",
+  "status": "done",
+  "goal": "背包对比与两套推荐配装，整套保存或回滚",
+  "owner": "systems",
+  "depends_on": [
+    "H-02",
+    "H-06"
+  ],
+  "read": [
+    "contracts/collection.ts",
+    "contracts/save.ts",
+    "contracts/runtime.ts"
+  ],
+  "write": [
+    "src/systems/collection.ts",
+    "src/systems/pavilion.ts",
+    "src/systems/pavilion.css",
+    "src/main.ts"
+  ],
+  "acceptance": [
+    "背包对比与两套推荐配装",
+    "整套保存或回滚"
+  ],
+  "check": "i-02",
+  "evidence": [
+    "2026-12-20 node --test tests/i-02.mjs 通过，见 reports/loadout/checks.txt",
+    "reports/loadout/qa/browser.txt"
+  ]
+}

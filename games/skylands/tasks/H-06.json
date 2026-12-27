@@ -1,0 +1,24 @@
+{
+  "id": "H-06",
+  "status": "done",
+  "owner": "save",
+  "goal": "旧存档兼容与非法藏品拒绝",
+  "depends_on": [
+    "H-04"
+  ],
+  "read": [
+    "contracts/runtime.ts",
+    "contracts/save.ts"
+  ],
+  "write": [
+    "src/save/index.ts"
+  ],
+  "acceptance": [
+    "旧存档兼容与非法藏品拒绝"
+  ],
+  "check": "h-06",
+  "evidence": [
+    "2026-12-20 node --test tests/h-06.mjs 通过，见 reports/cards/final.txt",
+    "reports/cards/qa/browser.txt"
+  ]
+}

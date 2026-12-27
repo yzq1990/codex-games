@@ -1,0 +1,26 @@
+{
+  "id": "B-02",
+  "status": "done",
+  "owner": "artist",
+  "goal": "树木双精度、花草、山石和晶簇",
+  "depends_on": [
+    "M-05"
+  ],
+  "read": [
+    "contracts/runtime.ts"
+  ],
+  "write": [
+    "assets/models/nature.py",
+    "assets/models/nature.blend",
+    "assets/models/nature.glb"
+  ],
+  "acceptance": [
+    "树木双精度、花草、山石和晶簇",
+    "双尺寸实景检查"
+  ],
+  "check": "b-02",
+  "evidence": [
+    "2026-12-18 node --test tests/b-02.mjs 通过，见 reports/blender/checks.txt",
+    "Chrome 双尺寸 reports/blender/browser.txt 和 reports/blender/qa/browser.txt"
+  ]
+}

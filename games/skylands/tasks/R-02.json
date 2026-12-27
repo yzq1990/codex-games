@@ -1,0 +1,24 @@
+{
+  "id": "R-02",
+  "status": "done",
+  "goal": "三组本地存档及上个有效记录恢复",
+  "owner": "save",
+  "read": [
+    "contracts"
+  ],
+  "write": [
+    "src/save/index.ts",
+    "src/save/profiles.ts"
+  ],
+  "acceptance": [
+    "兼容原始主档及新增字段，未来和损坏档免覆盖",
+    "切槽、重开、恢复、导出导入及写失败处理"
+  ],
+  "depends_on": [
+    "R-01"
+  ],
+  "evidence": [
+    "2026-12-21 node --test tests/r-02.mjs tests/s1-03.mjs tests/h-06.mjs tests/r-04.mjs 见 reports/release/baseline/storage.txt"
+  ],
+  "check": "r-02"
+}

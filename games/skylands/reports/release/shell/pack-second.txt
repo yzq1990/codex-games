@@ -1,0 +1,11 @@
+/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/release/.staging-27wuwkhb/macos-arm64/Skylands.app/Contents/Frameworks/Electron Framework.framework: replacing existing signature
+/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/release/.staging-27wuwkhb/macos-arm64/Skylands.app/Contents/Frameworks/Mantle.framework: replacing existing signature
+/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/release/.staging-27wuwkhb/macos-arm64/Skylands.app/Contents/Frameworks/ReactiveObjC.framework: replacing existing signature
+/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/release/.staging-27wuwkhb/macos-arm64/Skylands.app/Contents/Frameworks/Squirrel.framework: replacing existing signature
+/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/release/.staging-27wuwkhb/macos-arm64/Skylands.app/Contents/Frameworks/Electron Helper (GPU).app: replacing existing signature
+/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/release/.staging-27wuwkhb/macos-arm64/Skylands.app/Contents/Frameworks/Electron Helper (Plugin).app: replacing existing signature
+/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/release/.staging-27wuwkhb/macos-arm64/Skylands.app/Contents/Frameworks/Electron Helper (Renderer).app: replacing existing signature
+/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/release/.staging-27wuwkhb/macos-arm64/Skylands.app/Contents/Frameworks/Electron Helper.app: replacing existing signature
+/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/release/.staging-27wuwkhb/macos-arm64/Skylands.app: replacing existing signature
+macos-arm64 1.0.0-rc.1 280 files 274873291 bytes
+windows-x64 1.0.0-rc.1 85 files 380331717 bytes

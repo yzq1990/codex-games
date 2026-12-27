@@ -1,0 +1,16 @@
+Apple M6
+Chrome 159.0.8154.113 isolated new context, accelerated RAF 84 ms
+rain-1440 E　溪市 · 沈掌柜 -49.000
+rain-390 E　溪市 · 沈掌柜 -49.000
+full E　溪市 · 沈掌柜 -49.000
+slot 2 {"grain":8,"crop":0,"fed":false,"duck":false,"house":false,"nest":0,"eggs":0,"sales":0,"orders":0,"net":0,"ties":[0,0,0,0,0,0],"day":2}
+scroll [ [ '', 218 ] ]
+book-end E　溪头村 · 农家小院 -18.000
+OK [
+  'visit:meadow',
+  'clock:0',
+  'life1:2:2:30:0:0:0:0:neighbor',
+  'folk1:4:1:0:0:0',
+  'yard1:3:0:0:0:0:0:0:0:0:0:000000',
+  'market1:1:0:0:1:3:1:0'
+]

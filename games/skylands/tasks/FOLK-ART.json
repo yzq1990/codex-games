@@ -1,0 +1,43 @@
+{
+  "id": "FOLK-ART",
+  "status": "done",
+  "goal": "灶台与桥畔可见可达，未供货时邻居挑担赶集，已送不重复",
+  "owner": "artist",
+  "depends_on": [
+    "LIFE-01",
+    "LIFE-TOWN",
+    "LIFE-ART"
+  ],
+  "read": [
+    "docs/STATE.md",
+    "src/systems/life.ts"
+  ],
+  "write": [
+    "src/art/village.ts",
+    "src/art/riverLife.ts",
+    "src/art/delivery.ts"
+  ],
+  "acceptance": [
+    "灶台与桥畔可见可达，未供货时邻居挑担赶集，已送不重复",
+    "独立验证 folk-art"
+  ],
+  "check": "folk-art",
+  "evidence": [
+    "reports/life/verified.txt",
+    "reports/life/qa/README.md",
+    "reports/life/qa/delivery.txt",
+    "reports/life/qa/outbound.png",
+    "reports/life/qa/supplied.png",
+    "reports/life/qa/returning.png"
+  ],
+  "brief": {
+    "kind": "implement",
+    "decisions": [
+      "项目 docs/STATE.md#residents，沿用 SKY-021 民间生活基线。"
+    ],
+    "pitfalls": [
+      "玩家已送菜时不可再派出同批货物。"
+    ],
+    "user_requirements": []
+  }
+}

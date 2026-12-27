@@ -1,0 +1,23 @@
+✖ 舆图选择商人、溪市实走、交易与读档 (14190.5005ms)
+ℹ {"browser":"159.0.8154.113","cpu":"Apple M6","viewport":{"width":1440,"height":900}}
+ℹ {"errors":[],"hud":"返回航图\n天空群岛　+100 米\n金方通道 · 红点任务\nE　守阁老人\n\nWASD 移动　← → 转向　空格跳跃　R 复位　T 天机阁　·　接地\n\n凡人 · Lv.1　修为 0 / 1000\n云端初醒\n\n与守阁老人交谈\n\n↖　守阁老人　2 米\nJ 任务\nB 背包\nC 角色\nK 功法"}
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 14468.093333
+
+✖ failing tests:
+
+test at tests/w-04.mjs:17:1
+✖ 舆图选择商人、溪市实走、交易与读档 (14190.5005ms)
+  locator.waitFor: Timeout 13000ms exceeded.
+  Call log:
+  [2m  - waiting for locator('#atlas') to be visible[22m
+  
+      at TestContext.<anonymous> (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/tests/w-04.mjs:45:17) {
+    name: 'TimeoutError'
+  }

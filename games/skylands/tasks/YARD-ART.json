@@ -1,0 +1,44 @@
+{
+  "id": "YARD-ART",
+  "status": "done",
+  "goal": "小院谷田禽舍和县门摊位随进度变化，路面通行与资源释放",
+  "owner": "artist",
+  "depends_on": [
+    "FOLK-01",
+    "FOLK-ART"
+  ],
+  "read": [
+    "docs/STATE.md",
+    "src/effects/weather.ts",
+    "src/world/region.ts"
+  ],
+  "write": [
+    "src/art/yard.ts",
+    "src/art/village.ts"
+  ],
+  "acceptance": [
+    "小院谷田禽舍和县门摊位随进度变化，路面通行与资源释放",
+    "独立检查 yard-art 与双尺寸实走"
+  ],
+  "check": "yard-art",
+  "evidence": [
+    "reports/yard/README.md",
+    "reports/yard/unit.txt",
+    "reports/yard/browser.txt",
+    "reports/yard/regression.txt",
+    "reports/yard/build.txt",
+    "reports/yard/ripe.png",
+    "reports/yard/homestead-1440.png",
+    "reports/yard/stall-390.png"
+  ],
+  "brief": {
+    "kind": "implement",
+    "decisions": [
+      "项目 docs/STATE.md#yard，沿用 SKY-021 民间生活基线。"
+    ],
+    "pitfalls": [
+      "顾客造型与存档共用顺序，窄屏需要从玩家视角复查摊位。"
+    ],
+    "user_requirements": []
+  }
+}

@@ -1,0 +1,41 @@
+159.0.8154.59 http://localhost:5306/?trial=lift real time, isolated profiles, keyboard + mouse joystick
+960 down-start {"hud":{"layer":"sky","x":"244.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2453","geometries":"28","textures":"1"}}
+1440 down-start {"hud":{"layer":"sky","x":"244.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2453","geometries":"28","textures":"1"}}
+960 down-95 {"hud":{"layer":"sky","x":"244.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"下降中","colliders":"2453","geometries":"28","textures":"1","lookYaw":"0.0000","altitude":"94.663"}}
+1440 down-95 {"hud":{"layer":"sky","x":"244.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"下降中","colliders":"2453","geometries":"28","textures":"1","lookYaw":"0.0000","altitude":"94.663"}}
+960 down-75 {"hud":{"layer":"sky","x":"244.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"下降中","colliders":"2453","geometries":"28","textures":"1","lookYaw":"0.0000","altitude":"74.833"}}
+1440 down-75 {"hud":{"layer":"sky","x":"244.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"下降中","colliders":"2453","geometries":"28","textures":"1","lookYaw":"0.0000","altitude":"74.975"}}
+960 down-50 {"hud":{"layer":"sky","x":"244.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"下降中","colliders":"2453","geometries":"28","textures":"1","lookYaw":"0.0000","altitude":"50.000"}}
+1440 down-50 {"hud":{"layer":"sky","x":"244.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"下降中","colliders":"2453","geometries":"28","textures":"1","lookYaw":"0.0000","altitude":"50.000"}}
+960 down-turn {"hud":{"layer":"sky","x":"244.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"下降中","colliders":"2453","geometries":"28","textures":"1","lookYaw":"1.2301","altitude":"42.479"}}
+1440 down-turn {"hud":{"layer":"sky","x":"244.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"下降中","colliders":"2453","geometries":"28","textures":"1","lookYaw":"1.3465","altitude":"41.770"}}
+960 down-25 {"hud":{"layer":"sky","x":"244.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"下降中","colliders":"2453","geometries":"28","textures":"1","lookYaw":"1.6101","altitude":"24.883"}}
+1440 down-25 {"hud":{"layer":"sky","x":"244.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"下降中","colliders":"2453","geometries":"28","textures":"1","lookYaw":"1.7644","altitude":"24.883"}}
+960 down-5 {"hud":{"layer":"sky","x":"244.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"下降中","colliders":"2453","geometries":"28","textures":"1","lookYaw":"1.6101","altitude":"4.983"}}
+1440 down-5 {"hud":{"layer":"sky","x":"244.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"下降中","colliders":"2453","geometries":"28","textures":"1","lookYaw":"1.7644","altitude":"4.983"}}
+960 down-land {"hud":{"layer":"surface","x":"-34.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2205","geometries":"25","textures":"1"},"anchor":{"layer":"surface","id":"meadow"}}
+960 down { seconds: 17.28, samples: 893, early: 0, low: 0, high: 100 }
+960 down reload {"hud":{"layer":"surface","x":"-34.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2205","geometries":"25","textures":"1"},"anchor":{"layer":"surface","id":"meadow"}}
+1440 down-land {"hud":{"layer":"surface","x":"-34.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2205","geometries":"25","textures":"1"},"anchor":{"layer":"surface","id":"meadow"}}
+1440 down { seconds: 17.518, samples: 860, early: 0, low: 0, high: 100 }
+960 up-start {"hud":{"layer":"surface","x":"-39.997","z":"0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2205","geometries":"25","textures":"1"},"anchor":{"layer":"surface","id":"meadow"}}
+1440 down reload {"hud":{"layer":"surface","x":"-34.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2205","geometries":"25","textures":"1"},"anchor":{"layer":"surface","id":"meadow"}}
+1440 up-start {"hud":{"layer":"surface","x":"-39.897","z":"0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2205","geometries":"25","textures":"1"},"anchor":{"layer":"surface","id":"meadow"}}
+960 up-5 {"hud":{"layer":"surface","x":"-39.997","z":"0.000","yaw":"0.0000","distance":"11.46","state":"上升中","colliders":"2205","geometries":"25","textures":"1","lookYaw":"0.0000","altitude":"5.100"},"anchor":{"layer":"surface","id":"meadow"}}
+1440 up-5 {"hud":{"layer":"surface","x":"-39.897","z":"0.000","yaw":"0.0000","distance":"11.46","state":"上升中","colliders":"2205","geometries":"25","textures":"1","lookYaw":"0.0000","altitude":"5.100"},"anchor":{"layer":"surface","id":"meadow"}}
+960 up-25 {"hud":{"layer":"surface","x":"-39.997","z":"0.000","yaw":"0.0000","distance":"11.46","state":"上升中","colliders":"2205","geometries":"25","textures":"1","lookYaw":"0.0000","altitude":"25.025"},"anchor":{"layer":"surface","id":"meadow"}}
+1440 up-25 {"hud":{"layer":"surface","x":"-39.897","z":"0.000","yaw":"0.0000","distance":"11.46","state":"上升中","colliders":"2205","geometries":"25","textures":"1","lookYaw":"0.0000","altitude":"25.025"},"anchor":{"layer":"surface","id":"meadow"}}
+960 up-50 {"hud":{"layer":"surface","x":"-39.997","z":"0.000","yaw":"0.0000","distance":"11.46","state":"上升中","colliders":"2205","geometries":"25","textures":"1","lookYaw":"0.0000","altitude":"50.000"},"anchor":{"layer":"surface","id":"meadow"}}
+960 up-turn {"hud":{"layer":"surface","x":"-39.997","z":"0.000","yaw":"0.0000","distance":"11.46","state":"上升中","colliders":"2205","geometries":"25","textures":"1","lookYaw":"-1.2551","altitude":"56.244"},"anchor":{"layer":"surface","id":"meadow"}}
+1440 up-50 {"hud":{"layer":"surface","x":"-39.897","z":"0.000","yaw":"0.0000","distance":"11.46","state":"上升中","colliders":"2205","geometries":"25","textures":"1","lookYaw":"0.0000","altitude":"50.000"},"anchor":{"layer":"surface","id":"meadow"}}
+1440 up-turn {"hud":{"layer":"surface","x":"-39.897","z":"0.000","yaw":"0.0000","distance":"11.46","state":"上升中","colliders":"2205","geometries":"25","textures":"1","lookYaw":"-1.2420","altitude":"56.244"},"anchor":{"layer":"surface","id":"meadow"}}
+960 up-75 {"hud":{"layer":"surface","x":"-39.997","z":"0.000","yaw":"0.0000","distance":"11.46","state":"上升中","colliders":"2205","geometries":"25","textures":"1","lookYaw":"-1.4831","altitude":"75.117"},"anchor":{"layer":"surface","id":"meadow"}}
+1440 up-75 {"hud":{"layer":"surface","x":"-39.897","z":"0.000","yaw":"0.0000","distance":"11.46","state":"上升中","colliders":"2205","geometries":"25","textures":"1","lookYaw":"-1.4700","altitude":"75.117"},"anchor":{"layer":"surface","id":"meadow"}}
+960 up-95 {"hud":{"layer":"surface","x":"-39.997","z":"0.000","yaw":"0.0000","distance":"11.46","state":"上升中","colliders":"2205","geometries":"25","textures":"1","lookYaw":"-1.4831","altitude":"95.017"},"anchor":{"layer":"surface","id":"meadow"}}
+1440 up-95 {"hud":{"layer":"surface","x":"-39.897","z":"0.000","yaw":"0.0000","distance":"11.46","state":"上升中","colliders":"2205","geometries":"25","textures":"1","lookYaw":"-1.4700","altitude":"95.017"},"anchor":{"layer":"surface","id":"meadow"}}
+960 up-land {"hud":{"layer":"sky","x":"238.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2453","geometries":"28","textures":"1"},"anchor":{"layer":"sky","id":"updraftLanding"}}
+960 up { seconds: 16.842, samples: 976, early: 0, low: 0, high: 100 }
+960 up reload {"hud":{"layer":"sky","x":"238.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2453","geometries":"28","textures":"1"},"anchor":{"layer":"sky","id":"updraftLanding"}}
+1440 up-land {"hud":{"layer":"sky","x":"238.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2453","geometries":"28","textures":"1"},"anchor":{"layer":"sky","id":"updraftLanding"}}
+1440 up { seconds: 17.363, samples: 887, early: 0, low: 0, high: 100 }
+1440 up reload {"hud":{"layer":"sky","x":"238.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2453","geometries":"28","textures":"1"},"anchor":{"layer":"sky","id":"updraftLanding"}}

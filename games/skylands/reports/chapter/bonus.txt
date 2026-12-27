@@ -1,0 +1,63 @@
+159.0.8154.59 http://localhost:5179/?trial 1440x900, accelerated RAF, 5 physics steps/frame
+bonus-letter surface 0.384 -10.491 凡人 · Lv.4　修为 350 / 1000
+山林异象
+
+沿林间石径采集两株云灵草　0/2
+
+↘　东林云灵草　18 米
+J 任务
+B 背包
+C 角色
+K 功法 [ 'elder', 'jade1', 'jade2', 'jade3', 'villager', 'letter' ]
+bonus-thanks surface -34.000 0.000 凡人 · Lv.4　修为 350 / 1000
+山林异象
+
+沿林间石径采集两株云灵草　0/2
+
+→　西林云灵草　18 米
+J 任务
+B 背包
+C 角色
+K 功法 [
+  'elder',    'jade1',
+  'jade2',    'jade3',
+  'villager', 'letter',
+  'thanks'
+]
+bonus-wind sky 61.999 47.499 炼气 · Lv.11　修为 1000 / 1000
+三界初醒 · 已圆满
+
+灵气感知已开启 · 探访遗宝
+
+↑　前往地面林地　16 米
+J 任务
+B 背包
+C 角色
+K 功法 [
+  'elder',    'jade1',
+  'jade2',    'jade3',
+  'villager', 'herb1',
+  'herb2',    'tablet',
+  'ore1',     'ore2',
+  'altar',    'seal',
+  'wind'
+]
+bonus-moon depths 0.375 14.474 炼气 · Lv.11　修为 1000 / 1000
+三界初醒 · 已圆满
+
+灵气感知已开启 · 探访遗宝
+
+↗　前往地面林地　33 米
+J 任务
+B 背包
+C 角色
+K 功法 [
+  'elder',    'jade1',
+  'jade2',    'jade3',
+  'villager', 'herb1',
+  'herb2',    'tablet',
+  'ore1',     'ore2',
+  'altar',    'seal',
+  'wind',     'moon'
+]
+bonus passed

@@ -1,0 +1,24 @@
+{
+  "id": "V-03",
+  "status": "done",
+  "owner": "effects",
+  "goal": "动态水面、瀑布和山雾",
+  "depends_on": [
+    "V-01"
+  ],
+  "read": [
+    "contracts/world.ts"
+  ],
+  "write": [
+    "src/effects/water.ts",
+    "src/effects/atmosphere.ts"
+  ],
+  "acceptance": [
+    "动态水面、瀑布和山雾"
+  ],
+  "check": "v-03",
+  "evidence": [
+    "2026-12-19 node --test tests/v-03.mjs 通过，见 reports/valley/checks.txt",
+    "reports/valley/qa/1440-lift-78.png"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "V-05",
+  "status": "done",
+  "owner": "architect",
+  "goal": "石桥山道至山门可往返并释放资源",
+  "depends_on": [
+    "V-01",
+    "V-02",
+    "V-03",
+    "V-04"
+  ],
+  "read": [
+    "contracts/world.ts"
+  ],
+  "write": [
+    "src/core/relief.ts",
+    "src/core/index.ts",
+    "src/core/models.ts",
+    "src/core/valley.ts",
+    "src/core/map.ts",
+    "src/core/hoist.ts"
+  ],
+  "acceptance": [
+    "石桥山道至山门可往返并释放资源"
+  ],
+  "check": "v-05",
+  "evidence": [
+    "2026-12-19 node --test tests/v-05.mjs 通过，见 reports/valley/checks.txt",
+    "reports/valley/journey.txt"
+  ]
+}

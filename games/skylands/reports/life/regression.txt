@@ -1,0 +1,691 @@
+
+> skylands@1.0.0-rc.1 test:game
+> node --test --test-concurrency=2 tests/[a-z]*-[0-9]*.mjs
+
+roof 1658 triangles
+roofLong 1850 triangles
+pillar 264 triangles
+lantern 256 triangles
+lamp 300 triangles
+window 276 triangles
+cloudWindow 276 triangles
+finial 444 triangles
+post 176 triangles
+✔ 曲面瓦顶、格窗、柱灯与桥柱 (0.6115ms)
+pine 3822 triangles
+plum 3822 triangles
+ginkgo 3822 triangles
+pineFar 94 triangles
+plumFar 94 triangles
+ginkgoFar 94 triangles
+grass 96 triangles
+flowers 100 triangles
+rock 84 triangles
+crystal 72 triangles
+✔ 树木双精度、花草、山石和晶簇 (0.654125ms)
+✔ 三层气氛十轮释放 (5.483291ms)
+hero 3392 triangles
+boot 336 triangles
+elder 3668 triangles
+villager 3624 triangles
+jade 120 triangles
+herb 2628 triangles
+ore 120 triangles
+chest 408 triangles
+tablet 820 triangles
+seal 1204 triangles
+altar 1204 triangles
+✔ 主角、村民及任务物件 (0.942833ms)
+node:internal/modules/cjs/loader:2099
+  return process.dlopen(module, path.toNamespacedPath(filename));
+                 ^
+
+Error: dlopen(/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node, 0x0001): tried: '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs), '/System/Volumes/Preboot/Cryptexes/OS/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (no such file), '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs)
+    at Object..node (node:internal/modules/cjs/loader:2099:18)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.require (node:internal/modules/cjs/loader:1686:12)
+    at require (node:internal/modules/helpers:157:16)
+    at requireWithFriendlyError (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:102:10)
+    at Object.<anonymous> (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:133:22)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10) {
+  code: 'ERR_DLOPEN_FAILED'
+}
+
+Node.js v24.24.0
+✖ tests/b-05.mjs (48.156958ms)
+node:internal/modules/cjs/loader:2099
+  return process.dlopen(module, path.toNamespacedPath(filename));
+                 ^
+
+Error: dlopen(/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node, 0x0001): tried: '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs), '/System/Volumes/Preboot/Cryptexes/OS/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (no such file), '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs)
+    at Object..node (node:internal/modules/cjs/loader:2099:18)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.require (node:internal/modules/cjs/loader:1686:12)
+    at require (node:internal/modules/helpers:157:16)
+    at requireWithFriendlyError (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:102:10)
+    at Object.<anonymous> (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:133:22)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10) {
+  code: 'ERR_DLOPEN_FAILED'
+}
+
+Node.js v24.24.0
+✖ tests/b-06.mjs (45.0035ms)
+✔ 宫城宽100米深80米，十殿不越界且不重叠 (0.417583ms)
+✔ 十殿三纵四横双向步行穿越 (20928.91ms)
+✖ 溪水县开局，三地通过关道和矿道双向连接，驿站锚点保持兼容 (0.944084ms)
+✔ 三类 36 件商品可按固定标价购置，旧档编号、余额和装备槽保持一致 (1.657083ms)
+✔ 新手套装只能领取一次，旧档已有装备保持，精铁可用于强化 (0.090917ms)
+✔ 空槽从溪水村起步，旧版首槽锚点和所得保留，三个存档相互独立 (1.075334ms)
+✔ 商队案七段目标与旧事件兼容，关卡凭证、药材、账页仅按进度结算 (0.68275ms)
+✔ 十处衙署按原地标编号分配独立职责，交互在所属建筑内 (0.484709ms)
+✔ 黑风寨可移除，首领高旗显著高于普通山贼 (5.800666ms)
+✔ 格挡、闪避和横扫消耗 (2.119125ms)
+✔ 十层连续过关，九次三选一，首领狂暴和紫圈 (12.549708ms)
+node:internal/modules/cjs/loader:2099
+  return process.dlopen(module, path.toNamespacedPath(filename));
+                 ^
+
+Error: dlopen(/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node, 0x0001): tried: '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs), '/System/Volumes/Preboot/Cryptexes/OS/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (no such file), '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs)
+    at Object..node (node:internal/modules/cjs/loader:2099:18)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.require (node:internal/modules/cjs/loader:1686:12)
+    at require (node:internal/modules/helpers:157:16)
+    at requireWithFriendlyError (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:102:10)
+    at Object.<anonymous> (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:133:22)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10) {
+  code: 'ERR_DLOPEN_FAILED'
+}
+
+Node.js v24.24.0
+✖ tests/g-03.mjs (105.497333ms)
+node:internal/modules/cjs/loader:2099
+  return process.dlopen(module, path.toNamespacedPath(filename));
+                 ^
+
+Error: dlopen(/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node, 0x0001): tried: '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs), '/System/Volumes/Preboot/Cryptexes/OS/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (no such file), '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs)
+    at Object..node (node:internal/modules/cjs/loader:2099:18)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.require (node:internal/modules/cjs/loader:1686:12)
+    at require (node:internal/modules/helpers:157:16)
+    at requireWithFriendlyError (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:102:10)
+    at Object.<anonymous> (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:133:22)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10) {
+  code: 'ERR_DLOPEN_FAILED'
+}
+
+Node.js v24.24.0
+✖ tests/g-04.mjs (104.12425ms)
+node:internal/modules/cjs/loader:2099
+  return process.dlopen(module, path.toNamespacedPath(filename));
+                 ^
+
+Error: dlopen(/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node, 0x0001): tried: '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs), '/System/Volumes/Preboot/Cryptexes/OS/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (no such file), '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs)
+    at Object..node (node:internal/modules/cjs/loader:2099:18)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.require (node:internal/modules/cjs/loader:1686:12)
+    at require (node:internal/modules/helpers:157:16)
+    at requireWithFriendlyError (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:102:10)
+    at Object.<anonymous> (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:133:22)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10) {
+  code: 'ERR_DLOPEN_FAILED'
+}
+
+Node.js v24.24.0
+✖ tests/g-05.mjs (104.834125ms)
+✔ 千分概率分段、独立保底、免费十连及扣款 (1.228334ms)
+✔ 重复变碎片，升级受限，装备须持有 (0.068084ms)
+node:internal/modules/cjs/loader:2099
+  return process.dlopen(module, path.toNamespacedPath(filename));
+                 ^
+
+Error: dlopen(/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node, 0x0001): tried: '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs), '/System/Volumes/Preboot/Cryptexes/OS/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (no such file), '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs)
+    at Object..node (node:internal/modules/cjs/loader:2099:18)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.require (node:internal/modules/cjs/loader:1686:12)
+    at require (node:internal/modules/helpers:157:16)
+    at requireWithFriendlyError (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:102:10)
+    at Object.<anonymous> (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:133:22)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10) {
+  code: 'ERR_DLOPEN_FAILED'
+}
+
+Node.js v24.24.0
+✖ tests/h-02.mjs (104.04225ms)
+✔ 猎犬和信鸽各六档，几何范围有限 (3.081542ms)
+✔ 不可装备未获得或所属卡池错误的藏品，校验保底顺序 (0.298125ms)
+✔ 兵器、武艺和随从在黑风寨共同生效 (1.0295ms)
+✔ 旧档延续、升级后保留并拒绝无效扣款 (0.973458ms)
+✔ 相同施法输入下，清心篇使第二次剑阵提前约 0.8 秒 (1.859292ms)
+✔ 格挡仅作用于普通攻击，受击保护不触发闪避提示 (0.165334ms)
+node:internal/modules/cjs/loader:2099
+  return process.dlopen(module, path.toNamespacedPath(filename));
+                 ^
+
+Error: dlopen(/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node, 0x0001): tried: '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs), '/System/Volumes/Preboot/Cryptexes/OS/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (no such file), '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs)
+    at Object..node (node:internal/modules/cjs/loader:2099:18)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.require (node:internal/modules/cjs/loader:1686:12)
+    at require (node:internal/modules/helpers:157:16)
+    at requireWithFriendlyError (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:102:10)
+    at Object.<anonymous> (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:133:22)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10) {
+  code: 'ERR_DLOPEN_FAILED'
+}
+
+Node.js v24.24.0
+✖ tests/i-02.mjs (119.391375ms)
+node:internal/modules/cjs/loader:2099
+  return process.dlopen(module, path.toNamespacedPath(filename));
+                 ^
+
+Error: dlopen(/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node, 0x0001): tried: '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs), '/System/Volumes/Preboot/Cryptexes/OS/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (no such file), '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs)
+    at Object..node (node:internal/modules/cjs/loader:2099:18)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.require (node:internal/modules/cjs/loader:1686:12)
+    at require (node:internal/modules/helpers:157:16)
+    at requireWithFriendlyError (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:102:10)
+    at Object.<anonymous> (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:133:22)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10) {
+  code: 'ERR_DLOPEN_FAILED'
+}
+
+Node.js v24.24.0
+✖ tests/i-03.mjs (102.8325ms)
+✔ 四链同步伸缩，悬点固定在105米 (3.637958ms)
+✔ 过渡中禁止重复提交，落点失效后保留原层 (0.286667ms)
+✔ 双向升降海拔连续单调且停靠准确 (0.491709ms)
+✔ 四个铁链悬点对齐不动的顶棚，出口留空 (3.689417ms)
+node:internal/modules/cjs/loader:2099
+  return process.dlopen(module, path.toNamespacedPath(filename));
+                 ^
+
+Error: dlopen(/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node, 0x0001): tried: '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs), '/System/Volumes/Preboot/Cryptexes/OS/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (no such file), '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs)
+    at Object..node (node:internal/modules/cjs/loader:2099:18)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.require (node:internal/modules/cjs/loader:1686:12)
+    at require (node:internal/modules/helpers:157:16)
+    at requireWithFriendlyError (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:102:10)
+    at Object.<anonymous> (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:133:22)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10) {
+  code: 'ERR_DLOPEN_FAILED'
+}
+
+Node.js v24.24.0
+✖ tests/l-05.mjs (69.459625ms)
+✔ 普通新档与旧档缺省生活状态一致，空手不能卖菜、欠款买种 (0.455125ms)
+✔ 村县往返两日，逐步经真实存档格式往返，钱货与次数守恒 (0.580458ms)
+✔ 开市与收摊边界，错过市集保留青菜并记得邻里代送，次日可卖 (0.083333ms)
+✔ 损坏的生活记录不可产生负数物品或余额 (0.028125ms)
+✔ 三种树和三款亭阁有不同剪影，重复生成稳定 (1.194167ms)
+✔ sky 扩展区有地面碰撞，锚点可站立 (38.047208ms)
+✔ surface 扩展区有地面碰撞，锚点可站立 (47.673666ms)
+✔ depths 扩展区有地面碰撞，锚点可站立 (5.330333ms)
+✔ 加长的天空主路可双向走完，角色不会陷入路面 (195.213583ms)
+✔ 石阶与主路之间有铺路空间，两侧支路各自独立 (0.298917ms)
+✔ 连续坡面两端与林地和台面齐平 (1.928792ms)
+✔ 六条支路步行上下、主路及药箱可达 (6382.123041ms)
+✔ 大朝殿 四门双向通行，墙面阻挡 (2595.702542ms)
+✔ 溪水县衙 四门双向通行，墙面阻挡 (2634.788625ms)
+✔ 无事件旧档可读，新增任务事件顺序跨会话保持 (0.832291ms)
+✔ 拒绝损坏的任务事件 (0.103792ms)
+✔ 初始乡民，未知、重复和越序事件不改变进度或物品 (0.485875ms)
+✔ 七阶段仅在全部目标满足时结算，采集顺序自由且不可重复领奖 (0.752458ms)
+✔ 归还药箱、查案消耗材料，交差后两宝匣各结算一次 (0.275833ms)
+✔ 九类目标可见、脚底在原点，模型形状或配色不同 (2.309125ms)
+node:internal/modules/cjs/loader:2099
+  return process.dlopen(module, path.toNamespacedPath(filename));
+                 ^
+
+Error: dlopen(/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node, 0x0001): tried: '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs), '/System/Volumes/Preboot/Cryptexes/OS/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (no such file), '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs)
+    at Object..node (node:internal/modules/cjs/loader:2099:18)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.require (node:internal/modules/cjs/loader:1686:12)
+    at require (node:internal/modules/helpers:157:16)
+    at requireWithFriendlyError (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:102:10)
+    at Object.<anonymous> (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:133:22)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10) {
+  code: 'ERR_DLOPEN_FAILED'
+}
+
+Node.js v24.24.0
+✖ tests/q-03.mjs (52.143083ms)
+node:internal/modules/cjs/loader:2099
+  return process.dlopen(module, path.toNamespacedPath(filename));
+                 ^
+
+Error: dlopen(/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node, 0x0001): tried: '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs), '/System/Volumes/Preboot/Cryptexes/OS/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (no such file), '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs)
+    at Object..node (node:internal/modules/cjs/loader:2099:18)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.require (node:internal/modules/cjs/loader:1686:12)
+    at require (node:internal/modules/helpers:157:16)
+    at requireWithFriendlyError (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:102:10)
+    at Object.<anonymous> (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:133:22)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10) {
+  code: 'ERR_DLOPEN_FAILED'
+}
+
+Node.js v24.24.0
+✖ tests/r-01.mjs (134.463ms)
+✔ 旧主档不搬迁，三个槽位及上一次成功快照互不影响 (1.568292ms)
+✔ 备份能恢复损坏的快照，未来版本即便有备份也不自动覆盖 (0.200375ms)
+✔ 导出后可跨槽导入，损坏、未知版本与非法数值均不污染原档 (0.475041ms)
+✔ 存储不可用或容量不足时不报告成功、不丢主档 (0.130291ms)
+✔ 同槽的过期会话不可覆盖进度，导入、重开及恢复需以当前文件为准 (0.09025ms)
+✔ 备份写入后主档写入失败，上一份可恢复记录和当前档均保留 (0.195208ms)
+node:internal/modules/cjs/loader:2099
+  return process.dlopen(module, path.toNamespacedPath(filename));
+                 ^
+
+Error: dlopen(/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node, 0x0001): tried: '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs), '/System/Volumes/Preboot/Cryptexes/OS/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (no such file), '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs)
+    at Object..node (node:internal/modules/cjs/loader:2099:18)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.require (node:internal/modules/cjs/loader:1686:12)
+    at require (node:internal/modules/helpers:157:16)
+    at requireWithFriendlyError (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:102:10)
+    at Object.<anonymous> (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:133:22)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10) {
+  code: 'ERR_DLOPEN_FAILED'
+}
+
+Node.js v24.24.0
+✖ tests/r-03.mjs (46.963042ms)
+✔ 桌面离线根页面、试炼参数和打包资源解析到包内相对路径 (0.314875ms)
+✔ 桌面离线资源只允许指定来源与资源范围，不允许还原为合法路径的越界路径 (0.058625ms)
+node:internal/modules/cjs/loader:2099
+  return process.dlopen(module, path.toNamespacedPath(filename));
+                 ^
+
+Error: dlopen(/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node, 0x0001): tried: '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs), '/System/Volumes/Preboot/Cryptexes/OS/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (no such file), '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs)
+    at Object..node (node:internal/modules/cjs/loader:2099:18)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.require (node:internal/modules/cjs/loader:1686:12)
+    at require (node:internal/modules/helpers:157:16)
+    at requireWithFriendlyError (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:102:10)
+    at Object.<anonymous> (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:133:22)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10) {
+  code: 'ERR_DLOPEN_FAILED'
+}
+
+Node.js v24.24.0
+✖ tests/r-05.mjs (46.935375ms)
+node:internal/modules/cjs/loader:2099
+  return process.dlopen(module, path.toNamespacedPath(filename));
+                 ^
+
+Error: dlopen(/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node, 0x0001): tried: '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs), '/System/Volumes/Preboot/Cryptexes/OS/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (no such file), '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs)
+    at Object..node (node:internal/modules/cjs/loader:2099:18)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.require (node:internal/modules/cjs/loader:1686:12)
+    at require (node:internal/modules/helpers:157:16)
+    at requireWithFriendlyError (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:102:10)
+    at Object.<anonymous> (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:133:22)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10) {
+  code: 'ERR_DLOPEN_FAILED'
+}
+
+Node.js v24.24.0
+✖ tests/r-06.mjs (48.935166ms)
+node:internal/modules/cjs/loader:2099
+  return process.dlopen(module, path.toNamespacedPath(filename));
+                 ^
+
+Error: dlopen(/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node, 0x0001): tried: '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs), '/System/Volumes/Preboot/Cryptexes/OS/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (no such file), '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs)
+    at Object..node (node:internal/modules/cjs/loader:2099:18)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.require (node:internal/modules/cjs/loader:1686:12)
+    at require (node:internal/modules/helpers:157:16)
+    at requireWithFriendlyError (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:102:10)
+    at Object.<anonymous> (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:133:22)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10) {
+  code: 'ERR_DLOPEN_FAILED'
+}
+
+Node.js v24.24.0
+✖ tests/r-07.mjs (57.874167ms)
+node:internal/modules/cjs/loader:2099
+  return process.dlopen(module, path.toNamespacedPath(filename));
+                 ^
+
+Error: dlopen(/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node, 0x0001): tried: '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs), '/System/Volumes/Preboot/Cryptexes/OS/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (no such file), '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs)
+    at Object..node (node:internal/modules/cjs/loader:2099:18)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.require (node:internal/modules/cjs/loader:1686:12)
+    at require (node:internal/modules/helpers:157:16)
+    at requireWithFriendlyError (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:102:10)
+    at Object.<anonymous> (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:133:22)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10) {
+  code: 'ERR_DLOPEN_FAILED'
+}
+
+Node.js v24.24.0
+✖ tests/r-08.mjs (53.790541ms)
+✔ 直行与斜行移动等速，松开疾行恢复普通速度 (12.774958ms)
+✔ 疾行不穿薄墙，复位后首跳和再次接地 (3.452166ms)
+node:internal/modules/cjs/loader:2099
+  return process.dlopen(module, path.toNamespacedPath(filename));
+                 ^
+
+Error: dlopen(/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node, 0x0001): tried: '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs), '/System/Volumes/Preboot/Cryptexes/OS/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (no such file), '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs)
+    at Object..node (node:internal/modules/cjs/loader:2099:18)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.require (node:internal/modules/cjs/loader:1686:12)
+    at require (node:internal/modules/helpers:157:16)
+    at requireWithFriendlyError (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:102:10)
+    at Object.<anonymous> (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:133:22)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10) {
+  code: 'ERR_DLOPEN_FAILED'
+}
+
+Node.js v24.24.0
+✖ tests/r-10.mjs (104.308667ms)
+node:internal/modules/cjs/loader:2099
+  return process.dlopen(module, path.toNamespacedPath(filename));
+                 ^
+
+Error: dlopen(/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node, 0x0001): tried: '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs), '/System/Volumes/Preboot/Cryptexes/OS/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (no such file), '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs)
+    at Object..node (node:internal/modules/cjs/loader:2099:18)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.require (node:internal/modules/cjs/loader:1686:12)
+    at require (node:internal/modules/helpers:157:16)
+    at requireWithFriendlyError (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:102:10)
+    at Object.<anonymous> (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:133:22)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10) {
+  code: 'ERR_DLOPEN_FAILED'
+}
+
+Node.js v24.24.0
+✖ tests/s1-01.mjs (45.021667ms)
+✔ 三岛、林地、洞穴与锚点完整 (0.431125ms)
+✔ 层内互通假设下，每个有向通道都有有效落点，各层可达并能返程 (0.093375ms)
+✔ 扩大后的三层半径、桥间距和锚点边界余量 (0.097792ms)
+✔ 各层写入、重建、清档 (0.940375ms)
+✔ 存储不可用 (0.048708ms)
+✔ 损坏数据与高版本保护 (0.090541ms)
+{
+  fps: 30,
+  peak: 1.2666666703298688,
+  columns: 'tick,jump,y,vy,grounded',
+  trace: '[[0,1,0.1417,7.6,0],[1,0,0.2617,7.2,0],[2,0,0.375,6.8,0],[3,0,0.4817,6.4,0],[4,0,0.5817,6,0],[5,1,0.675,5.6,0],[6,0,0.7617,5.2,0],[7,0,0.8417,4.8,0],[8,0,0.915,4.4,0],[9,0,0.9817,4,0],[10,0,1.0417,3.6,0],[11,0,1.095,3.2,0],[12,0,1.1417,2.8,0],[13,0,1.1817,2.4,0],[14,0,1.215,2,0],[15,0,1.2417,1.6,0],[16,0,1.2617,1.2,0],[17,0,1.275,0.8,0],[18,0,1.2817,0.4,0],[19,0,1.2817,0,0],[20,0,1.275,-0.4,0],[21,0,1.2617,-0.8,0],[22,0,1.2417,-1.2,0],[23,0,1.215,-1.6,0],[24,0,1.1817,-2,0],[25,0,1.1417,-2.4,0],[26,0,1.095,-2.8,0],[27,0,1.0417,-3.2,0],[28,0,0.9817,-3.6,0],[29,0,0.915,-4,0],[30,0,0.8417,-4.4,0],[31,0,0.7617,-4.8,0],[32,0,0.675,-5.2,0],[33,0,0.5817,-5.6,0],[34,0,0.4817,-6,0],[35,0,0.375,-6.4,0],[36,0,0.2617,-6.8,0],[37,0,0.1417,-7.2,0],[38,0,0.015,0,1]]'
+}
+{
+  fps: 60,
+  peak: 1.2666666703298688,
+  columns: 'tick,jump,y,vy,grounded',
+  trace: '[[0,1,0.1417,7.6,0],[1,0,0.2617,7.2,0],[2,0,0.375,6.8,0],[3,0,0.4817,6.4,0],[4,0,0.5817,6,0],[5,1,0.675,5.6,0],[6,0,0.7617,5.2,0],[7,0,0.8417,4.8,0],[8,0,0.915,4.4,0],[9,0,0.9817,4,0],[10,0,1.0417,3.6,0],[11,0,1.095,3.2,0],[12,0,1.1417,2.8,0],[13,0,1.1817,2.4,0],[14,0,1.215,2,0],[15,0,1.2417,1.6,0],[16,0,1.2617,1.2,0],[17,0,1.275,0.8,0],[18,0,1.2817,0.4,0],[19,0,1.2817,0,0],[20,0,1.275,-0.4,0],[21,0,1.2617,-0.8,0],[22,0,1.2417,-1.2,0],[23,0,1.215,-1.6,0],[24,0,1.1817,-2,0],[25,0,1.1417,-2.4,0],[26,0,1.095,-2.8,0],[27,0,1.0417,-3.2,0],[28,0,0.9817,-3.6,0],[29,0,0.915,-4,0],[30,0,0.8417,-4.4,0],[31,0,0.7617,-4.8,0],[32,0,0.675,-5.2,0],[33,0,0.5817,-5.6,0],[34,0,0.4817,-6,0],[35,0,0.375,-6.4,0],[36,0,0.2617,-6.8,0],[37,0,0.1417,-7.2,0],[38,0,0.015,0,1]]'
+}
+{
+  fps: 120,
+  peak: 1.2666666703298688,
+  columns: 'tick,jump,y,vy,grounded',
+  trace: '[[0,1,0.1417,7.6,0],[1,0,0.2617,7.2,0],[2,0,0.375,6.8,0],[3,0,0.4817,6.4,0],[4,0,0.5817,6,0],[5,1,0.675,5.6,0],[6,0,0.7617,5.2,0],[7,0,0.8417,4.8,0],[8,0,0.915,4.4,0],[9,0,0.9817,4,0],[10,0,1.0417,3.6,0],[11,0,1.095,3.2,0],[12,0,1.1417,2.8,0],[13,0,1.1817,2.4,0],[14,0,1.215,2,0],[15,0,1.2417,1.6,0],[16,0,1.2617,1.2,0],[17,0,1.275,0.8,0],[18,0,1.2817,0.4,0],[19,0,1.2817,0,0],[20,0,1.275,-0.4,0],[21,0,1.2617,-0.8,0],[22,0,1.2417,-1.2,0],[23,0,1.215,-1.6,0],[24,0,1.1817,-2,0],[25,0,1.1417,-2.4,0],[26,0,1.095,-2.8,0],[27,0,1.0417,-3.2,0],[28,0,0.9817,-3.6,0],[29,0,0.915,-4,0],[30,0,0.8417,-4.4,0],[31,0,0.7617,-4.8,0],[32,0,0.675,-5.2,0],[33,0,0.5817,-5.6,0],[34,0,0.4817,-6,0],[35,0,0.375,-6.4,0],[36,0,0.2617,-6.8,0],[37,0,0.1417,-7.2,0],[38,0,0.015,0,1]]'
+}
+✔ 模拟 30 Hz 渲染，复位后接地首跳、禁止二跳并落地 (7.774042ms)
+✔ 模拟 60 Hz 渲染，复位后接地首跳、禁止二跳并落地 (0.563458ms)
+✔ 模拟 120 Hz 渲染，复位后接地首跳、禁止二跳并落地 (0.664667ms)
+✔ 脚底落点检查、墙体阻挡及非法复位回退 (5.851833ms)
+✔ 走出平台后回到最近安全点 (3.241958ms)
+✔ 沿 15 度缓坡上行 (1.212375ms)
+{ round: 1, live: 1, peak: 2 }
+{ round: 2, live: 1, peak: 2 }
+{ round: 3, live: 1, peak: 2 }
+{ round: 4, live: 1, peak: 2 }
+{ round: 5, live: 1, peak: 2 }
+{ round: 6, live: 1, peak: 2 }
+{ round: 7, live: 1, peak: 2 }
+{ round: 8, live: 1, peak: 2 }
+{ round: 9, live: 1, peak: 2 }
+{ round: 10, live: 1, peak: 2 }
+✔ prepare 失败保留旧层、释放候选并可重试 (0.5005ms)
+✔ validate 失败保留旧层、释放候选并可重试 (0.043417ms)
+✔ commit 失败保留旧层、释放候选并可重试 (0.035459ms)
+✔ 加载期间拒绝重复触发，跨层后拒绝原入口 (0.081875ms)
+✔ 销毁取消加载，迟到结果释放且不能提交 (0.06825ms)
+✔ 十轮三层往返，每次先验落点再提交和释放，最多两层共存 (0.916833ms)
+node:internal/modules/cjs/loader:2099
+  return process.dlopen(module, path.toNamespacedPath(filename));
+                 ^
+
+Error: dlopen(/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node, 0x0001): tried: '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs), '/System/Volumes/Preboot/Cryptexes/OS/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (no such file), '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs)
+    at Object..node (node:internal/modules/cjs/loader:2099:18)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.require (node:internal/modules/cjs/loader:1686:12)
+    at require (node:internal/modules/helpers:157:16)
+    at requireWithFriendlyError (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:102:10)
+    at Object.<anonymous> (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:133:22)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10) {
+  code: 'ERR_DLOPEN_FAILED'
+}
+
+Node.js v24.24.0
+✖ tests/s1-06.mjs (72.380334ms)
+✔ 河岸连续，桥头在岸上，山道衔接观前平台 (0.433042ms)
+✖ 水车转动，街道和桥梁留空 (3.536208ms)
+✔ 河湖、瀑布和雾滴覆盖范围与资源回收 (1.888083ms)
+✔ 山脉留出东西大道与登山通道 (24.500542ms)
+✔ 林地过桥上山并原路返回 (6383.492542ms)
+✔ 穿云时中心留空，结束释放材质和网格 (0.919709ms)
+✔ 昼夜天气按游戏时钟循环，雨不会进入地下 (0.355209ms)
+ℹ {"morning":{"minutes":480,"period":"白昼","weather":"晴","daylight":1,"twilight":0,"rain":0,"fog":0},"rain":{"minutes":840,"period":"白昼","weather":"雨","daylight":1,"twilight":0,"rain":1,"fog":0.6},"night":{"minutes":1200,"period":"夜晚","weather":"晴","daylight":0,"twilight":0,"rain":0,"fog":0},"cave":{"minutes":840,"period":"白昼","weather":"洞中","daylight":1,"twilight":0,"rain":0,"fog":0}}
+✔ 市集、山门、秘洞、矿脉与宫殿模型足点和范围 (4.135625ms)
+ℹ {"kind":"trader","size":{"x":2.3849998712539673,"y":2.284999903291464,"z":1.6600000150501728},"base":0}
+ℹ {"kind":"smith","size":{"x":2.201903585344553,"y":1.6220000311732292,"z":0.8924999833106995},"base":0}
+ℹ {"kind":"healer","size":{"x":1.3377504702657461,"y":1.7754999846220016,"z":1.0014999769628048},"base":0}
+ℹ {"kind":"master","size":{"x":1.030927449464798,"y":2.042927496135235,"z":0.6515000071376562},"base":0}
+ℹ {"kind":"child","size":{"x":1.286000020802021,"y":1.3589999452233315,"z":0.668000016361475},"base":0}
+ℹ {"kind":"miner","size":{"x":1.5394792295992374,"y":1.8000000566244125,"z":0.7790000028908253},"base":0}
+ℹ {"kind":"vein","size":{"x":2.1700000166893005,"y":1.6976200006902218,"z":0.9967425018548965},"base":0}
+ℹ {"kind":"ruin","size":{"x":5.203999876976013,"y":3.687210291624069,"z":1.3485000133514404},"base":0}
+ℹ {"kind":"cave","size":{"x":7.813999772071838,"y":4.512000098824501,"z":4.26800000667572},"base":0}
+ℹ {"kind":"shrine","size":{"x":1.8300000429153442,"y":1.7974615395069122,"z":0.9150000214576721},"base":0}
+✔ 十殿、村落和地下地标均在正确层，标识不得与第一章冲突 (0.480709ms)
+node:internal/modules/cjs/loader:2099
+  return process.dlopen(module, path.toNamespacedPath(filename));
+                 ^
+
+Error: dlopen(/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node, 0x0001): tried: '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs), '/System/Volumes/Preboot/Cryptexes/OS/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (no such file), '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' (code signature in <E5185DC9-BE0D-31EA-A787-F78A46EF0F04> '/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs)
+    at Object..node (node:internal/modules/cjs/loader:2099:18)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.require (node:internal/modules/cjs/loader:1686:12)
+    at require (node:internal/modules/helpers:157:16)
+    at requireWithFriendlyError (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:102:10)
+    at Object.<anonymous> (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/node_modules/rollup/dist/native.js:133:22)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10) {
+  code: 'ERR_DLOPEN_FAILED'
+}
+
+Node.js v24.24.0
+✖ tests/w-04.mjs (72.347292ms)
+ℹ tests 104
+ℹ suites 0
+ℹ pass 82
+ℹ fail 22
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 21725.2315
+
+✖ failing tests:
+
+test at tests/b-05.mjs:1:1
+✖ tests/b-05.mjs (48.156958ms)
+  'test failed'
+
+test at tests/b-06.mjs:1:1
+✖ tests/b-06.mjs (45.0035ms)
+  'test failed'
+
+test at tests/d-01.mjs:7:1
+✖ 溪水县开局，三地通过关道和矿道双向连接，驿站锚点保持兼容 (0.944084ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    {
+      depths: '东山矿场',
+  +   sky: '西岭山道',
+  -   sky: '皇城山道',
+      surface: '溪水县'
+    }
+  
+      at TestContext.<anonymous> (file:///Users/yu/code/vibe-coding/codex-gen-games/games/skylands/tests/d-01.mjs:9:10)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.start (node:internal/test_runner/test:1292:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: { sky: '西岭山道', surface: '溪水县', depths: '东山矿场' },
+    expected: { sky: '皇城山道', surface: '溪水县', depths: '东山矿场' },
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at tests/g-03.mjs:1:1
+✖ tests/g-03.mjs (105.497333ms)
+  'test failed'
+
+test at tests/g-04.mjs:1:1
+✖ tests/g-04.mjs (104.12425ms)
+  'test failed'
+
+test at tests/g-05.mjs:1:1
+✖ tests/g-05.mjs (104.834125ms)
+  'test failed'
+
+test at tests/h-02.mjs:1:1
+✖ tests/h-02.mjs (104.04225ms)
+  'test failed'
+
+test at tests/i-02.mjs:1:1
+✖ tests/i-02.mjs (119.391375ms)
+  'test failed'
+
+test at tests/i-03.mjs:1:1
+✖ tests/i-03.mjs (102.8325ms)
+  'test failed'
+
+test at tests/l-05.mjs:1:1
+✖ tests/l-05.mjs (69.459625ms)
+  'test failed'
+
+test at tests/q-03.mjs:1:1
+✖ tests/q-03.mjs (52.143083ms)
+  'test failed'
+
+test at tests/r-01.mjs:1:1
+✖ tests/r-01.mjs (134.463ms)
+  'test failed'
+
+test at tests/r-03.mjs:1:1
+✖ tests/r-03.mjs (46.963042ms)
+  'test failed'
+
+test at tests/r-05.mjs:1:1
+✖ tests/r-05.mjs (46.935375ms)
+  'test failed'
+
+test at tests/r-06.mjs:1:1
+✖ tests/r-06.mjs (48.935166ms)
+  'test failed'
+
+test at tests/r-07.mjs:1:1
+✖ tests/r-07.mjs (57.874167ms)
+  'test failed'
+
+test at tests/r-08.mjs:1:1
+✖ tests/r-08.mjs (53.790541ms)
+  'test failed'
+
+test at tests/r-10.mjs:1:1
+✖ tests/r-10.mjs (104.308667ms)
+  'test failed'
+
+test at tests/s1-01.mjs:1:1
+✖ tests/s1-01.mjs (45.021667ms)
+  'test failed'
+
+test at tests/s1-06.mjs:1:1
+✖ tests/s1-06.mjs (72.380334ms)
+  'test failed'
+
+test at tests/v-02.mjs:6:1
+✖ 水车转动，街道和桥梁留空 (3.536208ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(Math.abs(z - lane) > d / 2 + 1)
+  
+      at TestContext.<anonymous> (file:///Users/yu/code/vibe-coding/codex-gen-games/games/skylands/tests/v-02.mjs:17:43)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.start (node:internal/test_runner/test:1292:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/w-04.mjs:1:1
+✖ tests/w-04.mjs (72.347292ms)
+  'test failed'

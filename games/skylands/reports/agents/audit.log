@@ -1,0 +1,4 @@
+SHA256 matched all 183 original runtime, resource, contract and non-architecture test files in snapshot
+80 original task IDs, goals, owners, write scopes, dependencies, acceptance criteria, checks and evidence unchanged
+Original check commands and non-QA package settings unchanged
+Groups: {'current': 12, 'compat': 37, 'legacy': 25}

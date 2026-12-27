@@ -1,0 +1,47 @@
+{
+  "sessions": [
+    {
+      "role": "producer",
+      "usage": {
+        "input_tokens": 2629339,
+        "cached_input_tokens": 2546056,
+        "output_tokens": 11539,
+        "uncached_input_tokens": 83283,
+        "first_observed_input_tokens": 18690,
+        "total_tokens": 2640878
+      }
+    },
+    {
+      "role": "/root/walk",
+      "usage": {
+        "input_tokens": 246622,
+        "cached_input_tokens": 216981,
+        "output_tokens": 1021,
+        "uncached_input_tokens": 29641,
+        "first_observed_input_tokens": 18397,
+        "total_tokens": 247643
+      },
+      "rework_count": 0
+    },
+    {
+      "role": "/root/marketqa",
+      "usage": {
+        "input_tokens": 330492,
+        "cached_input_tokens": 315330,
+        "output_tokens": 3306,
+        "uncached_input_tokens": 15162,
+        "first_observed_input_tokens": 18483,
+        "total_tokens": 333798
+      },
+      "rework_count": 0
+    }
+  ],
+  "known_total": 3222319,
+  "dispatch_metrics": {
+    "dispatches": 2,
+    "missing_first_inputs": 0,
+    "mean_first_input_tokens": 18440.0,
+    "rework_count": 0,
+    "mean_reworks": 0.0
+  }
+}

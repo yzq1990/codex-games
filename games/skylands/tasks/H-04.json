@@ -1,0 +1,27 @@
+{
+  "id": "H-04",
+  "status": "done",
+  "owner": "architect",
+  "goal": "藏品契约与朝霞殿标记",
+  "depends_on": [
+    "G-05"
+  ],
+  "read": [
+    "contracts/runtime.ts",
+    "contracts/save.ts"
+  ],
+  "write": [
+    "contracts/save.ts",
+    "contracts/collection.ts",
+    "src/core/court.ts",
+    "src/core/preview.ts"
+  ],
+  "acceptance": [
+    "藏品契约与朝霞殿标记"
+  ],
+  "check": "h-04",
+  "evidence": [
+    "2026-12-20 node --test tests/h-04.mjs 通过，见 reports/cards/final.txt",
+    "reports/cards/qa/entry.png"
+  ]
+}

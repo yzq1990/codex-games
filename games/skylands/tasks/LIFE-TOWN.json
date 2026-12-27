@@ -1,0 +1,38 @@
+{
+  "id": "LIFE-TOWN",
+  "status": "done",
+  "goal": "生活导向与驿站仅追踪",
+  "owner": "systems",
+  "depends_on": [
+    "W-04"
+  ],
+  "read": [
+    "docs/STATE.md",
+    "src/core/map.ts"
+  ],
+  "write": [
+    "src/systems/menus.ts",
+    "src/systems/field.ts"
+  ],
+  "acceptance": [
+    "生活导向与驿站仅追踪",
+    "独立验证 life-town"
+  ],
+  "check": "life-town",
+  "evidence": [
+    "reports/life/verified.txt",
+    "reports/life/qa/README.md",
+    "reports/life/qa/map.png",
+    "reports/life/qa/title.png"
+  ],
+  "brief": {
+    "kind": "implement",
+    "decisions": [
+      "项目 docs/STATE.md#village，沿用 SKY-021 民间生活基线。"
+    ],
+    "pitfalls": [
+      "追踪不得重新开放传送或强制旧剧情。"
+    ],
+    "user_requirements": []
+  }
+}

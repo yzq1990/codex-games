@@ -1,0 +1,28 @@
+{
+  "id": "D-03",
+  "status": "blocked",
+  "goal": "隔离验证新旅程、旧档和场景界面",
+  "owner": "qa",
+  "depends_on": [
+    "W-04"
+  ],
+  "read": [
+    "contracts",
+    "docs/ARCHITECTURE.md"
+  ],
+  "write": [
+    "tests/d-01.mjs",
+    "tests/d-02.mjs",
+    "tests/d-03.mjs",
+    "tests/d-04.mjs",
+    "tests/d-05.mjs",
+    "reports/human/qa"
+  ],
+  "acceptance": [
+    "隔离验证新旅程、旧档和场景界面",
+    "独立验收 d-03"
+  ],
+  "check": "d-03",
+  "evidence": [],
+  "blocker": "SKY-021 变更设计基线。按 docs/PLAN.md 重定范围与验收后再排期。"
+}

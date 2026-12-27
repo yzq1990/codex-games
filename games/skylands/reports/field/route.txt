@@ -1,0 +1,114 @@
+main 领令巡游诸殿。四象归位后，北辰将赐下星辉。
+
+已完成 · 巡境令、盘缠 100 铜钱
+crane 白鹤负伤，请将鹤书带给云松观的玄素。
+
+已完成 · 鹤书在行囊中
+moonHall 月轮只在夜晚显现。可在舆图中休息至夜晚。
+
+已完成 · 月华、碎片 +3
+star 白昼七时至十七时方可引日入盏。
+
+已完成 · 日精、碎片 +3
+phoenix 朱雀镇南，玄武镇北。鸣凤属火，当栖何方？
+
+已完成 · 凤羽化为 40 灵石
+oracle 日月皆可藏于盘中。午后有雨，夜晚十九时起可采月华。
+
+已完成 · 装备碎片 +4
+north 巡境令现，星盘与凤羽、日精与月华相应。
+
+已完成 · 星辉化为 180 灵石
+warp market
+smith 炉火总熄，要用地下的赤铜引火，寒铁压阵。矿师钟叔就在矿道入口东边。
+
+已完成 · 失温的炉火
+healer 青叶温养心脉，一剂就够了。身上还有 20 铜钱。
+
+已完成 · 青木林气血上限 +20
+warp market
+child 风一吹灯就灭了。听说回声石门背后有一枚长明灯芯。
+
+已完成 · 桥头的灯
+warp summit
+master 松涛如潮。先纳清气，守于丹田，再徐徐吐出。
+
+已完成 · 鹤书已达，铜钱 +80
+
+已完成 · 云松观弟子，青木林回气 +1
+
+已完成 · 云松心法，剑阵伤害 +10
+warp grotto
+miner 北面两条矿脉各藏半句碑文。先读西面赤铜，再读东面寒铁，最后去北面的石门。
+
+已完成 · 获得矿镐
+vein1 西碑曰「火生于赤，先叩铜」
+
+已完成 · 赤铜已采集
+vein2 东碑曰「水藏于寒，后鸣铁」
+
+已完成 · 寒铁已采集
+ruin 穿过门向北走 19 米。
+
+已完成 · 石门开启，北侧洞窟已标在舆图上
+cave 岩壁映着千年前的灯影。
+
+已完成 · 取得灯芯与 60 灵石，去找阿灯
+warp market
+smith 炉火总熄，要用地下的赤铜引火，寒铁压阵。矿师钟叔就在矿道入口东边。
+
+已完成 · 失温的炉火
+
+已完成 · 铜钱 +120，青木林剑伤 +3
+warp market
+child 桥上的灯又亮了！
+
+已完成 · 桥头的灯
+
+已完成 · 点亮桥灯，铜钱 +120
+warp camp
+forge 借天火淬炼凡剑，需先请溪市石九锻造剑锋。
+
+已完成 · 青木林剑伤 +2
+{
+  version: 1,
+  collection: {
+    stones: 280,
+    shards: 10,
+    free: true,
+    levels: [
+      0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 0,
+      0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    slots: [ -1, -1, -1 ],
+    pity: [ [Array], [Array], [Array] ]
+  },
+  safeAnchor: { layer: 'sky', id: 'camp' },
+  position: [ -244, 0, 0 ],
+  yaw: 0,
+  openedChests: [],
+  visitedRegions: [ 'windward', 'pine-clearing', 'crystal-loop' ],
+  events: [],
+  campaign: [
+    'visit:camp',           'visit:ridge',
+    'visit:updraftLanding', 'visit:meadow',
+    'visit:market',         'visit:summit',
+    'visit:trail',          'visit:grotto',
+    'main',                 'crane',
+    'moonHall',             'star',
+    'phoenix',              'oracle',
+    'north',                'order',
+    'healer',               'lamp',
+    'letterSent',           'master',
+    'trained',              'miner',
+    'vein1',                'vein2',
+    'ruin',                 'cave',
+    'smith',                'child',
+    'forge',                'clock:939'
+  ],
+  played: 97,
+  savedAt: 1798117113883
+}
+PASS

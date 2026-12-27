@@ -1,0 +1,40 @@
+{
+  "id": "LIFE-01",
+  "status": "done",
+  "goal": "普通人采收、售菜、购种、跨日与旧档兼容",
+  "owner": "systems",
+  "depends_on": [
+    "W-04"
+  ],
+  "read": [
+    "docs/STATE.md",
+    "contracts/save.ts",
+    "src/save/index.ts"
+  ],
+  "write": [
+    "src/systems/life.ts",
+    "src/systems/chapter.ts",
+    "src/main.ts"
+  ],
+  "acceptance": [
+    "普通人采收、售菜、购种、跨日与旧档兼容",
+    "独立验证 life-01"
+  ],
+  "check": "life-01",
+  "evidence": [
+    "reports/life/verified.txt",
+    "reports/life/qa/README.md",
+    "reports/life/qa/browser.txt",
+    "reports/life/qa/morning.png"
+  ],
+  "brief": {
+    "kind": "implement",
+    "decisions": [
+      "项目 docs/STATE.md#ledger，沿用 SKY-021 民间生活基线。"
+    ],
+    "pitfalls": [
+      "旧 life1 余额为无符号值，跨来源支付要验证净额和回滚。"
+    ],
+    "user_requirements": []
+  }
+}

@@ -1,0 +1,12 @@
+✔ 三种树和三款亭阁有不同剪影，重复生成稳定 (3.689333ms)
+✔ sky 扩展区有地面碰撞，锚点可站立 (78.09875ms)
+✔ surface 扩展区有地面碰撞，锚点可站立 (31.715208ms)
+✔ depths 扩展区有地面碰撞，锚点可站立 (10.584125ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 248.054916

@@ -1,0 +1,25 @@
+{
+  "id": "R-04",
+  "status": "done",
+  "goal": "桌面离线运行壳与双平台打包",
+  "owner": "architect",
+  "read": [
+    "contracts"
+  ],
+  "write": [
+    "desktop",
+    "package.json",
+    "package-lock.json"
+  ],
+  "acceptance": [
+    "本地协议只允许已打包资源，禁止外链、任意读写与多实例",
+    "可退出、全屏，Mac 包复开保留存档，Windows 包核对入口与依赖"
+  ],
+  "depends_on": [
+    "I-03"
+  ],
+  "evidence": [
+    "2026-12-21 node --test tests/r-04.mjs 通过；首轮 Mac 离线跨进程恢复与两个资源包清单见 reports/release/shell/preflight.txt，最终包待再验"
+  ],
+  "check": "r-04"
+}

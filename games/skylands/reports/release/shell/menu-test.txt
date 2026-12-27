@@ -1,0 +1,75 @@
+
+> skylands@1.0.0-rc.1 test
+> tsc --noEmit && node --test tests/architecture.mjs
+
+仅预演 [['M-01', 'S1-02', 'S1-03'], ['M-02'], ['M-03', 'S1-01'], ['M-04', 'S1-04'], ['M-05', 'S1-05'], ['B-01', 'B-03', 'S1-06'], ['B-02', 'Q-00', 'Q-01'], ['B-04', 'S1-07'], ['B-05', 'Q-02', 'S2-02'], ['B-06', 'S2-01', 'S2-03'], ['C-01', 'Q-03', 'R-08'], ['C-02', 'S2-04'], ['L-01', 'L-02', 'S2-05'], ['L-03'], ['L-04'], ['L-05'], ['V-01'], ['V-02', 'V-03'], ['V-04'], ['V-05'], ['V-06'], ['G-01', 'G-02', 'G-03'], ['G-04'], ['G-05'], ['H-03'], ['H-04'], ['H-01', 'H-06'], ['H-02'], ['H-05'], ['I-01'], ['I-02'], ['I-03'], ['R-01', 'R-04'], ['R-02', 'R-03'], ['R-05'], ['R-06'], ['R-07']]
+✔ 任务有明确负责人、验收条件和独立行为测试入口 (1.215041ms)
+✔ 按项目路由校验技能、依赖和并发排批，不执行任务 (36.986375ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 64.209792
+
+> skylands@1.0.0-rc.1 build
+> tsc --noEmit && vite build
+
+vite v7.3.1 building client environment for production...
+transforming...
+✓ 58 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                           10.50 kB │ gzip:   3.60 kB
+dist/assets/brush-DNVK-Xut.woff2          45.25 kB
+dist/assets/architecture-BMBdY0vb.glb    387.56 kB
+dist/assets/nature-DZbi7rLB.glb          957.16 kB
+dist/assets/travellers-DooDW9gb.glb    1,124.85 kB
+dist/assets/index-ByeiLUzb.css            11.74 kB │ gzip:   3.93 kB
+dist/assets/preview-5bg_Lbju.css          11.83 kB │ gzip:   3.93 kB
+dist/assets/map-B-K4ax5q.js                6.80 kB │ gzip:   3.21 kB
+dist/assets/index-BKb1Q5rf.js             18.67 kB │ gzip:   8.50 kB
+dist/assets/title-BRhkzv0V.js             32.03 kB │ gzip:  14.11 kB
+dist/assets/preview-gzw4sGbq.js          162.91 kB │ gzip:  66.28 kB
+dist/assets/three-C9qsjI4-.js            546.54 kB │ gzip: 138.36 kB
+dist/assets/physics-ByaTtX8I.js        2,047.52 kB │ gzip: 751.08 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 456ms
+✔ 标题进入设置，键盘调节配乐，Esc 关闭并刷新保持 (1389.363959ms)
+Port 5173 is in use, trying another one...
+Port 5174 is in use, trying another one...
+✔ 标题实景创建、调小动效、窗口缩放、卸载与重新创建 (1731.465583ms)
+ℹ {"label":"normal","width":1280,"height":720,"colors":813}
+ℹ {"label":"reduced","width":900,"height":600,"colors":888}
+ℹ {"label":"reopened","width":900,"height":600,"colors":885}
+Port 5173 is in use, trying another one...
+159.0.8154.113 1440x900 @2
+┌─────────┬────────┬───────────┬────────┬────────────────────────────────┐
+│ (index) │ canvas │ listeners │ frames │ memory                         │
+├─────────┼────────┼───────────┼────────┼────────────────────────────────┤
+│ 0       │ 0      │ []        │ 0      │ { geometries: 0, textures: 0 } │
+│ 1       │ 0      │ []        │ 0      │ { geometries: 0, textures: 0 } │
+│ 2       │ 0      │ []        │ 0      │ { geometries: 0, textures: 0 } │
+│ 3       │ 0      │ []        │ 0      │ { geometries: 0, textures: 0 } │
+│ 4       │ 0      │ []        │ 0      │ { geometries: 0, textures: 0 } │
+│ 5       │ 0      │ []        │ 0      │ { geometries: 0, textures: 0 } │
+│ 6       │ 0      │ []        │ 0      │ { geometries: 0, textures: 0 } │
+│ 7       │ 0      │ []        │ 0      │ { geometries: 0, textures: 0 } │
+│ 8       │ 0      │ []        │ 0      │ { geometries: 0, textures: 0 } │
+│ 9       │ 0      │ []        │ 0      │ { geometries: 0, textures: 0 } │
+└─────────┴────────┴───────────┴────────┴────────────────────────────────┘
+✔ 十轮并发启动、渲染及销毁 (1275.2865ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1857.462625

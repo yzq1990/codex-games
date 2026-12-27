@@ -1,0 +1,10 @@
+✔ 凌霄殿 四门双向通行，墙面阻挡 (2058.751667ms)
+✔ 万松殿 四门双向通行，墙面阻挡 (2168.195166ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4410.81825

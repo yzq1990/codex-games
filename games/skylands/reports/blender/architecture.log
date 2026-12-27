@@ -1,0 +1,36 @@
+roof 1658 triangles
+roofLong 1850 triangles
+pillar 264 triangles
+lantern 256 triangles
+lamp 300 triangles
+window 276 triangles
+cloudWindow 276 triangles
+finial 444 triangles
+post 176 triangles
+INFO Draco is available, use library at /Applications/Blender.app/Contents/Resources/lib/libbf_intern_draco_bridge.dylib
+INFO MeshOptimizer is available, use library at /Applications/Blender.app/Contents/Resources/lib/libbf_intern_meshopt_bridge.dylib
+20:13:52 | INFO: Starting glTF 2.0 export
+20:13:52 | INFO: Extracting primitive: cloudWindow
+20:13:52 | INFO: Primitives created: 1
+20:13:52 | INFO: Extracting primitive: finial
+20:13:52 | INFO: Primitives created: 1
+20:13:52 | INFO: Extracting primitive: lamp
+20:13:52 | INFO: Primitives created: 1
+20:13:52 | INFO: Extracting primitive: lantern
+20:13:52 | INFO: Primitives created: 1
+20:13:52 | INFO: Extracting primitive: pillar
+20:13:52 | INFO: Primitives created: 1
+20:13:52 | INFO: Extracting primitive: post
+20:13:52 | INFO: Primitives created: 1
+20:13:52 | INFO: Extracting primitive: roof
+20:13:52 | INFO: Primitives created: 1
+20:13:52 | INFO: Extracting primitive: roofLong
+20:13:52 | INFO: Primitives created: 1
+20:13:52 | INFO: Extracting primitive: window
+20:13:52 | INFO: Primitives created: 1
+20:13:52 | INFO: Finished glTF 2.0 export in 0.026526927947998047 s
+
+Info: Saved as "architecture.blend"
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit

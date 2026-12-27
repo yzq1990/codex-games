@@ -1,0 +1,16 @@
+159.0.8154.59 http://localhost:5942/?trial=lift accelerated RAF, 84ms, E W S, no jump
+390 lift-78 {"layer":"sky","elevation":"0.015","x":"244.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"下降中","colliders":"2453","geometries":"28","textures":"1","lookYaw":"0.0000","altitude":"73.556"}
+390 lift-62 {"layer":"sky","elevation":"0.015","x":"244.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"下降中","colliders":"2453","geometries":"28","textures":"1","lookYaw":"0.0000","altitude":"57.237"}
+390 lift-49 {"layer":"sky","elevation":"0.015","x":"244.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"下降中","colliders":"2453","geometries":"28","textures":"1","lookYaw":"0.0000","altitude":"43.756"}
+390 lift-25 {"layer":"sky","elevation":"0.015","x":"244.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"下降中","colliders":"2453","geometries":"28","textures":"1","lookYaw":"0.0000","altitude":"20.342"}
+390 meadow {"layer":"surface","elevation":"0.015","x":"-34.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2171","geometries":"35","textures":"1"}
+390 way {"layer":"surface","elevation":"0.001","x":"-33.999","z":"-27.995","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2171","geometries":"35","textures":"1"}
+390 street {"layer":"surface","elevation":"-0.007","x":"-33.999","z":"-50.993","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2171","geometries":"35","textures":"1"}
+390 bank {"layer":"surface","elevation":"0.789","x":"-33.999","z":"-59.246","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2171","geometries":"35","textures":"1"}
+390 bridge {"layer":"surface","elevation":"1.200","x":"-33.999","z":"-66.112","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2171","geometries":"35","textures":"1"}
+390 foot {"layer":"surface","elevation":"-0.007","x":"-33.999","z":"-80.112","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2171","geometries":"35","textures":"1"}
+390 stairs {"layer":"surface","elevation":"9.658","x":"-33.999","z":"-105.848","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2171","geometries":"35","textures":"1"}
+390 climb {"layer":"surface","elevation":"17.586","x":"-33.999","z":"-123.027","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2171","geometries":"35","textures":"1"}
+390 gate {"layer":"surface","elevation":"23.487","x":"-33.999","z":"-135.811","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2171","geometries":"35","textures":"1"}
+390 summit {"layer":"surface","elevation":"24.000","x":"-34.000","z":"-145.029","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2171","geometries":"35","textures":"1"}
+390 side {"layer":"surface","elevation":"24.000","x":"-34.000","z":"-145.029","yaw":"-1.8480","distance":"8.20","state":"接地","colliders":"2171","geometries":"35","textures":"1"}

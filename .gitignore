@@ -6,4 +6,19 @@ __pycache__/
 reports/*.png
 reports/usage*.json
 
-games/
+# 其余游戏目录不入库。skylands 排除图片、模型和发行包。
+games/*
+!games/skylands/
+games/skylands/release/
+games/skylands/reports/release/baseline/candidate/
+games/skylands/**/*.png
+games/skylands/**/*.jpg
+games/skylands/**/*.jpeg
+games/skylands/**/*.gif
+games/skylands/**/*.webp
+games/skylands/**/*.ico
+games/skylands/**/*.icns
+games/skylands/**/*.svg
+games/skylands/**/*.glb
+games/skylands/**/*.blend
+games/skylands/**/*.woff2

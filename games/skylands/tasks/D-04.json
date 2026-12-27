@@ -1,0 +1,27 @@
+{
+  "id": "D-04",
+  "status": "blocked",
+  "goal": "驿路悬案七段主线、属性和皇城通行管理",
+  "owner": "systems",
+  "depends_on": [
+    "W-04"
+  ],
+  "read": [
+    "contracts",
+    "docs/ARCHITECTURE.md"
+  ],
+  "write": [
+    "src/main.ts",
+    "src/systems/story.ts",
+    "src/systems/chapter.ts",
+    "src/systems/menus.ts",
+    "src/systems/field.ts"
+  ],
+  "acceptance": [
+    "驿路悬案七段主线、属性和皇城通行管理",
+    "独立验收 d-04"
+  ],
+  "check": "d-04",
+  "evidence": [],
+  "blocker": "SKY-021 变更设计基线。按 docs/PLAN.md 重定范围与验收后再排期。"
+}

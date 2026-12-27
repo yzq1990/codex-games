@@ -1,0 +1,25 @@
+Apple M1
+159.0.8154.59
+1440 900 {
+  layer: 'sky',
+  x: '-244.000',
+  z: '0.000',
+  yaw: '0.0000',
+  distance: '16.00',
+  state: '接地',
+  colliders: '2135',
+  geometries: '4',
+  textures: '0'
+}
+820 640 {
+  layer: 'sky',
+  x: '-244.000',
+  z: '0.000',
+  yaw: '0.0000',
+  distance: '16.00',
+  state: '接地',
+  colliders: '2135',
+  geometries: '4',
+  textures: '0'
+}
+Chrome 新配置打开 http://localhost:5196/?trial，等待接地。1440.png 和 820.png 均符合预期，角色、守阁老人、交互提示及桥头清晰可见， HUD 文字无溢出。仅检查营地默认视角，未检查全图遮挡、帧耗时或长时游玩。

@@ -1,0 +1,23 @@
+{
+  "id": "V-02",
+  "status": "done",
+  "owner": "artist",
+  "goal": "街市水车与沿街村民",
+  "depends_on": [
+    "V-01"
+  ],
+  "read": [
+    "contracts/world.ts"
+  ],
+  "write": [
+    "src/art/village.ts"
+  ],
+  "acceptance": [
+    "街市水车与沿街村民"
+  ],
+  "check": "v-02",
+  "evidence": [
+    "2026-12-19 node --test tests/v-02.mjs 通过，见 reports/valley/checks.txt",
+    "reports/valley/view.png"
+  ]
+}

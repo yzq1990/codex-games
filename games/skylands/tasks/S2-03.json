@@ -1,0 +1,23 @@
+{
+  "id": "S2-03",
+  "status": "proposed",
+  "owner": "effects",
+  "goal": "分层照明和环境反馈",
+  "depends_on": [
+    "S1-07"
+  ],
+  "read": [
+    "docs/GDD.md",
+    "docs/ARCHITECTURE.md",
+    "contracts"
+  ],
+  "write": [
+    "src/effects"
+  ],
+  "acceptance": [
+    "三层轮廓可读",
+    "十次切层后灯光无累积"
+  ],
+  "check": "s2-03",
+  "evidence": []
+}

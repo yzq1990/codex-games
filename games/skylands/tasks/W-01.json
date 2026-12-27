@@ -1,0 +1,27 @@
+{
+  "id": "W-01",
+  "status": "done",
+  "goal": "昼夜晴雨与地下环境隔离",
+  "owner": "effects",
+  "depends_on": [
+    "I-03"
+  ],
+  "read": [
+    "contracts",
+    "docs/ARCHITECTURE.md"
+  ],
+  "write": [
+    "src/effects/atmosphere.ts",
+    "src/effects/weather.ts"
+  ],
+  "acceptance": [
+    "昼夜晴雨与地下环境隔离",
+    "独立行为检查 w-01"
+  ],
+  "check": "w-01",
+  "evidence": [
+    "2026-12-24 w-01 独立验收通过，见 reports/field/qa/browser.txt 与 reports/field/qa/README.md",
+    "npm run test:game 98 项通过，见 reports/field/regression.txt",
+    "新档三层实走 node reports/field/route.mjs 通过，见 reports/field/final-route.txt 与 reports/field/ 下截图"
+  ]
+}

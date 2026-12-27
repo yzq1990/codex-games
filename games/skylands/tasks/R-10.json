@@ -1,0 +1,23 @@
+{
+  "id": "R-10",
+  "status": "done",
+  "goal": "战斗静音跟随自定义按键",
+  "owner": "effects",
+  "read": [
+    "contracts"
+  ],
+  "write": [
+    "src/effects/strikes.ts"
+  ],
+  "acceptance": [
+    "重绑后仅新键控制静音，其他弹窗输入隔离"
+  ],
+  "depends_on": [
+    "R-03"
+  ],
+  "evidence": [
+    "2026-12-24 r-10 独立验收通过，见 reports/field/qa/browser.txt 与 reports/field/qa/README.md",
+    "npm run test:game 98 项通过，见 reports/field/regression.txt"
+  ],
+  "check": "r-10"
+}

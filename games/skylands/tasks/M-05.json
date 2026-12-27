@@ -1,0 +1,30 @@
+{
+  "id": "M-05",
+  "status": "done",
+  "owner": "architect",
+  "goal": "天空凌霄殿与林地万松殿",
+  "depends_on": [
+    "M-04"
+  ],
+  "read": [
+    "contracts/world.ts",
+    "contracts/runtime.ts",
+    "data/layers/index.ts"
+  ],
+  "write": [
+    "src/core/palaces.ts",
+    "src/core/relief.ts",
+    "src/core/landmarks.ts"
+  ],
+  "acceptance": [
+    "两殿四门可步行双向穿行",
+    "保留既有路线",
+    "双尺寸实景检查"
+  ],
+  "check": "m-05",
+  "evidence": [
+    "2026-12-18 node --test tests/m-05.mjs 两项通过，见 reports/palaces/checks.txt",
+    "Chrome 双尺寸南北门 reports/palaces/qa/browser.txt 与东西门 reports/palaces/sides.txt 通过",
+    "十轮往返及刷新 reports/palaces/journey.txt 通过"
+  ]
+}

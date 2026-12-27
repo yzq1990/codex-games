@@ -1,0 +1,41 @@
+159.0.8154.59 http://localhost:5942/?trial 1440x900, accelerated RAF, 5 physics steps/frame
+1 01-camp {"layer":"sky","elevation":"0.015","x":"-244.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2453","geometries":"26","textures":"1"}
+1 02-ridge {"layer":"sky","elevation":"-0.005","x":"-0.109","z":"-0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2453","geometries":"26","textures":"1"}
+1 03-drop {"layer":"sky","elevation":"-0.000","x":"243.370","z":"-0.001","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2453","geometries":"30","textures":"1"}
+[] {
+  layer: 'sky',
+  elevation: '-0.000',
+  x: '243.370',
+  z: '-0.001',
+  yaw: '0.0000',
+  distance: '11.46',
+  state: '接地',
+  colliders: '2453',
+  geometries: '30',
+  textures: '1'
+}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: sky 资源计数变化
++ actual - expected
+
+  {
+    colliders: 2453,
++   geometries: 30,
+-   geometries: 26,
+    textures: 1
+  }
+
+    at capture (file:///Users/yu/code/vibe-coding/codex-gen-games/games/skylands/tests/.valley-journey.mjs:42:12)
+    at async file:///Users/yu/code/vibe-coding/codex-gen-games/games/skylands/tests/.valley-journey.mjs:91:5 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: { colliders: 2453, geometries: 30, textures: 1 },
+  expected: { colliders: 2453, geometries: 26, textures: 1 },
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.14.0

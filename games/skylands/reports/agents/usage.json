@@ -1,0 +1,24 @@
+{
+  "sessions": [
+    {
+      "role": "/root/sky_dispatch",
+      "usage": {
+        "input_tokens": 430653,
+        "cached_input_tokens": 405607,
+        "output_tokens": 3693,
+        "uncached_input_tokens": 25046,
+        "first_observed_input_tokens": 18630,
+        "total_tokens": 434346
+      },
+      "rework_count": 0
+    }
+  ],
+  "known_total": 434346,
+  "dispatch_metrics": {
+    "dispatches": 1,
+    "missing_first_inputs": 0,
+    "mean_first_input_tokens": 18630.0,
+    "rework_count": 0,
+    "mean_reworks": 0.0
+  }
+}

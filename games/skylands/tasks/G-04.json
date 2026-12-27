@@ -1,0 +1,26 @@
+{
+  "id": "G-04",
+  "status": "done",
+  "owner": "architect",
+  "goal": "沿用现有引擎临时切换秘境视图并正确恢复",
+  "depends_on": [
+    "V-06"
+  ],
+  "read": [
+    "contracts/runtime.ts",
+    "contracts/save.ts"
+  ],
+  "write": [
+    "src/core/index.ts",
+    "src/core/court.ts",
+    "src/core/preview.ts"
+  ],
+  "acceptance": [
+    "沿用现有引擎临时切换秘境视图并正确恢复"
+  ],
+  "check": "g-04",
+  "evidence": [
+    "2026-12-19 node --test tests/g-04.mjs 通过，见 reports/grove/final.txt",
+    "reports/grove/qa/browser.txt"
+  ]
+}

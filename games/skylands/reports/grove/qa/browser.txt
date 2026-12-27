@@ -1,0 +1,26 @@
+Apple M1 159.0.8154.59 1280x800 simulated 84ms RAF
+entrance {
+  layer: 'sky',
+  elevation: '-0.001',
+  x: '-278.000',
+  z: '-15.995',
+  yaw: '0.0000',
+  distance: '11.46',
+  state: '接地',
+  colliders: '2453',
+  geometries: '30',
+  textures: '1'
+} E　听风殿 · 挑战青木林
+lost { phase: 'lost', floor: '1', hp: '0' }
+retry OK
+1 {"layer":"sky","elevation":"-0.001","x":"-278.000","z":"-15.995","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2453","geometries":"30","textures":"1"}
+2 {"layer":"sky","elevation":"-0.001","x":"-278.000","z":"-15.995","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2453","geometries":"30","textures":"1"}
+3 {"layer":"sky","elevation":"-0.001","x":"-278.000","z":"-15.995","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2453","geometries":"30","textures":"1"}
+4 {"layer":"sky","elevation":"-0.001","x":"-278.000","z":"-15.995","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2453","geometries":"30","textures":"1"}
+5 {"layer":"sky","elevation":"-0.001","x":"-278.000","z":"-15.995","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2453","geometries":"30","textures":"1"}
+6 {"layer":"sky","elevation":"-0.001","x":"-278.000","z":"-15.995","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2453","geometries":"30","textures":"1"}
+7 {"layer":"sky","elevation":"-0.001","x":"-278.000","z":"-15.995","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2453","geometries":"30","textures":"1"}
+8 {"layer":"sky","elevation":"-0.001","x":"-278.000","z":"-15.995","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2453","geometries":"30","textures":"1"}
+9 {"layer":"sky","elevation":"-0.001","x":"-278.000","z":"-15.995","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2453","geometries":"30","textures":"1"}
+10 {"layer":"sky","elevation":"-0.001","x":"-278.000","z":"-15.995","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2453","geometries":"30","textures":"1"}
+all OK

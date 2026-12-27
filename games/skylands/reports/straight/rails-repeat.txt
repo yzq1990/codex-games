@@ -1,0 +1,34 @@
+159.0.8154.59 http://localhost:5179/?trial 1440x900, accelerated RAF, 5 physics steps/frame
+{"keys":"D","goal":-44,"start":{"x":-88,"z":0,"state":"接地"},"p":{"x":-43.676,"z":0,"state":"接地"},"maxZ":0.001,"jumped":false,"landed":false}
+{"keys":"W","goal":"push","start":{"x":-43.676,"z":0,"state":"接地"},"p":{"x":-43.676,"z":-1.149,"state":"接地"},"maxZ":1.149,"jumped":true,"landed":true}
+{"keys":"WD","goal":"edge","start":{"x":-43.676,"z":-1.149,"state":"接地"},"p":{"x":-41.555,"z":-1.149,"state":"接地"},"maxZ":1.149,"jumped":false,"landed":false}
+{"keys":"S","goal":"center","start":{"x":-41.555,"z":-1.149,"state":"接地"},"p":{"x":-41.555,"z":-0.149,"state":"接地"},"maxZ":0.649,"jumped":false,"landed":false}
+{"keys":"S","goal":"push","start":{"x":-41.555,"z":-0.149,"state":"接地"},"p":{"x":-41.555,"z":1.149,"state":"接地"},"maxZ":1.149,"jumped":true,"landed":true}
+{"keys":"SD","goal":"edge","start":{"x":-41.555,"z":1.149,"state":"接地"},"p":{"x":-39.434,"z":1.149,"state":"接地"},"maxZ":1.149,"jumped":false,"landed":false}
+{"keys":"W","goal":"center","start":{"x":-39.434,"z":1.149,"state":"接地"},"p":{"x":-39.434,"z":0.149,"state":"接地"},"maxZ":0.649,"jumped":false,"landed":false}
+{"keys":"D","goal":44,"start":{"x":-39.434,"z":0.149,"state":"接地"},"p":{"x":44.358,"z":0.15,"state":"接地"},"maxZ":0.15,"jumped":false,"landed":false}
+{"keys":"W","goal":"push","start":{"x":44.358,"z":0.15,"state":"接地"},"p":{"x":44.36,"z":-1.149,"state":"接地"},"maxZ":1.15,"jumped":true,"landed":true}
+{"keys":"WD","goal":"edge","start":{"x":44.36,"z":-1.149,"state":"接地"},"p":{"x":46.48,"z":-1.15,"state":"接地"},"maxZ":1.15,"jumped":false,"landed":false}
+{"keys":"S","goal":"center","start":{"x":46.48,"z":-1.15,"state":"接地"},"p":{"x":46.48,"z":-0.15,"state":"接地"},"maxZ":0.65,"jumped":false,"landed":false}
+{"keys":"S","goal":"push","start":{"x":46.48,"z":-0.15,"state":"接地"},"p":{"x":46.48,"z":1.15,"state":"接地"},"maxZ":1.15,"jumped":true,"landed":true}
+{"keys":"SD","goal":"edge","start":{"x":46.48,"z":1.15,"state":"接地"},"p":{"x":48.601,"z":1.15,"state":"接地"},"maxZ":1.15,"jumped":false,"landed":false}
+{"keys":"W","goal":"center","start":{"x":48.601,"z":1.15,"state":"接地"},"p":{"x":48.601,"z":0.15,"state":"接地"},"maxZ":0.65,"jumped":false,"landed":false}
+{"keys":"D","goal":88,"start":{"x":48.601,"z":0.15,"state":"接地"},"p":{"x":88.02,"z":0.146,"state":"接地"},"maxZ":0.15,"jumped":false,"landed":false}
+page.evaluate: Error: 移动超时 {"keys":"A","goal":44,"start":{"x":88.02,"z":0.146,"state":"接地"},"end":{"x":52.604,"z":0.144,"state":"接地"}}
+    at eval (eval at evaluate (:290:30), <anonymous>:40:13)
+    at async <anonymous>:316:30
+    at move (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/tests/rails.mjs:16:29)
+    at bridge (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/tests/rails.mjs:64:9)
+    at /Users/yu/code/vibe-coding/codex-gen-games/games/skylands/tests/rails.mjs:93:9
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+page.evaluate: Error: 移动超时 {"keys":"A","goal":44,"start":{"x":88.02,"z":0.146,"state":"接地"},"end":{"x":52.604,"z":0.144,"state":"接地"}}
+    at eval (eval at evaluate (:290:30), <anonymous>:40:13)
+    at async <anonymous>:316:30
+    at move (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/tests/rails.mjs:16:29)
+    at bridge (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/tests/rails.mjs:64:9)
+    at /Users/yu/code/vibe-coding/codex-gen-games/games/skylands/tests/rails.mjs:93:9
+
+Node.js v24.14.0

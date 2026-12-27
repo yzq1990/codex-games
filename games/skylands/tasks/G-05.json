@@ -1,0 +1,30 @@
+{
+  "id": "G-05",
+  "status": "done",
+  "owner": "systems",
+  "goal": "进出、暂停重试、法宝存档和探索隔离",
+  "depends_on": [
+    "G-01",
+    "G-02",
+    "G-03",
+    "G-04"
+  ],
+  "read": [
+    "contracts/runtime.ts",
+    "contracts/save.ts"
+  ],
+  "write": [
+    "src/systems/realm.ts",
+    "src/systems/realm.css",
+    "src/main.ts",
+    "src/systems/chapter.ts"
+  ],
+  "acceptance": [
+    "进出、暂停重试、法宝存档和探索隔离"
+  ],
+  "check": "g-05",
+  "evidence": [
+    "2026-12-19 node --test tests/g-05.mjs 通过，见 reports/grove/final.txt",
+    "reports/grove/floor-10.png"
+  ]
+}

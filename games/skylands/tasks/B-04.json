@@ -1,0 +1,27 @@
+{
+  "id": "B-04",
+  "status": "done",
+  "owner": "artist",
+  "goal": "主角、村民及任务物件",
+  "depends_on": [
+    "M-05"
+  ],
+  "read": [
+    "contracts/runtime.ts"
+  ],
+  "write": [
+    "assets/models/travellers.py",
+    "assets/models/travellers.blend",
+    "assets/models/travellers.glb",
+    "src/art/quest.ts"
+  ],
+  "acceptance": [
+    "主角、村民及任务物件",
+    "双尺寸实景检查"
+  ],
+  "check": "b-04",
+  "evidence": [
+    "2026-12-18 node --test tests/b-04.mjs 通过，见 reports/blender/checks.txt",
+    "Chrome 双尺寸 reports/blender/browser.txt 和 reports/blender/qa/browser.txt"
+  ]
+}

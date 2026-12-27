@@ -1,0 +1,28 @@
+{
+  "id": "S1-04",
+  "status": "done",
+  "owner": "physics",
+  "goal": "碰撞、重力和安全出生",
+  "depends_on": [
+    "S1-01"
+  ],
+  "read": [
+    "docs/GDD.md",
+    "docs/ARCHITECTURE.md",
+    "contracts"
+  ],
+  "write": [
+    "src/physics"
+  ],
+  "acceptance": [
+    "角色不会穿地",
+    "复位落地后首跳成功",
+    "非法落点回退"
+  ],
+  "check": "s1-04",
+  "evidence": [
+    "2026-12-17 node --test tests/s1-0[1234].mjs 13 项通过，含 s1-04 六项及逐帧记录 reports/traversal/tests.txt",
+    "node tests/trial.mjs 在 Chrome 159 1440×900 复位、首跳、落地与坠落回退通过，见 reports/traversal/trial.txt、jump.png、fall.png、recovery.png",
+    "2026-12-18 两桥双向两侧贴栏、外推、跳跃和复位通过，见 reports/straight/verify.txt 与 reports/straight/trial.txt"
+  ]
+}

@@ -1,0 +1,60 @@
+node:internal/modules/esm/resolve:272
+    throw new ERR_MODULE_NOT_FOUND(
+          ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/private/var/folders/0l/rjjqxng94391cjrmc43r7l_r0000gn/T/tmp.oRIbzFCz1n/src/effects/weather.ts' imported from /private/var/folders/0l/rjjqxng94391cjrmc43r7l_r0000gn/T/tmp.oRIbzFCz1n/tests/w-01.mjs
+    at finalizeResolution (node:internal/modules/esm/resolve:272:11)
+    at moduleResolve (node:internal/modules/esm/resolve:879:10)
+    at defaultResolve (node:internal/modules/esm/resolve:1006:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:705:20)
+    at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:725:38)
+    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:763:56)
+    at #resolve (node:internal/modules/esm/loader:687:17)
+    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:607:35)
+    at ModuleJob.syncLink (node:internal/modules/esm/module_job:276:33)
+    at ModuleJob.link (node:internal/modules/esm/module_job:381:17) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///private/var/folders/0l/rjjqxng94391cjrmc43r7l_r0000gn/T/tmp.oRIbzFCz1n/src/effects/weather.ts'
+}
+
+Node.js v24.24.0
+✖ tests/w-01.mjs (21.985541ms)
+node:internal/modules/esm/resolve:272
+    throw new ERR_MODULE_NOT_FOUND(
+          ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/private/var/folders/0l/rjjqxng94391cjrmc43r7l_r0000gn/T/tmp.oRIbzFCz1n/data/entities/field.ts' imported from /private/var/folders/0l/rjjqxng94391cjrmc43r7l_r0000gn/T/tmp.oRIbzFCz1n/tests/w-03.mjs
+    at finalizeResolution (node:internal/modules/esm/resolve:272:11)
+    at moduleResolve (node:internal/modules/esm/resolve:879:10)
+    at defaultResolve (node:internal/modules/esm/resolve:1006:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:705:20)
+    at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:725:38)
+    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:763:56)
+    at #resolve (node:internal/modules/esm/loader:687:17)
+    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:607:35)
+    at ModuleJob.syncLink (node:internal/modules/esm/module_job:276:33)
+    at ModuleJob.link (node:internal/modules/esm/module_job:381:17) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///private/var/folders/0l/rjjqxng94391cjrmc43r7l_r0000gn/T/tmp.oRIbzFCz1n/data/entities/field.ts'
+}
+
+Node.js v24.24.0
+✖ tests/w-03.mjs (20.299ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 0
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 24.762292
+
+✖ failing tests:
+
+test at tests/w-01.mjs:1:1
+✖ tests/w-01.mjs (21.985541ms)
+  'test failed'
+
+test at tests/w-03.mjs:1:1
+✖ tests/w-03.mjs (20.299ms)
+  'test failed'

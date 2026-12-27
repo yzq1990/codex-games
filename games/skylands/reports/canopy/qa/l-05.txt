@@ -1,0 +1,10 @@
+✔ 手柄右摇杆、双轴摇杆与中心死区 (0.746459ms)
+✔ 模拟手柄环视一周、松开停转、落地还原 (5670.496834ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6472.138417

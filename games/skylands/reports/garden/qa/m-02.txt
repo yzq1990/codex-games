@@ -1,0 +1,12 @@
+✔ sky 扩展区有地面碰撞，锚点可站立 (65.634375ms)
+✔ surface 扩展区有地面碰撞，锚点可站立 (33.38225ms)
+✔ depths 扩展区有地面碰撞，锚点可站立 (11.696583ms)
+✔ 加长的天空主路可双向走完，角色不会陷入路面 (384.289292ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 629.812958

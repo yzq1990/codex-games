@@ -1,0 +1,23 @@
+{
+  "id": "S2-01",
+  "status": "proposed",
+  "owner": "artist",
+  "goal": "建立体素角色和树屋资产",
+  "depends_on": [
+    "S1-07"
+  ],
+  "read": [
+    "docs/GDD.md",
+    "docs/ARCHITECTURE.md",
+    "contracts"
+  ],
+  "write": [
+    "src/art"
+  ],
+  "acceptance": [
+    "地面原点一致",
+    "两种窗口无持续遮挡"
+  ],
+  "check": "s2-01",
+  "evidence": []
+}

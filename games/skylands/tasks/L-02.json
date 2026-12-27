@@ -1,0 +1,28 @@
+{
+  "id": "L-02",
+  "status": "done",
+  "owner": "world",
+  "goal": "切层验证和提交之间允许可取消的连续旅程",
+  "depends_on": [
+    "C-02"
+  ],
+  "read": [
+    "contracts/world.ts",
+    "contracts/runtime.ts",
+    "contracts/save.ts"
+  ],
+  "write": [
+    "src/world/index.ts",
+    "src/world/region.ts"
+  ],
+  "acceptance": [
+    "验证先于过渡",
+    "失败不提交",
+    "候选层可释放"
+  ],
+  "check": "l-02",
+  "evidence": [
+    "reports/lift/checks.txt 升降及切层测试通过",
+    "reports/lift/qa/browser.txt 双尺寸往返和刷新通过"
+  ]
+}

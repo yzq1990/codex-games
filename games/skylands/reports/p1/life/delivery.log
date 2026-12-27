@@ -1,0 +1,13 @@
+Chrome 159.0.8154.113 isolated new context, accelerated RAF 84 ms
+stylesheets [
+  [ 'http://127.0.0.1:5173/src/systems/chapter.css', true ],
+  [ 'http://127.0.0.1:5173/src/systems/folkSheet.css', true ],
+  [ 'http://127.0.0.1:5173/src/systems/yardSheet.css', true ]
+]
+outbound  -22.000
+outbound-chat E　桂婶家的阿满 -42.500
+supplied  -22.000
+returning  -22.000
+returning-chat E　桂婶家的阿满 -23.000
+kitchen-css E　桂婶家的灶台 -12.000
+OK

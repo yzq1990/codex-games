@@ -1,0 +1,27 @@
+{
+  "id": "R-07",
+  "status": "blocked",
+  "goal": "启动到退出交互与桌面离线验收",
+  "owner": "qa",
+  "read": [
+    "contracts"
+  ],
+  "write": [
+    "tests/r-04.mjs",
+    "tests/r-05.mjs",
+    "tests/r-06.mjs",
+    "tests/r-07.mjs",
+    "reports/release/shell"
+  ],
+  "acceptance": [
+    "确认无用户档污染和进度丢失",
+    "独立复测首启、设置、重开、读档、退出及打包入口"
+  ],
+  "depends_on": [
+    "R-04",
+    "R-06"
+  ],
+  "evidence": [],
+  "check": "r-07",
+  "blocker": "SKY-021 / SKY-025：旧发行计划已归档。依赖 R-06，旧验收强制接取商队案，不能作为当前开局标准。"
+}

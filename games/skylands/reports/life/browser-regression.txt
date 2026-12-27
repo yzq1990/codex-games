@@ -1,0 +1,137 @@
+{
+  lantern: 182,
+  roofLong: 7,
+  plum: 8,
+  plumFar: 82,
+  lamp: 11,
+  flowers: 42,
+  grass: 563,
+  ginkgo: 4,
+  ginkgoFar: 55,
+  pine: 4,
+  pineFar: 194,
+  pillar: 152,
+  cloudWindow: 120,
+  window: 522,
+  roof: 26,
+  finial: 1,
+  rock: 1119,
+  post: 42,
+  '匾额': 1
+}
+{
+  lantern: 137,
+  roofLong: 11,
+  lamp: 36,
+  plum: 4,
+  plumFar: 106,
+  pine: 5,
+  pineFar: 230,
+  ginkgo: 1,
+  ginkgoFar: 85,
+  pillar: 100,
+  window: 430,
+  cloudWindow: 18,
+  finial: 1,
+  rock: 1992,
+  grass: 631,
+  roof: 27,
+  flowers: 47,
+  '匾额': 1,
+  '青崖': 1,
+  '崖松': 359,
+  cliff: 1,
+  river: 1,
+  wings: 44,
+  'cabbage-leaves': 120,
+  'village-wheel': 80,
+  '沈掌柜': 1,
+  'village-walkers': 6,
+  'soup-steam': 9
+}
+{
+  lantern: 12,
+  lamp: 58,
+  rock: 3142,
+  crystal: 174,
+  pillar: 2,
+  roofLong: 1,
+  '匾额': 1
+}
+✔ 实际加载三层模型、近远景替换、回收实例 (773.806417ms)
+✔ 拖动俯仰、复位 (930.351667ms)
+✔ 战斗暂停隔离探索，退出还原单画布和输入 (789.798417ms)
+{ blocked: 3.7 }
+✔ 实际相机距离随遮挡缩短，移除墙后恢复 (33.506958ms)
+159.0.8154.113 1440x900
+{
+  layer: 'surface',
+  elevation: '0.015',
+  x: '-34.000',
+  z: '0.000',
+  yaw: '0.0000',
+  distance: '11.46',
+  state: '接地',
+  colliders: '2188',
+  geometries: '42',
+  textures: '2'
+}
+{
+  rotated: {
+    layer: 'surface',
+    elevation: '0.015',
+    x: '-34.000',
+    z: '0.000',
+    yaw: '1.5600',
+    distance: '11.46',
+    state: '接地',
+    colliders: '2188',
+    geometries: '42',
+    textures: '2'
+  },
+  before: {
+    layer: 'surface',
+    elevation: '0.015',
+    x: '-32.800',
+    z: '-0.013',
+    yaw: '1.5600',
+    distance: '11.46',
+    state: '接地',
+    colliders: '2188',
+    geometries: '42',
+    textures: '2'
+  },
+  after: {
+    layer: 'surface',
+    elevation: '0.015',
+    x: '-32.800',
+    z: '-0.013',
+    yaw: '1.5600',
+    distance: '11.46',
+    state: '接地',
+    colliders: '2188',
+    geometries: '42',
+    textures: '2'
+  }
+}
+{
+  layer: 'sky',
+  elevation: '0.015',
+  x: '-244.000',
+  z: '0.000',
+  yaw: '0.0000',
+  distance: '11.46',
+  state: '接地',
+  colliders: '2459',
+  geometries: '40',
+  textures: '2'
+}
+✔ 实机转向、前进、失焦与刷新恢复 (2297.924584ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5292.261208

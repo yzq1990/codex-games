@@ -1,0 +1,321 @@
+body:has(#grove) main > :not(#view) {
+  display: none !important;
+}
+#grove {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  user-select: none;
+  color: #fff2cc;
+  font: 15px/1.55 system-ui;
+  touch-action: none;
+  box-shadow: inset 0 0 110px #061f2944;
+  transition: box-shadow 0.14s;
+}
+#grove.hurt {
+  box-shadow: inset 0 0 85px #ec4120bb;
+}
+#grove :is(.life, .stage, .moves, .pause) {
+  position: absolute;
+  z-index: 2;
+  background: linear-gradient(130deg, #0c2829f7, #123834df);
+  border: 1px solid #d6b976aa;
+  box-shadow: 0 4px 16px #13262540;
+  border-radius: 4px;
+}
+#grove .life {
+  top: 4%;
+  left: 3%;
+  width: clamp(215px, 21vw, 300px);
+  padding: 12px 18px;
+}
+#grove .life b {
+  font:
+    700 19px 'Songti SC',
+    serif;
+  letter-spacing: 0.12em;
+}
+#grove .life span {
+  float: right;
+  font-size: 13px;
+}
+#grove meter {
+  display: block;
+  width: 100%;
+  height: 10px;
+  margin: 7px 0 2px;
+  appearance: none;
+}
+#grove meter::-webkit-meter-bar {
+  height: 100%;
+  background: #031c20;
+  border: none;
+  border-radius: 1px;
+}
+#grove meter::-webkit-meter-optimum-value {
+  background: linear-gradient(90deg, #bc4534, #ff9365);
+}
+#grove meter + meter {
+  height: 6px;
+}
+#grove meter + meter::-webkit-meter-optimum-value {
+  background: linear-gradient(90deg, #35ada9, #9ef7df);
+}
+#grove .stage {
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  top: 3%;
+  padding: 9px 28px;
+}
+#grove small {
+  letter-spacing: 0.24em;
+  font-size: 12px;
+  color: #e8c889;
+}
+#grove .stage strong {
+  display: block;
+  font:
+    700 19px/1.6 'Songti SC',
+    serif;
+  letter-spacing: 0.06em;
+}
+#grove .steps {
+  display: flex;
+  gap: 5px;
+  margin: 5px 0;
+}
+#grove .steps i {
+  height: 4px;
+  width: 14px;
+  transform: skewX(-28deg);
+  background: #e3d8b64a;
+}
+#grove .steps .filled {
+  background: #ffcc70;
+}
+#grove button {
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+  padding: 9px 17px;
+  border: 1px solid #d6b976aa;
+  background: #133734;
+  border-radius: 3px;
+}
+#grove .pause {
+  right: 3%;
+  top: 4%;
+}
+#grove .moves {
+  width: max-content;
+  bottom: 4%;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  white-space: nowrap;
+  padding: 12px 6px;
+  max-width: 96%;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+#grove .moves span {
+  padding: 0 15px;
+  border-right: 1px solid #d6b97666;
+  font-size: 14px;
+}
+#grove .moves span:last-child {
+  border: none;
+}
+#grove .cast {
+  color: #97f7df;
+}
+#grove .foe {
+  position: absolute;
+  pointer-events: none;
+  width: 50px;
+  height: 6px;
+  border: 1px solid #3a2319;
+  background: #2f2924;
+  transform: translate(-50%, -50%);
+}
+#grove .foe i {
+  display: block;
+  background: #ff704b;
+  height: 100%;
+}
+#grove .elder {
+  position: static;
+  transform: none;
+  width: 100%;
+  height: 9px;
+  border-color: #edc885;
+  margin: 8px 0 2px;
+}
+#grove .panel:not([hidden]) {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(#02181c50, #02181c85);
+  overflow: auto;
+  padding: 16px;
+}
+#grove article {
+  width: min(690px, 94vw);
+  text-align: center;
+  background: radial-gradient(ellipse at top, #25544b, #0a292b 80%);
+  padding: 32px 24px;
+  border: 1px solid #ead198;
+  outline: 1px solid #dfbd8066;
+  outline-offset: -7px;
+  box-shadow: 0 18px 80px #011e21a6;
+  border-radius: 5px;
+}
+#grove h2 {
+  margin: 8px 0;
+  font:
+    700 clamp(28px, 4vw, 45px) / 1.4 'Songti SC',
+    serif;
+  letter-spacing: 0.18em;
+  color: #ffdf9b;
+}
+#grove p {
+  margin: 8px 0 20px;
+  color: #d9e9dc;
+  line-height: 1.9;
+}
+#grove .record {
+  font-size: 13px;
+  color: #f5cd83;
+  margin: 15px 0 0;
+}
+#grove .record:empty {
+  display: none;
+}
+#grove .actions,
+#grove .choices {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+#grove .actions button:first-child {
+  background: #a83e28;
+}
+#grove .choices button {
+  flex: 1;
+  padding: 18px 10px;
+  background: linear-gradient(155deg, #2c635a, #143b3a);
+  margin: 0 0 18px;
+  transition: transform 0.2s;
+}
+#grove .choices b {
+  display: block;
+  color: #ffe09f;
+  font:
+    700 21px/2 'Songti SC',
+    serif;
+}
+#grove button:hover {
+  filter: brightness(1.25);
+  border-color: #ffe09f;
+}
+#grove .choices button:hover {
+  transform: translateY(-5px);
+}
+@media (max-width: 760px) {
+  #grove .life {
+    padding: 8px;
+    width: 46%;
+    top: 10px;
+  }
+  #grove .life span {
+    font-size: 11px;
+  }
+  #grove .stage {
+    left: auto;
+    transform: none;
+    right: 3%;
+    padding: 6px;
+    top: 10px;
+  }
+  #grove .steps i {
+    width: 10px;
+  }
+  #grove .stage strong {
+    font-size: 15px;
+  }
+  #grove .pause {
+    top: 100px;
+    padding: 4px 8px;
+    font-size: 12px;
+  }
+  #grove .moves {
+    width: 96%;
+    bottom: 10px;
+    padding: 6px;
+  }
+  #grove .moves span {
+    padding: 1px 6px;
+    font-size: 11px;
+  }
+  #grove .choices {
+    flex-direction: column;
+    gap: 5px;
+    margin-bottom: 12px;
+  }
+  #grove .choices button {
+    margin: 0;
+    padding: 5px;
+    font-size: 13px;
+  }
+  #grove .choices b {
+    display: inline;
+    padding: 0 8px;
+    font-size: 16px;
+  }
+  #grove article {
+    padding: 20px 14px;
+  }
+  #grove .actions button {
+    padding: 7px 10px;
+  }
+}
+#grove .danger {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 21%;
+  padding: 6px 18px;
+  font-weight: 700;
+  color: white;
+  text-shadow: 1px 1px 3px #140627;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #651c7dd9 22%,
+    #651c7dd9 78%,
+    transparent
+  );
+  white-space: nowrap;
+}
+#grove .cast.ready {
+  color: #ffdb88;
+  text-shadow: 0 0 9px #ffcb6666;
+}
+#grove .cast.empty {
+  color: #ffac91;
+}
+#grove .defense {
+  pointer-events: none;
+  position: absolute;
+  bottom: 23%;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 5px 28px;
+  color: #b4fff6;
+  background: linear-gradient(90deg, transparent, #07292de6 20% 80%, transparent);
+  font-weight: 700;
+  white-space: nowrap;
+}

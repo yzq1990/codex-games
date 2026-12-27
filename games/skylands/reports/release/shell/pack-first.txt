@@ -1,0 +1,40 @@
+
+> skylands@1.0.0-rc.1 desktop
+> npm run build && python3.12 desktop/build.py
+
+
+> skylands@1.0.0-rc.1 build
+> tsc --noEmit && vite build
+
+vite v7.3.1 building client environment for production...
+transforming...
+✓ 51 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                           10.41 kB │ gzip:   3.56 kB
+dist/assets/architecture-BMBdY0vb.glb    387.56 kB
+dist/assets/nature-DZbi7rLB.glb          957.16 kB
+dist/assets/travellers-DooDW9gb.glb    1,124.85 kB
+dist/assets/index-BKkoVqxz.css            14.97 kB │ gzip:   4.86 kB
+dist/assets/index-DxLLBcnD.js          2,765.09 kB │ gzip: 960.96 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 502ms
+/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/release/.staging-rxb565_7/macos-arm64/Skylands.app: replacing existing signature
+/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/release/.staging-rxb565_7/macos-arm64/Skylands.app: code has no resources but signature indicates they must be present
+In subcomponent: /Users/yu/code/vibe-coding/codex-gen-games/games/skylands/release/.staging-rxb565_7/macos-arm64/Skylands.app/Contents/Frameworks/Electron Framework.framework
+Traceback (most recent call last):
+  File "/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/desktop/build.py", line 165, in <module>
+    package(name)
+  File "/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/desktop/build.py", line 133, in package
+    (darwin if platform == "macos-arm64" else windows)(staged)
+  File "/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/desktop/build.py", line 113, in darwin
+    run("codesign", "--verify", "--deep", "--strict", app)
+  File "/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/desktop/build.py", line 28, in run
+    subprocess.run(args, check=True, cwd=ROOT)
+  File "/Users/yu/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '('codesign', '--verify', '--deep', '--strict', PosixPath('/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/release/.staging-rxb565_7/macos-arm64/Skylands.app'))' returned non-zero exit status 1.

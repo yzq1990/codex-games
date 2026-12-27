@@ -1,0 +1,67 @@
+{
+  "id": "QA-CURRENT",
+  "status": "done",
+  "owner": "qa",
+  "goal": "独立复测现行组及小院两种尺寸实走，核对交易与存档",
+  "depends_on": [
+    "QA-ARCHITECTURE",
+    "FOLK-01",
+    "FOLK-ART",
+    "LIFE-01",
+    "LIFE-ART",
+    "LIFE-TOWN",
+    "V-01",
+    "V-03",
+    "V-04",
+    "V-05",
+    "W-01",
+    "YARD-01",
+    "YARD-ART"
+  ],
+  "read": [
+    "docs/STATE.md",
+    "studio.json",
+    "tests/qa-market.mjs"
+  ],
+  "write": [
+    "tests/life-01.mjs",
+    "tests/life-art.mjs",
+    "tests/life-town.mjs",
+    "tests/folk-01.mjs",
+    "tests/folk-art.mjs",
+    "tests/yard-01.mjs",
+    "tests/yard-art.mjs",
+    "tests/w-01.mjs",
+    "tests/v-01.mjs",
+    "tests/v-03.mjs",
+    "tests/v-04.mjs",
+    "tests/v-05.mjs",
+    "reports/yard/walk.mjs",
+    "reports/life/qa/walk.mjs",
+    "reports/life/qa/delivery-route.mjs",
+    "reports/life/qa/folk-route.mjs",
+    "reports/agents/current.log"
+  ],
+  "acceptance": [
+    "覆盖小院、乡邻、村县的规则与美术以及昼夜和道路",
+    "保留所有原始断言，单列未测范围"
+  ],
+  "check": "qa-current",
+  "evidence": [
+    "reports/agents/current.log",
+    "reports/p0/walk.log",
+    "reports/p0/current.log"
+  ],
+  "brief": {
+    "kind": "test",
+    "decisions": [
+      "项目 docs/STATE.md#checks，按用途分组，原任务状态与测试复用分开。"
+    ],
+    "pitfalls": [
+      "旧 d-01 仍检查皇城山道，禁止按旧目标改产品。"
+    ],
+    "user_requirements": [
+      "先执行P0, 再执行P1, 先做这两个, 其余的不做"
+    ]
+  }
+}

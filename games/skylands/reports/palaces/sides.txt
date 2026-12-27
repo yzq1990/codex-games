@@ -1,0 +1,13 @@
+159.0.8154.59 http://localhost:5196/?trial accelerated RAF, no jump. W to center, A west, D east, A back. Surface first A to x=-54.
+sky-1440-west {"layer":"sky","x":"-259.493","z":"-34.992","yaw":"0.0000","distance":"16.00","state":"接地","colliders":"2184","geometries":"4","textures":"0"}
+surface-1440-west {"layer":"surface","x":"-73.490","z":"-34.995","yaw":"0.0000","distance":"16.00","state":"接地","colliders":"2207","geometries":"3","textures":"0"}
+sky-1440-east {"layer":"sky","x":"-228.998","z":"-34.991","yaw":"0.0000","distance":"16.00","state":"接地","colliders":"2184","geometries":"4","textures":"0"}
+sky-1440-return {"layer":"sky","x":"-244.496","z":"-34.990","yaw":"0.0000","distance":"16.00","state":"接地","colliders":"2184","geometries":"4","textures":"0"}
+surface-1440-east {"layer":"surface","x":"-34.995","z":"-34.996","yaw":"0.0000","distance":"16.00","state":"接地","colliders":"2207","geometries":"3","textures":"0"}
+surface-1440-return {"layer":"surface","x":"-54.491","z":"-34.996","yaw":"0.0000","distance":"16.00","state":"接地","colliders":"2207","geometries":"3","textures":"0"}
+sky-960-west {"layer":"sky","x":"-259.493","z":"-34.992","yaw":"0.0000","distance":"16.00","state":"接地","colliders":"2184","geometries":"4","textures":"0"}
+surface-960-west {"layer":"surface","x":"-73.490","z":"-34.995","yaw":"0.0000","distance":"16.00","state":"接地","colliders":"2207","geometries":"3","textures":"0"}
+sky-960-east {"layer":"sky","x":"-228.998","z":"-34.991","yaw":"0.0000","distance":"16.00","state":"接地","colliders":"2184","geometries":"4","textures":"0"}
+sky-960-return {"layer":"sky","x":"-244.496","z":"-34.990","yaw":"0.0000","distance":"16.00","state":"接地","colliders":"2184","geometries":"4","textures":"0"}
+surface-960-east {"layer":"surface","x":"-34.995","z":"-34.996","yaw":"0.0000","distance":"16.00","state":"接地","colliders":"2207","geometries":"3","textures":"0"}
+surface-960-return {"layer":"surface","x":"-54.491","z":"-34.996","yaw":"0.0000","distance":"16.00","state":"接地","colliders":"2207","geometries":"3","textures":"0"}

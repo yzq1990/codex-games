@@ -1,0 +1,35 @@
+{
+  "id": "B-05",
+  "status": "done",
+  "owner": "architect",
+  "goal": "Blender 模型加载、实例化及纹理",
+  "depends_on": [
+    "B-01",
+    "B-02",
+    "B-03",
+    "B-04"
+  ],
+  "read": [
+    "contracts/runtime.ts"
+  ],
+  "write": [
+    "src/core/models.ts",
+    "src/core/preview.ts",
+    "src/core/index.ts",
+    "src/core/landmarks.ts",
+    "src/core/palaces.ts",
+    "src/core/actor.ts",
+    "src/core/finishes.ts",
+    "src/core/relief.ts"
+  ],
+  "acceptance": [
+    "Blender 模型加载、实例化及纹理",
+    "双尺寸实景检查"
+  ],
+  "check": "b-05",
+  "evidence": [
+    "2026-12-18 node --test tests/b-05.mjs 通过，见 reports/blender/checks.txt",
+    "Chrome 双尺寸 reports/blender/browser.txt 和 reports/blender/qa/browser.txt",
+    "reports/blender/journey.txt 十轮往返与刷新，reports/blender/chapter.txt 第一章通过"
+  ]
+}

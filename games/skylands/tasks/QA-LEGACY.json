@@ -1,0 +1,58 @@
+{
+  "id": "QA-LEGACY",
+  "status": "blocked",
+  "owner": "qa",
+  "goal": "保留历史玩法和旧地名检查的归属，供授权迁移对照",
+  "depends_on": [],
+  "read": [
+    "docs/STATE.md",
+    "studio.json",
+    "tests/d-01.mjs",
+    "tests/d-04.mjs",
+    "tests/d-05.mjs",
+    "tests/r-01.mjs",
+    "tests/r-06.mjs",
+    "tests/r-07.mjs"
+  ],
+  "write": [
+    "tests/c-01.mjs",
+    "tests/c-02.mjs",
+    "tests/h-01.mjs",
+    "tests/h-03.mjs",
+    "tests/l-01.mjs",
+    "tests/l-03.mjs",
+    "tests/l-04.mjs",
+    "tests/l-05.mjs",
+    "tests/m-01.mjs",
+    "tests/m-02.mjs",
+    "tests/m-04.mjs",
+    "tests/m-05.mjs",
+    "tests/q-01.mjs",
+    "tests/q-02.mjs",
+    "tests/q-03.mjs",
+    "tests/v-02.mjs",
+    "tests/v-06.mjs",
+    "tests/w-03.mjs",
+    "tests/w-04.mjs",
+    "reports/agents/legacy.log"
+  ],
+  "acceptance": [
+    "单独记录旧断言与现行设计的差异，不作为现行通过依据",
+    "保留所有原始断言，单列未测范围"
+  ],
+  "check": "qa-legacy",
+  "evidence": [],
+  "brief": {
+    "kind": "test",
+    "decisions": [
+      "项目 docs/STATE.md#checks，按用途分组，原任务状态与测试复用分开。"
+    ],
+    "pitfalls": [
+      "旧 d-01 仍检查皇城山道，禁止按旧目标改产品。"
+    ],
+    "user_requirements": [
+      "复用上层的工作室框架, 只改agent架构和相关配置, 游戏内容不进行改动"
+    ]
+  },
+  "blocker": "SKY-021 / SKY-025：历史对照组不参加当前派发。"
+}

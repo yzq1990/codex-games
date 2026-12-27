@@ -1,0 +1,28 @@
+{
+  "name": "skylands",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "tsc --noEmit && node --test tests/architecture.mjs",
+    "test:game": "npm run test:current && npm run test:compat",
+    "desktop": "npm run build && python3.12 desktop/build.py",
+    "desktop:check": "node desktop/check.mjs",
+    "test:current": "node tests/suites.mjs current",
+    "test:compat": "node tests/suites.mjs compat",
+    "test:legacy": "node tests/suites.mjs legacy"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "0.12.0",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.180.0",
+    "playwright-core": "1.56.1",
+    "resedit": "2.0.3",
+    "typescript": "5.9.3",
+    "vite": "7.3.1"
+  },
+  "version": "1.0.0-rc.1"
+}

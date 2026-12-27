@@ -1,0 +1,25 @@
+{
+  "id": "H-02",
+  "status": "done",
+  "owner": "systems",
+  "goal": "天机阁界面、十连与配装管理",
+  "depends_on": [
+    "H-01"
+  ],
+  "read": [
+    "contracts/runtime.ts",
+    "contracts/save.ts"
+  ],
+  "write": [
+    "src/systems/pavilion.ts",
+    "src/systems/pavilion.css"
+  ],
+  "acceptance": [
+    "天机阁界面、十连与配装管理"
+  ],
+  "check": "h-02",
+  "evidence": [
+    "2026-12-20 node --test tests/h-02.mjs 通过，见 reports/cards/final.txt",
+    "reports/cards/bag.png"
+  ]
+}

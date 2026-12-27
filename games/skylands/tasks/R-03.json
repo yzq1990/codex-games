@@ -1,0 +1,24 @@
+{
+  "id": "R-03",
+  "status": "done",
+  "goal": "原创分层配乐、探索事件声音和音量控制",
+  "owner": "effects",
+  "read": [
+    "contracts"
+  ],
+  "write": [
+    "src/effects/score.ts",
+    "src/effects/strikes.ts"
+  ],
+  "acceptance": [
+    "交互后启动，分层与战斗切换，尊重静音和音量",
+    "无上下文时静默降级，离场清理"
+  ],
+  "depends_on": [
+    "R-01"
+  ],
+  "evidence": [
+    "2026-12-21 node --test tests/r-03.mjs tests/g-03.mjs 见 reports/release/baseline/music.txt，音频峰值和销毁复核见 reports/release/baseline/audio.txt"
+  ],
+  "check": "r-03"
+}

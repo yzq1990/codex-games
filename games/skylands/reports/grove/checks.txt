@@ -1,0 +1,326 @@
+
+> test
+> tsc --noEmit && node --test tests/architecture.mjs
+
+仅预演 [['M-01', 'S1-02', 'S1-03'], ['M-02'], ['M-03', 'S1-01'], ['M-04', 'S1-04'], ['M-05', 'S1-05'], ['B-01', 'B-03', 'S1-06'], ['B-02', 'Q-00', 'Q-01'], ['B-04', 'S1-07'], ['B-05', 'Q-02', 'S2-02'], ['B-06', 'S2-01', 'S2-03'], ['C-01', 'Q-03'], ['C-02', 'S2-04'], ['L-01', 'L-02', 'S2-05'], ['L-03'], ['L-04'], ['L-05'], ['V-01'], ['V-02', 'V-03'], ['V-04'], ['V-05'], ['V-06'], ['G-01', 'G-02', 'G-03'], ['G-04'], ['G-05']]
+✔ 任务有明确负责人、验收条件和独立行为测试入口 (11.834541ms)
+✔ 按项目路由校验技能、依赖和并发排批，不执行任务 (148.268916ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 220.952
+
+> build
+> tsc --noEmit && vite build
+
+vite v7.3.1 building client environment for production...
+transforming...
+✓ 45 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                           10.41 kB │ gzip:   3.56 kB
+dist/assets/architecture-BMBdY0vb.glb    387.56 kB
+dist/assets/nature-DZbi7rLB.glb          957.16 kB
+dist/assets/travellers-DooDW9gb.glb    1,124.85 kB
+dist/assets/index-BHZ533Yb.css             7.56 kB │ gzip:   2.61 kB
+dist/assets/index-BRXJZA4M.js          2,749.37 kB │ gzip: 953.35 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 1.13s
+roof 1658 triangles
+roofLong 1850 triangles
+pillar 264 triangles
+lantern 256 triangles
+lamp 300 triangles
+window 276 triangles
+cloudWindow 276 triangles
+finial 444 triangles
+post 176 triangles
+✔ 曲面瓦顶、格窗、柱灯与桥柱 (1.196166ms)
+pine 3822 triangles
+plum 3822 triangles
+ginkgo 3822 triangles
+pineFar 94 triangles
+plumFar 94 triangles
+ginkgoFar 94 triangles
+grass 96 triangles
+flowers 100 triangles
+rock 84 triangles
+crystal 72 triangles
+✔ 树木双精度、花草、山石和晶簇 (1.578833ms)
+✔ 三层气氛十轮释放 (8.269041ms)
+hero 3392 triangles
+boot 336 triangles
+elder 3668 triangles
+villager 3624 triangles
+jade 120 triangles
+herb 2628 triangles
+ore 120 triangles
+chest 408 triangles
+tablet 820 triangles
+seal 1204 triangles
+altar 1204 triangles
+✔ 主角、村民及任务物件 (1.899583ms)
+Port 5173 is in use, trying another one...
+Port 5174 is in use, trying another one...
+{
+  lantern: 178,
+  plum: 8,
+  plumFar: 82,
+  lamp: 11,
+  flowers: 42,
+  grass: 563,
+  ginkgo: 4,
+  ginkgoFar: 55,
+  pine: 4,
+  pineFar: 194,
+  pillar: 152,
+  cloudWindow: 120,
+  window: 522,
+  roof: 26,
+  roofLong: 6,
+  finial: 1,
+  rock: 1119,
+  post: 42
+}
+{
+  lamp: 36,
+  plum: 4,
+  plumFar: 108,
+  pine: 4,
+  pineFar: 230,
+  lantern: 126,
+  ginkgo: 1,
+  ginkgoFar: 86,
+  pillar: 96,
+  window: 430,
+  cloudWindow: 18,
+  roofLong: 10,
+  finial: 1,
+  rock: 1995,
+  grass: 631,
+  roof: 26,
+  flowers: 47,
+  '青崖': 1,
+  '崖松': 359,
+  cliff: 1,
+  river: 1,
+  wings: 44,
+  'village-wheel': 80,
+  'village-walkers': 6
+}
+{
+  lamp: 58,
+  rock: 1857,
+  crystal: 1336,
+  pillar: 2,
+  lantern: 2,
+  roofLong: 1
+}
+✔ 实际加载三层模型、近远景替换、回收实例 (4011.64225ms)
+Port 5173 is in use, trying another one...
+✔ 拖动俯仰、复位 (4054.53225ms)
+✔ 宫城宽100米深80米，十殿不越界且不重叠 (1.2715ms)
+✔ 十殿三纵四横双向步行穿越 (29015.657041ms)
+✔ 青木林可移除，树妖显著高于幼妖 (19.809667ms)
+✔ 格挡、闪避和剑阵消耗 (6.837292ms)
+✔ 十层连续过关，九次三选一，首领狂暴和紫圈 (43.373042ms)
+Port 5173 is in use, trying another one...
+Port 5174 is in use, trying another one...
+✔ 剑气与飘字按时消退，音效可静音 (4613.505625ms)
+Port 5173 is in use, trying another one...
+✔ 战斗暂停隔离探索，退出还原单画布和输入 (4622.889542ms)
+Port 5173 is in use, trying another one...
+✔ 已持有法宝的旧档恢复且不叠加，退出不发奖 (3397.807708ms)
+✔ 四链同步伸缩，悬点固定在105米 (22.817792ms)
+✔ 过渡中禁止重复提交，落点失效后保留原层 (0.709625ms)
+✔ 双向升降海拔连续单调且停靠准确 (1.054666ms)
+✔ 四个铁链悬点对齐不动的顶棚，出口留空 (9.770875ms)
+✔ 手柄右摇杆、双轴摇杆与中心死区 (2.029667ms)
+Port 5173 is in use, trying another one...
+Port 5174 is in use, trying another one...
+✔ 模拟手柄环视一周、松开停转、落地还原 (6945.84625ms)
+✔ 三种树和三款亭阁有不同剪影，重复生成稳定 (3.881667ms)
+✔ sky 扩展区有地面碰撞，锚点可站立 (139.094583ms)
+✔ surface 扩展区有地面碰撞，锚点可站立 (125.37525ms)
+✔ depths 扩展区有地面碰撞，锚点可站立 (18.702125ms)
+✔ 加长的天空主路可双向走完，角色不会陷入路面 (463.939708ms)
+✔ 石阶与主路之间有铺路空间，两侧支路各自独立 (0.526833ms)
+✔ 连续坡面两端与林地和台面齐平 (6.426917ms)
+✔ 六条支路步行上下、主路及药箱可达 (7240.33525ms)
+✔ 凌霄殿 四门双向通行，墙面阻挡 (2661.39425ms)
+✔ 万松殿 四门双向通行，墙面阻挡 (2933.555208ms)
+✔ 无事件旧档可读，新增任务事件顺序跨会话保持 (1.098625ms)
+✔ 拒绝损坏的任务事件 (0.145708ms)
+✔ 初始凡人，未知、重复和越序事件不改变进度或物品 (1.137166ms)
+✔ 七阶段仅在全部目标满足时结算，采集顺序自由且不可重复领奖 (0.655417ms)
+✔ 归还药箱、阵眼与突破消耗材料，破境后两宝匣各结算一次 (1.190125ms)
+✔ 九类目标可见、脚底在原点，模型形状或配色不同 (5.310792ms)
+✔ 与老人交谈后确认接取、刷新恢复、四个面板可打开退出 (2068.055459ms)
+Port 5173 is in use, trying another one...
+159.0.8154.59 1440x900 @2
+┌─────────┬────────┬───────────┬────────┬────────────────────────────────┐
+│ (index) │ canvas │ listeners │ frames │ memory                         │
+├─────────┼────────┼───────────┼────────┼────────────────────────────────┤
+│ 0       │ 0      │ []        │ 0      │ { geometries: 0, textures: 0 } │
+│ 1       │ 0      │ []        │ 0      │ { geometries: 0, textures: 0 } │
+│ 2       │ 0      │ []        │ 0      │ { geometries: 0, textures: 0 } │
+│ 3       │ 0      │ []        │ 0      │ { geometries: 0, textures: 0 } │
+│ 4       │ 0      │ []        │ 0      │ { geometries: 0, textures: 0 } │
+│ 5       │ 0      │ []        │ 0      │ { geometries: 0, textures: 0 } │
+│ 6       │ 0      │ []        │ 0      │ { geometries: 0, textures: 0 } │
+│ 7       │ 0      │ []        │ 0      │ { geometries: 0, textures: 0 } │
+│ 8       │ 0      │ []        │ 0      │ { geometries: 0, textures: 0 } │
+│ 9       │ 0      │ []        │ 0      │ { geometries: 0, textures: 0 } │
+└─────────┴────────┴───────────┴────────┴────────────────────────────────┘
+✔ 十轮并发启动、渲染及销毁 (2014.508166ms)
+✔ 三岛、林地、洞穴与锚点完整 (1.562417ms)
+✔ 层内互通假设下，每个有向通道都有有效落点，各层可达并能返程 (0.181834ms)
+✔ 扩大后的三层半径、桥间距和锚点边界余量 (0.194708ms)
+✔ 各层写入、重建、清档 (1.477166ms)
+✔ 存储不可用 (0.112958ms)
+✔ 损坏数据与高版本保护 (0.427916ms)
+{
+  fps: 30,
+  peak: 1.2666666703298688,
+  columns: 'tick,jump,y,vy,grounded',
+  trace: '[[0,1,0.1417,7.6,0],[1,0,0.2617,7.2,0],[2,0,0.375,6.8,0],[3,0,0.4817,6.4,0],[4,0,0.5817,6,0],[5,1,0.675,5.6,0],[6,0,0.7617,5.2,0],[7,0,0.8417,4.8,0],[8,0,0.915,4.4,0],[9,0,0.9817,4,0],[10,0,1.0417,3.6,0],[11,0,1.095,3.2,0],[12,0,1.1417,2.8,0],[13,0,1.1817,2.4,0],[14,0,1.215,2,0],[15,0,1.2417,1.6,0],[16,0,1.2617,1.2,0],[17,0,1.275,0.8,0],[18,0,1.2817,0.4,0],[19,0,1.2817,0,0],[20,0,1.275,-0.4,0],[21,0,1.2617,-0.8,0],[22,0,1.2417,-1.2,0],[23,0,1.215,-1.6,0],[24,0,1.1817,-2,0],[25,0,1.1417,-2.4,0],[26,0,1.095,-2.8,0],[27,0,1.0417,-3.2,0],[28,0,0.9817,-3.6,0],[29,0,0.915,-4,0],[30,0,0.8417,-4.4,0],[31,0,0.7617,-4.8,0],[32,0,0.675,-5.2,0],[33,0,0.5817,-5.6,0],[34,0,0.4817,-6,0],[35,0,0.375,-6.4,0],[36,0,0.2617,-6.8,0],[37,0,0.1417,-7.2,0],[38,0,0.015,0,1]]'
+}
+{
+  fps: 60,
+  peak: 1.2666666703298688,
+  columns: 'tick,jump,y,vy,grounded',
+  trace: '[[0,1,0.1417,7.6,0],[1,0,0.2617,7.2,0],[2,0,0.375,6.8,0],[3,0,0.4817,6.4,0],[4,0,0.5817,6,0],[5,1,0.675,5.6,0],[6,0,0.7617,5.2,0],[7,0,0.8417,4.8,0],[8,0,0.915,4.4,0],[9,0,0.9817,4,0],[10,0,1.0417,3.6,0],[11,0,1.095,3.2,0],[12,0,1.1417,2.8,0],[13,0,1.1817,2.4,0],[14,0,1.215,2,0],[15,0,1.2417,1.6,0],[16,0,1.2617,1.2,0],[17,0,1.275,0.8,0],[18,0,1.2817,0.4,0],[19,0,1.2817,0,0],[20,0,1.275,-0.4,0],[21,0,1.2617,-0.8,0],[22,0,1.2417,-1.2,0],[23,0,1.215,-1.6,0],[24,0,1.1817,-2,0],[25,0,1.1417,-2.4,0],[26,0,1.095,-2.8,0],[27,0,1.0417,-3.2,0],[28,0,0.9817,-3.6,0],[29,0,0.915,-4,0],[30,0,0.8417,-4.4,0],[31,0,0.7617,-4.8,0],[32,0,0.675,-5.2,0],[33,0,0.5817,-5.6,0],[34,0,0.4817,-6,0],[35,0,0.375,-6.4,0],[36,0,0.2617,-6.8,0],[37,0,0.1417,-7.2,0],[38,0,0.015,0,1]]'
+}
+{
+  fps: 120,
+  peak: 1.2666666703298688,
+  columns: 'tick,jump,y,vy,grounded',
+  trace: '[[0,1,0.1417,7.6,0],[1,0,0.2617,7.2,0],[2,0,0.375,6.8,0],[3,0,0.4817,6.4,0],[4,0,0.5817,6,0],[5,1,0.675,5.6,0],[6,0,0.7617,5.2,0],[7,0,0.8417,4.8,0],[8,0,0.915,4.4,0],[9,0,0.9817,4,0],[10,0,1.0417,3.6,0],[11,0,1.095,3.2,0],[12,0,1.1417,2.8,0],[13,0,1.1817,2.4,0],[14,0,1.215,2,0],[15,0,1.2417,1.6,0],[16,0,1.2617,1.2,0],[17,0,1.275,0.8,0],[18,0,1.2817,0.4,0],[19,0,1.2817,0,0],[20,0,1.275,-0.4,0],[21,0,1.2617,-0.8,0],[22,0,1.2417,-1.2,0],[23,0,1.215,-1.6,0],[24,0,1.1817,-2,0],[25,0,1.1417,-2.4,0],[26,0,1.095,-2.8,0],[27,0,1.0417,-3.2,0],[28,0,0.9817,-3.6,0],[29,0,0.915,-4,0],[30,0,0.8417,-4.4,0],[31,0,0.7617,-4.8,0],[32,0,0.675,-5.2,0],[33,0,0.5817,-5.6,0],[34,0,0.4817,-6,0],[35,0,0.375,-6.4,0],[36,0,0.2617,-6.8,0],[37,0,0.1417,-7.2,0],[38,0,0.015,0,1]]'
+}
+✔ 模拟 30 Hz 渲染，复位后接地首跳、禁止二跳并落地 (30.771792ms)
+✔ 模拟 60 Hz 渲染，复位后接地首跳、禁止二跳并落地 (3.699166ms)
+✔ 模拟 120 Hz 渲染，复位后接地首跳、禁止二跳并落地 (5.081583ms)
+✔ 脚底落点检查、墙体阻挡及非法复位回退 (19.101666ms)
+✔ 走出平台后回到最近安全点 (18.045ms)
+✔ 沿 15 度缓坡上行 (3.4425ms)
+{ round: 1, live: 1, peak: 2 }
+{ round: 2, live: 1, peak: 2 }
+{ round: 3, live: 1, peak: 2 }
+{ round: 4, live: 1, peak: 2 }
+{ round: 5, live: 1, peak: 2 }
+{ round: 6, live: 1, peak: 2 }
+{ round: 7, live: 1, peak: 2 }
+{ round: 8, live: 1, peak: 2 }
+{ round: 9, live: 1, peak: 2 }
+{ round: 10, live: 1, peak: 2 }
+✔ prepare 失败保留旧层、释放候选并可重试 (0.881083ms)
+✔ validate 失败保留旧层、释放候选并可重试 (0.093417ms)
+✔ commit 失败保留旧层、释放候选并可重试 (0.082ms)
+✔ 加载期间拒绝重复触发，跨层后拒绝原入口 (0.160375ms)
+✔ 销毁取消加载，迟到结果释放且不能提交 (0.151916ms)
+✔ 十轮三层往返，每次先验落点再提交和释放，最多两层共存 (4.2035ms)
+✖ 实际相机距离随遮挡缩短，移除墙后恢复 (24.073958ms)
+159.0.8154.59 1440x900
+{
+  layer: 'sky',
+  elevation: '0.015',
+  x: '-244.000',
+  z: '0.000',
+  yaw: '0.0000',
+  distance: '11.46',
+  state: '接地',
+  colliders: '2453',
+  geometries: '30',
+  textures: '1'
+}
+{
+  rotated: {
+    layer: 'sky',
+    elevation: '0.015',
+    x: '-244.000',
+    z: '0.000',
+    yaw: '1.5300',
+    distance: '11.46',
+    state: '接地',
+    colliders: '2453',
+    geometries: '30',
+    textures: '1'
+  },
+  before: {
+    layer: 'sky',
+    elevation: '0.002',
+    x: '-242.901',
+    z: '-0.045',
+    yaw: '1.5300',
+    distance: '11.46',
+    state: '接地',
+    colliders: '2453',
+    geometries: '30',
+    textures: '1'
+  },
+  after: {
+    layer: 'sky',
+    elevation: '0.002',
+    x: '-242.901',
+    z: '-0.045',
+    yaw: '1.5300',
+    distance: '11.46',
+    state: '接地',
+    colliders: '2453',
+    geometries: '30',
+    textures: '1'
+  }
+}
+{
+  layer: 'surface',
+  elevation: '0.015',
+  x: '-34.000',
+  z: '0.000',
+  yaw: '0.0000',
+  distance: '11.46',
+  state: '接地',
+  colliders: '2171',
+  geometries: '35',
+  textures: '1'
+}
+✔ 实机转向、前进、失焦与刷新恢复 (3309.0135ms)
+✔ 河岸连续，桥头在岸上，山道衔接观前平台 (1.679167ms)
+✔ 水车转动，街道和桥梁留空 (7.131125ms)
+✔ 河湖、瀑布和雾滴覆盖范围与资源回收 (5.968208ms)
+✔ 山脉留出东西大道与登山通道 (80.192167ms)
+✔ 林地过桥上山并原路返回 (6575.929583ms)
+✔ 穿云时中心留空，结束释放材质和网格 (2.103541ms)
+ℹ tests 64
+ℹ suites 0
+ℹ pass 63
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 33129.040125
+
+✖ failing tests:
+
+test at tests/s1-06.mjs:9:1
+✖ 实际相机距离随遮挡缩短，移除墙后恢复 (24.073958ms)
+  TypeError [ERR_UNKNOWN_FILE_EXTENSION]: Unknown file extension ".css" for /Users/yu/code/vibe-coding/codex-gen-games/games/skylands/src/systems/realm.css
+      at Object.getFileProtocolModuleFormat [as file:] (node:internal/modules/esm/get_format:185:9)
+      at defaultGetFormat (node:internal/modules/esm/get_format:211:36)
+      at defaultLoadSync (node:internal/modules/esm/load:158:16)
+      at #loadAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:796:12)
+      at #loadSync (node:internal/modules/esm/loader:816:49)
+      at ModuleLoader.load (node:internal/modules/esm/loader:781:26)
+      at ModuleLoader.loadAndTranslate (node:internal/modules/esm/loader:526:31)
+      at #getOrCreateModuleJobAfterResolve (node:internal/modules/esm/loader:577:36)
+      at afterResolve (node:internal/modules/esm/loader:625:52)
+      at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:631:12) {
+    code: 'ERR_UNKNOWN_FILE_EXTENSION'
+  }

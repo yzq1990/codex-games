@@ -1,0 +1,22 @@
+{
+  "id": "R-08",
+  "status": "blocked",
+  "goal": "标题与商店共用的浮岛日出三维景观",
+  "owner": "artist",
+  "read": [
+    "contracts"
+  ],
+  "write": [
+    "src/art/panorama.ts"
+  ],
+  "acceptance": [
+    "宽屏主角、远殿、云海可辨，左侧给标题留安全区",
+    "支持缩放、减少动态选项和回收，零外网资源"
+  ],
+  "depends_on": [
+    "B-06"
+  ],
+  "evidence": [],
+  "check": "r-08",
+  "blocker": "SKY-021 / SKY-025：旧发行计划已归档。浮岛标题目标已取消，标题资源释放等技术检查单独保留。"
+}

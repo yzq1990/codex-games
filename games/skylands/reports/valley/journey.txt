@@ -1,0 +1,22 @@
+159.0.8154.59 http://localhost:5942/?trial 1440x900, accelerated RAF, 5 physics steps/frame
+1 01-camp {"layer":"sky","elevation":"0.015","x":"-244.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2453","geometries":"30","textures":"1"}
+1 02-ridge {"layer":"sky","elevation":"-0.005","x":"-0.109","z":"-0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2453","geometries":"30","textures":"1"}
+1 03-drop {"layer":"sky","elevation":"-0.000","x":"243.370","z":"-0.001","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2453","geometries":"30","textures":"1"}
+1 04-meadow {"layer":"surface","elevation":"0.015","x":"-34.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2171","geometries":"37","textures":"1"}
+1 05-cave-mouth {"layer":"surface","elevation":"-0.000","x":"39.484","z":"-0.001","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2171","geometries":"37","textures":"1"}
+1 06-grotto {"layer":"depths","elevation":"0.015","x":"-30.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"1231","geometries":"18","textures":"1"}
+1 07-exit {"layer":"depths","elevation":"-0.001","x":"29.438","z":"0.008","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"1231","geometries":"18","textures":"1"}
+1 08-trail {"layer":"surface","elevation":"0.015","x":"34.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2171","geometries":"37","textures":"1"}
+1 09-updraft {"layer":"surface","elevation":"-0.001","x":"-39.484","z":"0.008","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2171","geometries":"37","textures":"1"}
+1 10-return {"layer":"sky","elevation":"0.015","x":"238.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2453","geometries":"30","textures":"1"}
+round 1 ok
+2 03-drop {"layer":"sky","elevation":"-0.000","x":"243.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2453","geometries":"30","textures":"1"}
+2 04-meadow {"layer":"surface","elevation":"0.015","x":"-34.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2171","geometries":"37","textures":"1"}
+2 05-cave-mouth {"layer":"surface","elevation":"-0.000","x":"39.484","z":"-0.001","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2171","geometries":"37","textures":"1"}
+2 06-grotto {"layer":"depths","elevation":"0.015","x":"-30.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"1231","geometries":"18","textures":"1"}
+2 07-exit {"layer":"depths","elevation":"-0.001","x":"29.438","z":"0.008","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"1231","geometries":"18","textures":"1"}
+2 08-trail {"layer":"surface","elevation":"0.015","x":"34.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2171","geometries":"37","textures":"1"}
+2 09-updraft {"layer":"surface","elevation":"-0.001","x":"-39.484","z":"0.008","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2171","geometries":"37","textures":"1"}
+2 10-return {"layer":"sky","elevation":"0.015","x":"238.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2453","geometries":"30","textures":"1"}
+round 2 ok
+3 reload {"layer":"sky","elevation":"0.015","x":"238.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2453","geometries":"28","textures":"1"}

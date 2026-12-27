@@ -1,0 +1,26 @@
+{
+  "id": "W-03",
+  "status": "done",
+  "goal": "溪市、十殿、地脉遗迹坐标与交互数据",
+  "owner": "content",
+  "depends_on": [
+    "C-02"
+  ],
+  "read": [
+    "contracts",
+    "docs/ARCHITECTURE.md"
+  ],
+  "write": [
+    "data/entities/field.ts"
+  ],
+  "acceptance": [
+    "溪市、十殿、地脉遗迹坐标与交互数据",
+    "独立行为检查 w-03"
+  ],
+  "check": "w-03",
+  "evidence": [
+    "2026-12-24 w-03 独立验收通过，见 reports/field/qa/browser.txt 与 reports/field/qa/README.md",
+    "npm run test:game 98 项通过，见 reports/field/regression.txt",
+    "新档三层实走 node reports/field/route.mjs 通过，见 reports/field/final-route.txt 与 reports/field/ 下截图"
+  ]
+}

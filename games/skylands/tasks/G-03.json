@@ -1,0 +1,24 @@
+{
+  "id": "G-03",
+  "status": "done",
+  "owner": "effects",
+  "goal": "剑光、受击、伤害数字和音效可回收",
+  "depends_on": [
+    "V-06"
+  ],
+  "read": [
+    "contracts/runtime.ts",
+    "contracts/save.ts"
+  ],
+  "write": [
+    "src/effects/strikes.ts"
+  ],
+  "acceptance": [
+    "剑光、受击、伤害数字和音效可回收"
+  ],
+  "check": "g-03",
+  "evidence": [
+    "2026-12-19 node --test tests/g-03.mjs 通过，见 reports/grove/final.txt",
+    "reports/grove/slash.png"
+  ]
+}

@@ -1,0 +1,95 @@
+roles=10 templates=7 unique skills=15 local skills=11
+real plan [['QA-ARCHITECTURE']]
+extra hyphenated filenames (nonregistered helpers?) {'grove-browser', 'blender-assets'}
+b-01 ['QA-COMPAT']
+b-02 ['QA-COMPAT']
+b-03 ['QA-COMPAT']
+b-04 ['QA-COMPAT']
+b-05 ['QA-COMPAT']
+b-06 ['QA-COMPAT']
+c-01 ['QA-LEGACY']
+c-02 ['QA-LEGACY']
+d-01 ['D-03']
+d-02 ['D-03']
+d-03 ['D-03']
+d-04 ['D-03']
+d-05 ['D-03']
+folk-01 ['QA-CURRENT']
+folk-art ['QA-CURRENT']
+g-01 ['QA-COMPAT']
+g-02 ['QA-COMPAT']
+g-03 ['QA-COMPAT']
+g-04 ['QA-COMPAT']
+g-05 ['QA-COMPAT']
+h-01 ['QA-LEGACY']
+h-02 ['QA-COMPAT']
+h-03 ['QA-LEGACY']
+h-04 ['QA-COMPAT']
+h-05 ['QA-COMPAT']
+h-06 ['QA-COMPAT']
+i-01 ['QA-COMPAT']
+i-02 ['QA-COMPAT']
+i-03 ['I-03']
+l-01 ['QA-LEGACY']
+l-02 ['QA-COMPAT']
+l-03 ['QA-LEGACY']
+l-04 ['QA-LEGACY']
+l-05 ['QA-LEGACY']
+life-01 ['QA-CURRENT']
+life-art ['QA-CURRENT']
+life-town ['QA-CURRENT']
+m-01 ['QA-LEGACY']
+m-02 ['QA-LEGACY']
+m-03 ['QA-COMPAT']
+m-04 ['QA-LEGACY']
+m-05 ['QA-LEGACY']
+q-00 ['QA-COMPAT']
+q-01 ['QA-LEGACY']
+q-02 ['QA-LEGACY']
+q-03 ['QA-LEGACY']
+r-01 ['R-01']
+r-02 ['R-01']
+r-03 ['R-01']
+r-04 ['R-07']
+r-05 ['R-07']
+r-06 ['R-07']
+r-07 ['R-07']
+r-08 ['QA-COMPAT']
+r-09 ['QA-COMPAT']
+r-10 ['QA-COMPAT']
+s1-01 ['QA-COMPAT']
+s1-02 ['QA-COMPAT']
+s1-03 ['QA-COMPAT']
+s1-04 ['QA-COMPAT']
+s1-05 ['QA-COMPAT']
+s1-06 ['QA-COMPAT']
+v-01 ['QA-CURRENT']
+v-02 ['QA-LEGACY']
+v-03 ['QA-CURRENT']
+v-04 ['QA-CURRENT']
+v-05 ['QA-CURRENT']
+v-06 ['QA-LEGACY']
+w-01 ['QA-CURRENT']
+w-02 ['QA-COMPAT']
+w-03 ['QA-LEGACY']
+w-04 ['QA-LEGACY']
+yard-01 ['QA-CURRENT']
+yard-art ['QA-CURRENT']
+active checks 74 {'current': 12, 'compat': 37, 'legacy': 25}
+handoff ok FOLK-01
+handoff ok FOLK-ART
+handoff ok LIFE-01
+handoff ok LIFE-ART
+handoff ok LIFE-TOWN
+handoff ok QA-ARCHITECTURE
+handoff ok QA-COMPAT
+handoff ok QA-CURRENT
+handoff ok QA-LEGACY
+handoff ok YARD-01
+handoff ok YARD-ART
+correctly rejected QA-CURRENT 越权写入
+correctly rejected 重复任务 ID
+correctly rejected 循环依赖
+correctly rejected 缺少依赖
+all ready simulation 43 batches 84 tasks max concurrent 3
+PASS

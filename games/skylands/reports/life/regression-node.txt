@@ -1,0 +1,51 @@
+
+> skylands@1.0.0-rc.1 test:game
+> node --test --test-concurrency=2 tests/[a-z]*-[0-9]*.mjs
+
+roof 1658 triangles
+roofLong 1850 triangles
+pillar 264 triangles
+lantern 256 triangles
+lamp 300 triangles
+window 276 triangles
+cloudWindow 276 triangles
+finial 444 triangles
+post 176 triangles
+✔ 曲面瓦顶、格窗、柱灯与桥柱 (0.592667ms)
+pine 3822 triangles
+plum 3822 triangles
+ginkgo 3822 triangles
+pineFar 94 triangles
+plumFar 94 triangles
+ginkgoFar 94 triangles
+grass 96 triangles
+flowers 100 triangles
+rock 84 triangles
+crystal 72 triangles
+✔ 树木双精度、花草、山石和晶簇 (0.660125ms)
+✔ 三层气氛十轮释放 (5.485209ms)
+hero 3392 triangles
+boot 336 triangles
+elder 3668 triangles
+villager 3624 triangles
+jade 120 triangles
+herb 2628 triangles
+ore 120 triangles
+chest 408 triangles
+tablet 820 triangles
+seal 1204 triangles
+altar 1204 triangles
+✔ 主角、村民及任务物件 (0.690125ms)
+✖ 实际加载三层模型、近远景替换、回收实例 (22.58925ms)
+✖ 拖动俯仰、复位 (20.579125ms)
+✔ 宫城宽100米深80米，十殿不越界且不重叠 (0.428709ms)
+✔ 十殿三纵四横双向步行穿越 (19258.722625ms)
+✖ 溪水县开局，三地通过关道和矿道双向连接，驿站锚点保持兼容 (0.762041ms)
+✔ 三类 36 件商品可按固定标价购置，旧档编号、余额和装备槽保持一致 (1.710917ms)
+✔ 新手套装只能领取一次，旧档已有装备保持，精铁可用于强化 (0.149333ms)
+✔ 空槽从溪水村起步，旧版首槽锚点和所得保留，三个存档相互独立 (1.103959ms)
+✔ 商队案七段目标与旧事件兼容，关卡凭证、药材、账页仅按进度结算 (0.835167ms)
+✔ 十处衙署按原地标编号分配独立职责，交互在所属建筑内 (0.52125ms)
+✔ 黑风寨可移除，首领高旗显著高于普通山贼 (6.549625ms)
+✔ 格挡、闪避和横扫消耗 (2.879834ms)
+✔ 十层连续过关，九次三选一，首领狂暴和紫圈 (14.64475ms)

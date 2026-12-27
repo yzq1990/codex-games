@@ -1,0 +1,14 @@
+159.0.8154.59 http://localhost:5196/?trial 1440x900, accelerated RAF, 5 physics steps/frame
+1 01-camp {"layer":"sky","x":"-244.000","z":"0.000","yaw":"0.0000","distance":"16.00","state":"接地","colliders":"2135","geometries":"4","textures":"0"}
+1 02-ridge {"layer":"sky","x":"-0.000","z":"-0.000","yaw":"0.0000","distance":"16.00","state":"接地","colliders":"2135","geometries":"4","textures":"0"}
+[] {
+  layer: 'sky',
+  x: '165.655',
+  z: '0.035',
+  yaw: '0.0000',
+  distance: '16.00',
+  state: '接地',
+  colliders: '2135',
+  geometries: '4',
+  textures: '0'
+}

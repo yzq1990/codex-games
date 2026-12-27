@@ -1,0 +1,25 @@
+{
+  "id": "S2-04",
+  "status": "proposed",
+  "owner": "systems",
+  "goal": "接入地标、模型和环境反馈",
+  "depends_on": [
+    "S2-01",
+    "S2-02",
+    "S2-03"
+  ],
+  "read": [
+    "docs/GDD.md",
+    "docs/ARCHITECTURE.md",
+    "contracts"
+  ],
+  "write": [
+    "src/systems"
+  ],
+  "acceptance": [
+    "交互数据与资产一致",
+    "加载失败可恢复"
+  ],
+  "check": "s2-04",
+  "evidence": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "W-02",
+  "status": "done",
+  "goal": "村民作息、商铺与地下地标造型",
+  "owner": "artist",
+  "depends_on": [
+    "V-06"
+  ],
+  "read": [
+    "contracts",
+    "docs/ARCHITECTURE.md"
+  ],
+  "write": [
+    "src/art/field.ts",
+    "src/art/village.ts"
+  ],
+  "acceptance": [
+    "村民作息、商铺与地下地标造型",
+    "独立行为检查 w-02"
+  ],
+  "check": "w-02",
+  "evidence": [
+    "2026-12-24 w-02 独立验收通过，见 reports/field/qa/browser.txt 与 reports/field/qa/README.md",
+    "npm run test:game 98 项通过，见 reports/field/regression.txt",
+    "新档三层实走 node reports/field/route.mjs 通过，见 reports/field/final-route.txt 与 reports/field/ 下截图"
+  ]
+}

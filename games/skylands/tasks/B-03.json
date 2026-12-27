@@ -1,0 +1,25 @@
+{
+  "id": "B-03",
+  "status": "done",
+  "owner": "effects",
+  "goal": "三层天光、云海与阴影释放",
+  "depends_on": [
+    "M-05"
+  ],
+  "read": [
+    "contracts/runtime.ts"
+  ],
+  "write": [
+    "src/effects/atmosphere.ts"
+  ],
+  "acceptance": [
+    "三层天光、云海与阴影释放",
+    "双尺寸实景检查"
+  ],
+  "check": "b-03",
+  "evidence": [
+    "2026-12-18 node --test tests/b-03.mjs 通过，见 reports/blender/checks.txt",
+    "Chrome 双尺寸 reports/blender/browser.txt 和 reports/blender/qa/browser.txt",
+    "reports/blender/journey.txt 十轮往返与刷新，reports/blender/chapter.txt 第一章通过"
+  ]
+}

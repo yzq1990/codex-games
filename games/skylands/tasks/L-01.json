@@ -1,0 +1,28 @@
+{
+  "id": "L-01",
+  "status": "done",
+  "owner": "architect",
+  "goal": "四链木质升降台与天空竖井",
+  "depends_on": [
+    "C-02"
+  ],
+  "read": [
+    "contracts/world.ts",
+    "contracts/runtime.ts",
+    "contracts/save.ts"
+  ],
+  "write": [
+    "src/core/hoist.ts",
+    "src/core/relief.ts",
+    "src/core/preview.ts"
+  ],
+  "acceptance": [
+    "台面与主路齐平",
+    "四链同步伸缩"
+  ],
+  "check": "l-01",
+  "evidence": [
+    "reports/lift/checks.txt 升降及切层测试通过",
+    "reports/lift/qa/browser.txt 双尺寸往返和刷新通过"
+  ]
+}

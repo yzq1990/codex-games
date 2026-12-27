@@ -1,0 +1,31 @@
+159.0.8154.59 http://localhost:5946/?trial 1440x900, accelerated RAF, 5 physics steps/frame
+1 01-camp {"layer":"sky","elevation":"0.015","x":"-244.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2453","geometries":"30","textures":"1"}
+1 02-ridge {"layer":"sky","elevation":"-0.005","x":"-0.109","z":"-0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2453","geometries":"30","textures":"1"}
+1 03-drop {"layer":"sky","elevation":"-0.000","x":"243.370","z":"-0.001","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2453","geometries":"30","textures":"1"}
+1 04-meadow {"layer":"surface","elevation":"0.015","x":"-34.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"1959","geometries":"37","textures":"1"}
+[] {
+  layer: 'surface',
+  elevation: '0.022',
+  x: '39.432',
+  z: '-0.002',
+  yaw: '0.0000',
+  distance: '11.46',
+  state: '下落',
+  colliders: '1959',
+  geometries: '37',
+  textures: '1'
+}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+[2m  - waiting for locator('#hint[data-layer="surface"][data-state="接地"]') to be visible[22m
+
+    at capture (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/tests/.valley-journey.mjs:21:71)
+    at /Users/yu/code/vibe-coding/codex-gen-games/games/skylands/tests/.valley-journey.mjs:95:11 {
+  name: 'TimeoutError'
+}
+
+Node.js v24.14.0

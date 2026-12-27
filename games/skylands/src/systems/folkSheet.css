@@ -1,0 +1,59 @@
+#folk .stocks, #folk .choices {display:flex;gap:8px}
+#folk .stocks {
+  font-size:13px;text-align:center;color:#accabe;gap:0;
+  padding:4px 0 8px;font-variant-numeric:tabular-nums
+}
+#folk .stocks div {flex:1;min-width:0;overflow-wrap:anywhere}
+#folk .stocks div+div {border-left:1px solid #d3bc813d}
+#folk .stocks b {display:block;color:#ffe3ae;font-size:16px}
+#folk .voice {font:600 17px/1.75 var(--serif);color:#f9edd4;margin:12px 0 18px}
+#folk .choices {flex-wrap:wrap}
+#folk .choices button {flex:1 1 155px;min-height:62px;line-height:1.65;padding:7px}
+#folk .choices button:enabled {
+  background:linear-gradient(#ffdf99,#dcac64);border-color:#ffe4a7;color:#413119
+}
+#folk .choices button:enabled:hover {filter:brightness(1.09)}
+#folk .choices span {display:block;font-size:13px;font-weight:400}
+#folk .choices b {letter-spacing:.1em;font:700 18px var(--serif)}
+#folk .choices button:focus-visible {outline:2px solid #fdf4d7;outline-offset:3px}
+#folk .message {min-height:3.5em;margin:12px 0 0}
+#folk .message:empty {display:block}
+#folk .stream {
+  position:relative;overflow:hidden;height:clamp(110px,22vh,152px);margin-top:8px;
+  background:linear-gradient(#ffd28f 13%,#dbddb0 30%,#499787 32%,#144b54);
+  border:1px solid #dfbe775f
+}
+#folk .stream svg {display:block;width:100%;height:100%}
+#folk .stream i {position:absolute;display:block;left:50%}
+#folk .float {
+  top:46%;width:6px;height:24px;border-radius:50%;margin-left:-3px;
+  background:linear-gradient(#c44025 45%,#fff5bc 45% 60%,#b74323 60%);
+  box-shadow:0 0 2px #47351e
+}
+#folk .float::before {
+  content:'';position:absolute;width:1px;bottom:100%;height:68px;
+  background:#ffefc4bf;left:2px
+}
+#folk .ripples {
+  top:61%;width:62px;height:11px;border:1px solid #fff4bc;transform:translate(-50%,-50%);
+  border-radius:50%;box-shadow:0 0 0 5px #fff2ba30
+}
+#folk[data-stage=ready] .float, #folk[data-stage=ready] .ripples {display:none}
+#folk[data-stage=bite] .float {top:57%}
+#folk[data-stage=bite] .window {
+  left:0;bottom:0;height:5px;width:100%;background:#ffcb5d;
+  animation:folkDeadline 2.8s linear forwards;transform-origin:left
+}
+#folk:not(.still)[data-stage=bite] .ripples {animation:folkRipples .58s ease-out infinite}
+@keyframes folkRipples {
+  from{transform:translate(-50%,-50%) scale(.5);opacity:1}
+  to{transform:translate(-50%,-50%) scale(1.8);opacity:0}
+}
+@keyframes folkDeadline {to{transform:scaleX(0)}}
+@media (prefers-reduced-motion: reduce) {
+  #folk .stream .ripples {animation:none!important}
+}
+@media (max-width:400px) {
+  #folk .choices button {flex-basis:130px}
+  #folk .stocks b {font-size:14px}
+}

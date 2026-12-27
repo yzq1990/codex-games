@@ -1,0 +1,24 @@
+{
+  "id": "H-01",
+  "status": "done",
+  "owner": "systems",
+  "goal": "三池概率、保底、碎片与强化",
+  "depends_on": [
+    "H-04"
+  ],
+  "read": [
+    "contracts/runtime.ts",
+    "contracts/save.ts"
+  ],
+  "write": [
+    "src/systems/collection.ts"
+  ],
+  "acceptance": [
+    "三池概率、保底、碎片与强化"
+  ],
+  "check": "h-01",
+  "evidence": [
+    "2026-12-20 node --test tests/h-01.mjs 通过，见 reports/cards/final.txt",
+    "reports/cards/result.png"
+  ]
+}

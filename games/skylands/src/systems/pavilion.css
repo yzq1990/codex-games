@@ -1,0 +1,330 @@
+#pavilion {
+  width: 100vw;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  inset: 0;
+  margin: 0;
+  padding: 0;
+  border: none;
+  color: #f8ebc9;
+  background:
+    radial-gradient(ellipse at 50% 50%, #194741a8, #061f26ed 90%),
+    url('../core/hills.svg') center/cover #123b3b;
+  overscroll-behavior: contain;
+}
+#pavilion::backdrop {
+  background: #061f26;
+}
+#pavilion .hall {
+  max-width: 1160px;
+  margin: auto;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(14px, 3vh, 34px) 3vw;
+  gap: clamp(9px, 1.9vh, 24px);
+}
+#pavilion :is(.top, .shelves, .subtitle, .commands) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+#pavilion .top {
+  border-bottom: 1px solid #e8c17970;
+  padding-bottom: 12px;
+  color: #f7d58b;
+}
+#pavilion h1 {
+  font:
+    700 clamp(26px, 4vh, 44px) 'Songti SC',
+    serif;
+  margin: 0 auto 0 0;
+  letter-spacing: 0.2em;
+}
+#pavilion button {
+  border: 1px solid #cebc8680;
+  background: #102d31bd;
+  color: #faedcd;
+  font-size: 15px;
+  padding: 9px 18px;
+  transition:
+    filter 0.18s,
+    border-color 0.18s,
+    transform 0.2s;
+}
+#pavilion button:hover:enabled {
+  filter: brightness(1.24);
+  border-color: #fed897;
+}
+#pavilion button:focus-visible {
+  outline: 2px solid #ffebad;
+}
+#pavilion .shelves button {
+  letter-spacing: 0.13em;
+  font:
+    700 18px 'Songti SC',
+    serif;
+  padding: 11px 25px;
+}
+#pavilion .shelves button[aria-pressed='true'],
+#pavilion button.glow {
+  background: linear-gradient(#ffe2a0, #e9b462);
+  color: #452d13;
+  border-color: #ffe9b4;
+}
+#pavilion .subtitle {
+  gap: 2vw;
+  color: #ffe2a6;
+  font-size: 14px;
+}
+#pavilion .rules {
+  border: 1px solid #bb9b6599;
+  background: #09292dba;
+  padding: 12px 18px;
+  font-size: 14px;
+  line-height: 2;
+}
+#pavilion .grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: clamp(8px, 1.4vw, 18px);
+  margin: auto 0;
+  perspective: 1400px;
+}
+#pavilion .grid.reveal {
+  grid-template-columns: repeat(5, 1fr);
+}
+#pavilion .grid.solo {
+  grid-template-columns: min(200px, 65%);
+  justify-content: center;
+}
+#pavilion .grid p {
+  grid-column: 1/-1;
+  text-align: center;
+}
+#pavilion .slip {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(11px, 2vh, 24px) 2px;
+  gap: 4px;
+  border-color: var(--ink);
+  color: var(--ink);
+  background: radial-gradient(
+    ellipse at 50% 45%,
+    color-mix(in srgb, var(--ink) 25%, #0c292b),
+    #0a2329 78%
+  );
+  box-shadow: 0 5px 12px #051b2677;
+  cursor: default;
+  border-radius: 4px;
+  min-width: 0;
+}
+#pavilion .slip::before {
+  content: '';
+  position: absolute;
+  inset: 4px;
+  border: 1px solid var(--ink);
+  opacity: 0.35;
+  pointer-events: none;
+}
+#pavilion .slip:enabled {
+  cursor: pointer;
+}
+#pavilion .slip[aria-pressed='true'] {
+  box-shadow:
+    0 0 0 2px #ffdc90,
+    0 0 25px #ffcf6280;
+  transform: translateY(-4px);
+}
+#pavilion .slip svg {
+  width: min(74%, clamp(48px, 11vh, 115px));
+  filter: drop-shadow(0 2px 7px #041214);
+}
+#pavilion .slip b {
+  font:
+    700 clamp(17px, 2.6vh, 24px) 'Songti SC',
+    serif;
+  letter-spacing: 0.12em;
+}
+#pavilion .slip span {
+  color: #ebe6d8;
+  font-size: 12px;
+}
+#pavilion .slip small {
+  color: #fff0d2;
+  letter-spacing: 0.045em;
+  text-shadow: 0 1px 3px #001418;
+  font-size: 12px;
+}
+#pavilion output {
+  text-align: center;
+  color: #ffb692;
+  font-size: 15px;
+}
+#pavilion output:empty {
+  display: none;
+}
+#pavilion .commands {
+  padding-top: 15px;
+  border-top: 1px solid #e8c17970;
+}
+#pavilion .commands button {
+  padding: 11px 24px;
+}
+#pavilion .commands button:disabled {
+  opacity: 0.63;
+  cursor: default;
+}
+#pavilion [data-op='fight'] {
+  background: #993c2b;
+}
+@keyframes pavilion-turn {
+  0% {
+    opacity: 0;
+    transform: rotateY(150deg) translateY(20px);
+  }
+  75% {
+    filter: brightness(1.7);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #pavilion .reveal:not(.skip) .slip {
+    animation: pavilion-turn 0.55s var(--delay) backwards;
+  }
+}
+@media (max-width: 850px) {
+  #pavilion .hall {
+    padding: 12px;
+  }
+  #pavilion :is(.top, .shelves, .commands, .subtitle) {
+    gap: 6px;
+  }
+  #pavilion button,
+  #pavilion .commands button,
+  #pavilion .shelves button {
+    font-size: 13px;
+    padding: 7px 10px;
+  }
+  #pavilion .grid,
+  #pavilion .grid.reveal {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  #pavilion .slip svg {
+    width: 50px;
+  }
+  #pavilion .slip {
+    padding: 10px 2px;
+  }
+  #pavilion .slip small,
+  #pavilion .slip span {
+    font-size: 11px;
+  }
+  #pavilion .subtitle,
+  #pavilion .top {
+    font-size: 12px;
+  }
+  #pavilion .commands {
+    position: sticky;
+    bottom: 0;
+    padding: 8px;
+    background: #102d31f2;
+  }
+  #pavilion output {
+    position: sticky;
+    bottom: 90px;
+    background: #102d31;
+  }
+}
+@media (max-width: 510px) {
+  #pavilion .top span {
+    order: 3;
+    width: 100%;
+    text-align: center;
+  }
+  #pavilion .slip b {
+    font-size: 15px;
+  }
+  #pavilion .subtitle {
+    font-size: 11px;
+  }
+  #pavilion .shelves button {
+    padding: 8px 6px;
+  }
+  #pavilion .slip span {
+    font-size: 10px;
+  }
+}
+
+#pavilion .loadout {
+  border-block: 1px solid #e8c17950;
+  background: #071e25a6;
+  padding: 12px;
+}
+#pavilion .preset {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffda91;
+}
+#pavilion .preset button {
+  padding: 6px 14px;
+}
+#pavilion .preset [aria-pressed=true] {
+  border-color: #86dec9;
+  color: #aaffdf;
+  background: #20514c;
+}
+#pavilion .preset [data-op=apply] {
+  margin-left: auto;
+}
+#pavilion .preset button:disabled {
+  opacity: .65;
+}
+#pavilion .plan {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 10px;
+}
+#pavilion .plan div {
+  display: grid;
+  text-align: center;
+  align-content: center;
+  gap: 3px;
+}
+#pavilion .plan div + div {
+  border-left: 1px solid #e8c17950;
+}
+#pavilion .plan small, #pavilion .compare small {
+  color: #f1cb87;
+}
+#pavilion .plan span, #pavilion .compare {
+  font-size: 13px;
+  color: #aaf0d7;
+}
+#pavilion .compare {
+  margin-right: auto;
+  line-height: 1.6;
+}
+#pavilion .compare div:first-child {
+  color: #fff1d5;
+}
+#pavilion .slip span {
+  text-wrap: balance;
+}
+@media (max-width: 850px) {
+  #pavilion .loadout { padding: 8px; font-size: 13px }
+  #pavilion .preset button { padding: 6px 9px }
+  #pavilion .plan span { font-size: 11px; text-wrap: balance }
+  #pavilion .compare { width: 100%; font-size: 12px; text-align: center }
+  #pavilion .plan strong { font-size: 12px }
+}

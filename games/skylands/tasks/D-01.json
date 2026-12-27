@@ -1,0 +1,26 @@
+{
+  "id": "D-01",
+  "status": "blocked",
+  "goal": "去掉浮岛外观，山城、县城、矿场与标题美术",
+  "owner": "artist",
+  "depends_on": [
+    "W-04"
+  ],
+  "read": [
+    "contracts",
+    "docs/ARCHITECTURE.md"
+  ],
+  "write": [
+    "src/art/panorama.ts",
+    "src/art/village.ts",
+    "src/art/mountains.ts",
+    "src/art/countryside.ts"
+  ],
+  "acceptance": [
+    "去掉浮岛外观，山城、县城、矿场与标题美术",
+    "独立验收 d-01"
+  ],
+  "check": "d-01",
+  "evidence": [],
+  "blocker": "SKY-021 变更设计基线。按 docs/PLAN.md 重定范围与验收后再排期。"
+}

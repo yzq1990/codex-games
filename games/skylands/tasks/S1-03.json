@@ -1,0 +1,24 @@
+{
+  "id": "S1-03",
+  "status": "done",
+  "owner": "save",
+  "goal": "版本化本地存档",
+  "depends_on": [],
+  "read": [
+    "docs/GDD.md",
+    "docs/ARCHITECTURE.md",
+    "contracts"
+  ],
+  "write": [
+    "src/save"
+  ],
+  "acceptance": [
+    "禁用存储仍可进入",
+    "未知版本不覆盖",
+    "跨层状态往返一致"
+  ],
+  "check": "s1-03",
+  "evidence": [
+    "2026-12-17 node --test tests/s1-03.mjs · 存档往返、存储禁用、损坏与高版本保护 3 项通过 · reports/batch1/tests.txt"
+  ]
+}

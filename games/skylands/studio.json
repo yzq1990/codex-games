@@ -1,0 +1,645 @@
+{
+  "roles": {
+    "architect": {
+      "template": "architect",
+      "scope": "引擎启动与资源管理",
+      "paths": [
+        "src/core",
+        "assets/fonts",
+        "index.html",
+        "desktop",
+        "vite.config.ts",
+        "public",
+        "contracts",
+        "package.json",
+        "package-lock.json",
+        "tsconfig.json"
+      ],
+      "skills": [
+        "engine-lifecycle",
+        "mac-render"
+      ]
+    },
+    "world": {
+      "template": "level",
+      "scope": "村县道路、水路、矿道与区域加载",
+      "paths": [
+        "src/world",
+        "data/layers"
+      ],
+      "skills": [
+        "layer-streaming"
+      ]
+    },
+    "physics": {
+      "template": "gameplay",
+      "scope": "角色碰撞与落点验证",
+      "paths": [
+        "src/physics"
+      ],
+      "skills": [
+        "traversal"
+      ]
+    },
+    "systems": {
+      "template": "gameplay",
+      "scope": "日常生计与交易结算、居民交互、输入和镜头",
+      "paths": [
+        "src/player",
+        "src/systems",
+        "src/main.ts"
+      ],
+      "skills": [
+        "livelihood",
+        "residents",
+        "third-person"
+      ]
+    },
+    "save": {
+      "template": "gameplay",
+      "scope": "三档隔离、财产与关系兼容、损坏恢复",
+      "paths": [
+        "src/save"
+      ],
+      "skills": [
+        "world-persistence"
+      ]
+    },
+    "artist": {
+      "template": "artist",
+      "scope": "村县建筑、人物、生产状态与场景表现",
+      "paths": [
+        "src/art",
+        "assets/models",
+        "assets/textures"
+      ],
+      "skills": [
+        "voxel-kit",
+        "voxel-art"
+      ]
+    },
+    "content": {
+      "template": "level",
+      "scope": "居民日程、市场摊位、地标和交互数据",
+      "paths": [
+        "src/content",
+        "data/entities"
+      ],
+      "skills": [
+        "residents",
+        "landmark-data"
+      ]
+    },
+    "effects": {
+      "template": "effects",
+      "scope": "昼夜晴雨、环境音与交互反馈",
+      "paths": [
+        "src/effects",
+        "assets/audio"
+      ],
+      "skills": [
+        "layer-lighting",
+        "pixel-feedback"
+      ]
+    },
+    "qa": {
+      "template": "qa",
+      "scope": "民间路线、账实一致、跨日存档与技术回归",
+      "paths": [
+        "tests",
+        "reports"
+      ],
+      "skills": [
+        "journey-qa",
+        "game-regression"
+      ]
+    },
+    "designer": {
+      "template": "designer",
+      "scope": "民间生计、居民行为规则与多日经济平衡，只写设计与数值约定",
+      "paths": [
+        "docs/GDD.md",
+        "docs/PLAN.md",
+        "docs/design"
+      ],
+      "skills": [
+        "livelihood",
+        "residents"
+      ]
+    }
+  },
+  "checks": {
+    "r-01": [
+      "node",
+      "--test",
+      "tests/r-01.mjs"
+    ],
+    "r-02": [
+      "node",
+      "--test",
+      "tests/r-02.mjs"
+    ],
+    "r-03": [
+      "node",
+      "--test",
+      "tests/r-03.mjs"
+    ],
+    "r-04": [
+      "node",
+      "--test",
+      "tests/r-04.mjs"
+    ],
+    "r-05": [
+      "node",
+      "--test",
+      "tests/r-05.mjs"
+    ],
+    "r-06": [
+      "node",
+      "--test",
+      "tests/r-06.mjs"
+    ],
+    "r-07": [
+      "node",
+      "--test",
+      "tests/r-07.mjs"
+    ],
+    "r-08": [
+      "node",
+      "--test",
+      "tests/r-08.mjs"
+    ],
+    "r-09": [
+      "node",
+      "--test",
+      "tests/r-09.mjs"
+    ],
+    "r-10": [
+      "node",
+      "--test",
+      "tests/r-10.mjs"
+    ],
+    "w-01": [
+      "node",
+      "--test",
+      "tests/w-01.mjs"
+    ],
+    "w-02": [
+      "node",
+      "--test",
+      "tests/w-02.mjs"
+    ],
+    "w-03": [
+      "node",
+      "--test",
+      "tests/w-03.mjs"
+    ],
+    "w-04": [
+      "node",
+      "--test",
+      "tests/w-04.mjs"
+    ],
+    "architecture": [
+      "npm",
+      "test"
+    ],
+    "s1-01": [
+      "node",
+      "--test",
+      "tests/s1-01.mjs"
+    ],
+    "s1-02": [
+      "node",
+      "--test",
+      "tests/s1-02.mjs"
+    ],
+    "s1-03": [
+      "node",
+      "--test",
+      "tests/s1-03.mjs"
+    ],
+    "s1-04": [
+      "node",
+      "--test",
+      "tests/s1-04.mjs"
+    ],
+    "s1-05": [
+      "node",
+      "--test",
+      "tests/s1-05.mjs"
+    ],
+    "s1-06": [
+      "node",
+      "--test",
+      "tests/s1-06.mjs"
+    ],
+    "s1-07": [
+      "node",
+      "--test",
+      "tests/s1-07.mjs"
+    ],
+    "s2-01": [
+      "node",
+      "--test",
+      "tests/s2-01.mjs"
+    ],
+    "s2-02": [
+      "node",
+      "--test",
+      "tests/s2-02.mjs"
+    ],
+    "s2-03": [
+      "node",
+      "--test",
+      "tests/s2-03.mjs"
+    ],
+    "s2-04": [
+      "node",
+      "--test",
+      "tests/s2-04.mjs"
+    ],
+    "s2-05": [
+      "node",
+      "--test",
+      "tests/s2-05.mjs"
+    ],
+    "q-00": [
+      "node",
+      "--test",
+      "tests/q-00.mjs"
+    ],
+    "q-01": [
+      "node",
+      "--test",
+      "tests/q-01.mjs"
+    ],
+    "q-02": [
+      "node",
+      "--test",
+      "tests/q-02.mjs"
+    ],
+    "q-03": [
+      "node",
+      "--test",
+      "tests/q-03.mjs"
+    ],
+    "m-01": [
+      "node",
+      "--test",
+      "tests/m-01.mjs"
+    ],
+    "m-03": [
+      "node",
+      "--test",
+      "tests/m-03.mjs"
+    ],
+    "m-04": [
+      "node",
+      "--test",
+      "tests/m-04.mjs"
+    ],
+    "b-01": [
+      "node",
+      "--test",
+      "tests/b-01.mjs"
+    ],
+    "b-02": [
+      "node",
+      "--test",
+      "tests/b-02.mjs"
+    ],
+    "b-03": [
+      "node",
+      "--test",
+      "tests/b-03.mjs"
+    ],
+    "b-04": [
+      "node",
+      "--test",
+      "tests/b-04.mjs"
+    ],
+    "b-05": [
+      "node",
+      "--test",
+      "tests/b-05.mjs"
+    ],
+    "b-06": [
+      "node",
+      "--test",
+      "tests/b-06.mjs"
+    ],
+    "c-01": [
+      "node",
+      "--test",
+      "tests/c-01.mjs"
+    ],
+    "c-02": [
+      "node",
+      "--test",
+      "tests/c-02.mjs"
+    ],
+    "l-01": [
+      "node",
+      "--test",
+      "tests/l-01.mjs"
+    ],
+    "l-02": [
+      "node",
+      "--test",
+      "tests/l-02.mjs"
+    ],
+    "l-03": [
+      "node",
+      "--test",
+      "tests/l-03.mjs"
+    ],
+    "l-04": [
+      "node",
+      "--test",
+      "tests/l-04.mjs"
+    ],
+    "l-05": [
+      "node",
+      "--test",
+      "tests/l-05.mjs"
+    ],
+    "i-01": [
+      "node",
+      "--test",
+      "tests/i-01.mjs"
+    ],
+    "i-02": [
+      "node",
+      "--test",
+      "tests/i-02.mjs"
+    ],
+    "i-03": [
+      "node",
+      "--test",
+      "tests/i-03.mjs"
+    ],
+    "h-01": [
+      "node",
+      "--test",
+      "tests/h-01.mjs"
+    ],
+    "h-02": [
+      "node",
+      "--test",
+      "tests/h-02.mjs"
+    ],
+    "h-03": [
+      "node",
+      "--test",
+      "tests/h-03.mjs"
+    ],
+    "h-04": [
+      "node",
+      "--test",
+      "tests/h-04.mjs"
+    ],
+    "h-05": [
+      "node",
+      "--test",
+      "tests/h-05.mjs"
+    ],
+    "h-06": [
+      "node",
+      "--test",
+      "tests/h-06.mjs"
+    ],
+    "g-01": [
+      "node",
+      "--test",
+      "tests/g-01.mjs"
+    ],
+    "g-02": [
+      "node",
+      "--test",
+      "tests/g-02.mjs"
+    ],
+    "g-03": [
+      "node",
+      "--test",
+      "tests/g-03.mjs"
+    ],
+    "g-04": [
+      "node",
+      "--test",
+      "tests/g-04.mjs"
+    ],
+    "g-05": [
+      "node",
+      "--test",
+      "tests/g-05.mjs"
+    ],
+    "v-01": [
+      "node",
+      "--test",
+      "tests/v-01.mjs"
+    ],
+    "v-02": [
+      "node",
+      "--test",
+      "tests/v-02.mjs"
+    ],
+    "v-03": [
+      "node",
+      "--test",
+      "tests/v-03.mjs"
+    ],
+    "v-04": [
+      "node",
+      "--test",
+      "tests/v-04.mjs"
+    ],
+    "v-05": [
+      "node",
+      "--test",
+      "tests/v-05.mjs"
+    ],
+    "v-06": [
+      "node",
+      "--test",
+      "tests/v-06.mjs"
+    ],
+    "m-05": [
+      "node",
+      "--test",
+      "tests/m-05.mjs"
+    ],
+    "m-02": [
+      "node",
+      "--test",
+      "tests/m-02.mjs"
+    ],
+    "d-01": [
+      "node",
+      "--test",
+      "tests/d-01.mjs"
+    ],
+    "d-02": [
+      "node",
+      "--test",
+      "tests/d-02.mjs"
+    ],
+    "d-03": [
+      "node",
+      "--test",
+      "tests/d-03.mjs"
+    ],
+    "d-04": [
+      "node",
+      "--test",
+      "tests/d-04.mjs"
+    ],
+    "d-05": [
+      "node",
+      "--test",
+      "tests/d-05.mjs"
+    ],
+    "life-01": [
+      "node",
+      "--test",
+      "tests/life-01.mjs"
+    ],
+    "life-art": [
+      "node",
+      "--test",
+      "tests/life-art.mjs"
+    ],
+    "life-town": [
+      "node",
+      "--test",
+      "tests/life-town.mjs"
+    ],
+    "folk-01": [
+      "node",
+      "--test",
+      "tests/folk-01.mjs"
+    ],
+    "folk-art": [
+      "node",
+      "--test",
+      "tests/folk-art.mjs"
+    ],
+    "yard-01": [
+      "node",
+      "--test",
+      "tests/yard-01.mjs"
+    ],
+    "yard-art": [
+      "node",
+      "--test",
+      "tests/yard-art.mjs"
+    ],
+    "qa-current": [
+      "node",
+      "tests/suites.mjs",
+      "current"
+    ],
+    "qa-compat": [
+      "node",
+      "tests/suites.mjs",
+      "compat"
+    ],
+    "qa-legacy": [
+      "node",
+      "tests/suites.mjs",
+      "legacy"
+    ],
+    "qa-market": [
+      "node",
+      "--test",
+      "tests/qa-market.mjs"
+    ]
+  },
+  "build": [
+    "npm",
+    "run",
+    "build"
+  ],
+  "suites": {
+    "current": [
+      "life-01",
+      "life-art",
+      "life-town",
+      "folk-01",
+      "folk-art",
+      "yard-01",
+      "yard-art",
+      "w-01",
+      "v-01",
+      "v-03",
+      "v-04",
+      "v-05",
+      "qa-market"
+    ],
+    "compat": [
+      "d-02",
+      "d-03",
+      "q-00",
+      "h-06",
+      "r-02",
+      "r-04",
+      "r-09",
+      "s1-02",
+      "s1-03",
+      "s1-04",
+      "s1-05",
+      "l-02",
+      "b-01",
+      "b-02",
+      "b-03",
+      "b-04",
+      "w-02",
+      "g-01",
+      "g-02",
+      "g-03",
+      "s1-01",
+      "s1-06",
+      "b-05",
+      "b-06",
+      "g-04",
+      "g-05",
+      "h-02",
+      "h-04",
+      "h-05",
+      "i-01",
+      "i-02",
+      "i-03",
+      "m-03",
+      "r-03",
+      "r-05",
+      "r-08",
+      "r-10"
+    ],
+    "legacy": [
+      "c-01",
+      "c-02",
+      "d-01",
+      "d-04",
+      "d-05",
+      "h-01",
+      "h-03",
+      "l-01",
+      "l-03",
+      "l-04",
+      "l-05",
+      "m-01",
+      "m-02",
+      "m-04",
+      "m-05",
+      "q-01",
+      "q-02",
+      "q-03",
+      "r-01",
+      "r-06",
+      "r-07",
+      "v-02",
+      "v-06",
+      "w-03",
+      "w-04"
+    ]
+  }
+}

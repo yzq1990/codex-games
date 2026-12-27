@@ -1,0 +1,39 @@
+{
+  "id": "LIFE-ART",
+  "status": "done",
+  "goal": "村庄农田、收菜摊与村县道路可见可达",
+  "owner": "artist",
+  "depends_on": [
+    "W-04"
+  ],
+  "read": [
+    "docs/STATE.md",
+    "src/world/region.ts"
+  ],
+  "write": [
+    "src/art/village.ts",
+    "src/art/farm.ts",
+    "src/art/countryside.ts"
+  ],
+  "acceptance": [
+    "村庄农田、收菜摊与村县道路可见可达",
+    "独立验证 life-art"
+  ],
+  "check": "life-art",
+  "evidence": [
+    "reports/life/verified.txt",
+    "reports/life/qa/README.md",
+    "reports/life/qa/farm-1440.png",
+    "reports/life/qa/market-390.png"
+  ],
+  "brief": {
+    "kind": "implement",
+    "decisions": [
+      "项目 docs/STATE.md#village，沿用 SKY-021 民间生活基线。"
+    ],
+    "pitfalls": [
+      "路上装饰不能阻挡菜畦、摊位和往返路线。"
+    ],
+    "user_requirements": []
+  }
+}

@@ -1,0 +1,29 @@
+#yard .sheet-frame {padding:clamp(13px,2.2vw,24px)}
+#yard .sheet-head {margin-bottom:0;padding-bottom:10px;border:0}
+#yard svg {display:block;width:100%;height:auto;aspect-ratio:480/105;border:1px solid #f5d09577}
+#yard .yard-stock {display:flex;margin:14px 0;text-align:center;color:#bddbd0}
+#yard .yard-stock span {flex:1;overflow-wrap:anywhere;font-size:13px}
+#yard .yard-stock span+span {border-left:1px solid #ecca8c4a}
+#yard .yard-stock b {display:block;color:#ffe1a9;font:700 18px/1.6 var(--serif);font-variant-numeric:tabular-nums}
+#yard .yard-view p {margin:8px 0;color:var(--paper);font:600 18px/1.65 var(--serif)}
+#yard .yard-ledger {margin:8px 0 16px;color:#b2cec2;font-size:13px}
+#yard .yard-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#yard .yard-grid button {padding:8px 3px;min-height:58px;overflow-wrap:anywhere}
+#yard .yard-grid b {font:700 17px/1.5 var(--serif);letter-spacing:.065em}
+#yard .yard-grid span {display:block;font-size:13px;font-weight:400}
+#yard .yard-grid button:disabled {opacity:.68}
+#yard .yard-grid .bright:enabled {background:linear-gradient(#ffdc91,#d8a558);border-color:#ffeab6;color:#392414}
+#yard .yard-grid .bright:enabled:hover {filter:brightness(1.09)}
+#yard .yard-grid [data-act=rest] {grid-column:1/-1;color:#ffe2a6;background:#503922;border-color:#b18854}
+#yard .yard-grid [data-act=rest]:hover {background:#66492e}
+#yard .message {min-height:1.75em;margin-top:10px}
+#yard .message:empty {display:block}
+@media(max-width:460px),(max-height:760px){
+  #yard .sheet-frame {padding:12px}
+  #yard .yard-grid {gap:6px}
+  #yard .yard-grid button {padding:5px 2px;min-height:50px}
+  #yard .yard-grid span {font-size:12px}
+  #yard .yard-stock {margin:8px 0}
+  #yard .yard-stock b {font-size:16px}
+}
+@media(max-height:610px) {#yard svg {display:none}}

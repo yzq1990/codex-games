@@ -1,0 +1,23 @@
+{
+  "id": "R-09",
+  "status": "done",
+  "goal": "探索疾行与碰撞安全",
+  "owner": "physics",
+  "read": [
+    "contracts"
+  ],
+  "write": [
+    "src/physics/index.ts"
+  ],
+  "acceptance": [
+    "可按住疾行，斜向不叠加，不穿墙，保留首跳与接地"
+  ],
+  "depends_on": [
+    "S1-04"
+  ],
+  "evidence": [
+    "2026-12-24 r-09 独立验收通过，见 reports/field/qa/browser.txt 与 reports/field/qa/README.md",
+    "npm run test:game 98 项通过，见 reports/field/regression.txt"
+  ],
+  "check": "r-09"
+}

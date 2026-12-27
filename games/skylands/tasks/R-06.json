@@ -1,0 +1,29 @@
+{
+  "id": "R-06",
+  "status": "blocked",
+  "goal": "暂停、输入、存档状态、启动体验和退出",
+  "owner": "systems",
+  "read": [
+    "contracts"
+  ],
+  "write": [
+    "src/main.ts",
+    "src/systems/menus.ts",
+    "src/systems/realm.ts",
+    "src/systems/chapter.ts",
+    "src/systems/chapter.css",
+    "src/systems/realm.css",
+    "src/systems/battle.ts",
+    "src/systems/liftLook.ts"
+  ],
+  "acceptance": [
+    "Esc 分层返回、设置改动即时生效、存档错误可感知",
+    "物理和探索输入被暂停，切层中不保存不重复结算"
+  ],
+  "depends_on": [
+    "R-05"
+  ],
+  "evidence": [],
+  "check": "r-06",
+  "blocker": "SKY-021 / SKY-025：旧发行计划已归档。暂停、输入等可复用项需与旧剧情拆分后另立验收。"
+}

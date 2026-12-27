@@ -1,0 +1,31 @@
+INFO Draco is available, use library at /Applications/Blender.app/Contents/Resources/lib/libbf_intern_draco_bridge.dylib
+INFO MeshOptimizer is available, use library at /Applications/Blender.app/Contents/Resources/lib/libbf_intern_meshopt_bridge.dylib
+20:11:44 | INFO: Starting glTF 2.0 export
+20:11:44 | INFO: Extracting primitive: altar
+20:11:44 | INFO: Primitives created: 1
+20:11:44 | INFO: Extracting primitive: boot
+20:11:44 | INFO: Primitives created: 1
+20:11:44 | INFO: Extracting primitive: chest
+20:11:44 | INFO: Primitives created: 1
+20:11:44 | INFO: Extracting primitive: elder
+20:11:44 | INFO: Primitives created: 1
+20:11:44 | INFO: Extracting primitive: herb
+20:11:44 | INFO: Primitives created: 1
+20:11:44 | INFO: Extracting primitive: hero
+20:11:44 | INFO: Primitives created: 1
+20:11:44 | INFO: Extracting primitive: jade
+20:11:44 | INFO: Primitives created: 1
+20:11:44 | INFO: Extracting primitive: ore
+20:11:44 | INFO: Primitives created: 1
+20:11:44 | INFO: Extracting primitive: seal
+20:11:44 | INFO: Primitives created: 1
+20:11:44 | INFO: Extracting primitive: tablet
+20:11:44 | INFO: Primitives created: 1
+20:11:44 | INFO: Extracting primitive: villager
+20:11:44 | INFO: Primitives created: 1
+20:11:44 | INFO: Finished glTF 2.0 export in 0.02201700210571289 s
+
+Info: Saved as "travellers.blend"
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit

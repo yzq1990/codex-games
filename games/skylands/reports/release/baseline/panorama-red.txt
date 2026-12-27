@@ -1,0 +1,17 @@
+✖ 标题实景创建、调小动效、窗口缩放、卸载与重新创建 (296.122333ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 414.470542
+
+✖ failing tests:
+
+test at tests/r-08.mjs:9:1
+✖ 标题实景创建、调小动效、窗口缩放、卸载与重新创建 (296.122333ms)
+  page.evaluate: TypeError: Failed to fetch dynamically imported module: http://127.0.0.1:5173/src/art/panorama.ts
+      at create (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/tests/r-08.mjs:36:28)
+      at TestContext.<anonymous> (/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/tests/r-08.mjs:78:9)

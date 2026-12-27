@@ -1,0 +1,23 @@
+{
+  "id": "S2-05",
+  "status": "proposed",
+  "owner": "qa",
+  "goal": "第二轮探索验收",
+  "depends_on": [
+    "S2-04"
+  ],
+  "read": [
+    "docs/GDD.md",
+    "docs/ARCHITECTURE.md",
+    "contracts"
+  ],
+  "write": [
+    "reports/exploration"
+  ],
+  "acceptance": [
+    "记录十轮切层资源趋势",
+    "核对存档及浏览器截图"
+  ],
+  "check": "s2-05",
+  "evidence": []
+}

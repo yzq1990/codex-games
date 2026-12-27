@@ -1,0 +1,42 @@
+{
+  "id": "QA-MARKET",
+  "owner": "qa",
+  "status": "ready",
+  "goal": "独立验收溪市与南市有限库存、天气、供需、跨日与失败回滚",
+  "depends_on": [
+    "QA-CURRENT",
+    "QA-COMPAT"
+  ],
+  "read": [
+    "docs/STATE.md",
+    "src/systems/market.ts",
+    "src/main.ts",
+    "reports/yard/walk.mjs",
+    "src/systems/yard.ts",
+    "src/systems/folk.ts",
+    "src/systems/life.ts"
+  ],
+  "write": [
+    "tests/qa-market.mjs",
+    "reports/p1/walk.mjs",
+    "reports/p1/walk.log"
+  ],
+  "acceptance": [
+    "对照晴雨、玩家送货和缺席，库存与价格、两日和存档一致",
+    "双尺寸实走，不改既有断言"
+  ],
+  "check": "qa-market",
+  "brief": {
+    "kind": "test",
+    "decisions": [
+      "项目 docs/STATE.md#ledger 与 #yard。库存以交易批量为单位，天气沿用村县时钟。"
+    ],
+    "pitfalls": [
+      "旧档没有 market1，检查回滚和重复刷新。"
+    ],
+    "user_requirements": [
+      "先执行P0, 再执行P1, 先做这两个, 其余的不做"
+    ]
+  },
+  "evidence": []
+}

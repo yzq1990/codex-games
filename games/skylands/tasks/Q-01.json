@@ -1,0 +1,24 @@
+{
+  "id": "Q-01",
+  "status": "done",
+  "owner": "systems",
+  "goal": "第一章任务与修为",
+  "depends_on": [
+    "S1-06"
+  ],
+  "read": [
+    "docs/GDD.md",
+    "contracts"
+  ],
+  "write": [
+    "src/systems/story.ts"
+  ],
+  "acceptance": [
+    "七段主线与境界突破",
+    "采集、消耗与奖励不可重复"
+  ],
+  "check": "q-01",
+  "evidence": [
+    "2026-12-18 node --test tests/q-0[012].mjs 5 项通过，见 reports/chapter/base.txt"
+  ]
+}

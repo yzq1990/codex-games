@@ -1,0 +1,30 @@
+{
+  "id": "H-05",
+  "status": "done",
+  "owner": "systems",
+  "goal": "秘境收益、配装效果、探索与存档联调",
+  "depends_on": [
+    "H-02",
+    "H-03",
+    "H-06"
+  ],
+  "read": [
+    "contracts/runtime.ts",
+    "contracts/save.ts"
+  ],
+  "write": [
+    "src/main.ts",
+    "src/systems/battle.ts",
+    "src/systems/realm.ts",
+    "src/systems/chapter.ts",
+    "src/systems/realm.css"
+  ],
+  "acceptance": [
+    "秘境收益、配装效果、探索与存档联调"
+  ],
+  "check": "h-05",
+  "evidence": [
+    "2026-12-20 node --test tests/h-05.mjs 通过，见 reports/cards/final.txt",
+    "reports/cards/last-run.txt"
+  ]
+}

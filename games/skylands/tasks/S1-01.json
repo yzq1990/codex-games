@@ -1,0 +1,23 @@
+{
+  "id": "S1-01",
+  "status": "done",
+  "owner": "architect",
+  "goal": "浏览器与引擎生命周期",
+  "depends_on": [],
+  "read": [
+    "docs/GDD.md",
+    "docs/ARCHITECTURE.md",
+    "contracts"
+  ],
+  "write": [
+    "src/core"
+  ],
+  "acceptance": [
+    "单画布与单物理世界",
+    "反复销毁后无残留监听"
+  ],
+  "check": "s1-01",
+  "evidence": [
+    "2026-12-17 node --test tests/s1-01.mjs · Chrome 159 十轮并发启动与销毁通过 · reports/batch1/tests.txt"
+  ]
+}

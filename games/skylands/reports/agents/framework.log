@@ -1,0 +1,29 @@
+test_cli_context_does_not_change_task (test_brief.BriefTests.test_cli_context_does_not_change_task) ... ok
+test_inline_and_template_mapping (test_brief.BriefTests.test_inline_and_template_mapping) ... ok
+test_missing_context_is_not_invented (test_brief.BriefTests.test_missing_context_is_not_invented) ... ok
+test_read_only_and_qa (test_brief.BriefTests.test_read_only_and_qa) ... ok
+test_recent_and_continuation (test_brief.BriefTests.test_recent_and_continuation) ... ok
+test_scheduling_gates (test_brief.BriefTests.test_scheduling_gates) ... ok
+test_first_input_never_backfilled_from_later_turns (test_brief.DispatchMetricsTests.test_first_input_never_backfilled_from_later_turns) ... ok
+test_missing_or_ambiguous_data (test_brief.DispatchMetricsTests.test_missing_or_ambiguous_data) ... ok
+test_pair_only_confirmed_dispatches (test_brief.DispatchMetricsTests.test_pair_only_confirmed_dispatches) ... ok
+test_cache (test_focus.CompactPreview.test_cache) ... ok
+test_route (test_focus.CompactPreview.test_route) ... ok
+test_bad_tasks (test_studio.Studio.test_bad_tasks) ... ok
+test_check_follows_key_not_task_id (test_studio.Studio.test_check_follows_key_not_task_id) ... ok
+test_conflict (test_studio.Studio.test_conflict) ... ok
+test_dependencies (test_studio.Studio.test_dependencies) ... ok
+test_limit (test_studio.Studio.test_limit) ... ok
+test_minimal_roles (test_studio.Studio.test_minimal_roles) ... ok
+test_project_isolation (test_studio.Studio.test_project_isolation) ... ok
+test_repair_failure (test_studio.Studio.test_repair_failure) ... ok
+test_retry_cap_and_stop (test_studio.Studio.test_retry_cap_and_stop) ... ok
+test_shared_routes (test_studio.Studio.test_shared_routes) ... ok
+test_timeout_blocks_initial_and_retry (test_studio.Studio.test_timeout_blocks_initial_and_retry) ... ok
+test_token_accounting (test_studio.Studio.test_token_accounting) ... ok
+test_unregistered_check_never_runs (test_studio.Studio.test_unregistered_check_never_runs) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.113s
+
+OK

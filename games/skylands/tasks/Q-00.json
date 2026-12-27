@@ -1,0 +1,24 @@
+{
+  "id": "Q-00",
+  "status": "done",
+  "owner": "save",
+  "goal": "第一章存档兼容",
+  "depends_on": [
+    "S1-06"
+  ],
+  "read": [
+    "docs/GDD.md",
+    "contracts"
+  ],
+  "write": [
+    "src/save"
+  ],
+  "acceptance": [
+    "兼容旧存档",
+    "任务事件可恢复且损坏格式被拒绝"
+  ],
+  "check": "q-00",
+  "evidence": [
+    "2026-12-18 node --test tests/q-0[012].mjs 5 项通过，见 reports/chapter/base.txt"
+  ]
+}

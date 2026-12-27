@@ -1,0 +1,52 @@
+159.0.8154.59 http://localhost:5196/
+1440x900 default {
+  issues: [],
+  levels: [
+    [ 'sky', '天空群岛\n+100 米', 140, 78 ],
+    [ 'surface', '地面林地\n0 米', 140, 78 ],
+    [ 'depths', '地下洞穴\n−40 米', 140, 78 ]
+  ]
+}
+1440x900 surface { issues: [], levels: [] }
+1440x900 restored {
+  issues: [],
+  levels: [
+    [ 'sky', '天空群岛\n+100 米', 140, 78 ],
+    [ 'surface', '地面林地\n0 米', 140, 78 ],
+    [ 'depths', '地下洞穴\n−40 米', 140, 78 ]
+  ]
+}
+820x640 default {
+  issues: [],
+  levels: [
+    [ 'sky', '天空群岛\n+100 米', 106, 65 ],
+    [ 'surface', '地面林地\n0 米', 106, 65 ],
+    [ 'depths', '地下洞穴\n−40 米', 106, 65 ]
+  ]
+}
+820x640 surface { issues: [], levels: [] }
+820x640 restored {
+  issues: [],
+  levels: [
+    [ 'sky', '天空群岛\n+100 米', 106, 65 ],
+    [ 'surface', '地面林地\n0 米', 106, 65 ],
+    [ 'depths', '地下洞穴\n−40 米', 106, 65 ]
+  ]
+}
+390x844 default {
+  issues: [],
+  levels: [
+    [ 'sky', '天空群岛\n+100 米', 83, 59 ],
+    [ 'surface', '地面林地\n0 米', 83, 59 ],
+    [ 'depths', '地下洞穴\n−40 米', 83, 59 ]
+  ]
+}
+390x844 surface { issues: [], levels: [] }
+390x844 restored {
+  issues: [],
+  levels: [
+    [ 'sky', '天空群岛\n+100 米', 83, 59 ],
+    [ 'surface', '地面林地\n0 米', 83, 59 ],
+    [ 'depths', '地下洞穴\n−40 米', 83, 59 ]
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "M-01",
+  "status": "done",
+  "owner": "architect",
+  "goal": "三种树木及树干碰撞",
+  "depends_on": [],
+  "read": [
+    "contracts/world.ts"
+  ],
+  "write": [
+    "src/core/landmarks.ts"
+  ],
+  "acceptance": [
+    "三种树木及树干碰撞",
+    "保留通道可达性"
+  ],
+  "check": "m-01",
+  "evidence": [
+    "2026-12-18 node --test tests/m-01.mjs 通过，见 reports/tenfold/checks.txt",
+    "reports/tenfold/qa/ 双尺寸营地检查，reports/tenfold/journey.txt 十轮往返和读档通过"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "G-01",
+  "status": "done",
+  "owner": "artist",
+  "goal": "青木林场景与三种妖兽可构造和释放",
+  "depends_on": [
+    "V-06"
+  ],
+  "read": [
+    "contracts/runtime.ts",
+    "contracts/save.ts"
+  ],
+  "write": [
+    "src/art/grove.ts"
+  ],
+  "acceptance": [
+    "青木林场景与三种妖兽可构造和释放"
+  ],
+  "check": "g-01",
+  "evidence": [
+    "2026-12-19 node --test tests/g-01.mjs 通过，见 reports/grove/final.txt",
+    "reports/grove/intro.png"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "I-03",
+  "status": "done",
+  "goal": "独立验证推荐换装、刷新、入战与窄屏",
+  "owner": "qa",
+  "depends_on": [
+    "I-01",
+    "I-02"
+  ],
+  "read": [
+    "contracts/collection.ts",
+    "contracts/save.ts",
+    "contracts/runtime.ts"
+  ],
+  "write": [
+    "reports/loadout/qa",
+    "tests/i-03.mjs"
+  ],
+  "acceptance": [
+    "独立验证推荐换装、刷新、入战与窄屏"
+  ],
+  "check": "i-03",
+  "evidence": [
+    "2026-12-20 node --test tests/i-03.mjs 通过，见 reports/loadout/checks.txt",
+    "reports/loadout/qa/browser.txt",
+    "reports/p0/recheck.log"
+  ]
+}

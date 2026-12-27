@@ -1,0 +1,28 @@
+{
+  "id": "S1-05",
+  "status": "done",
+  "owner": "world",
+  "goal": "切层与失败回滚",
+  "depends_on": [
+    "S1-01",
+    "S1-02",
+    "S1-04"
+  ],
+  "read": [
+    "docs/GDD.md",
+    "docs/ARCHITECTURE.md",
+    "contracts"
+  ],
+  "write": [
+    "src/world"
+  ],
+  "acceptance": [
+    "候选场景失败后旧层可用",
+    "通道不重复触发",
+    "离开区域释放资源"
+  ],
+  "check": "s1-05",
+  "evidence": [
+    "2026-12-17 node --test tests/s1-0[25].mjs 9 项通过，三层扩图、失败回滚、重复触发、取消、模拟十轮往返见 reports/journey/regions.txt"
+  ]
+}

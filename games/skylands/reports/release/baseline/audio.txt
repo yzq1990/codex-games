@@ -1,0 +1,11 @@
+✔ 剑气与飘字按时消退，音效可静音 (794.487708ms)
+✔ 分层配乐与探索音效经交互启动、可暂停和静音、离场清理及无 Web Audio 降级 (5653.323833ms)
+ℹ {"active":0.07450607419013977,"paused":0,"effects":0.40335339307785034,"muted":0,"contexts":["closed"]}
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5766.549916

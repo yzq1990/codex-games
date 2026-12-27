@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link
+    rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23a53321'/%3E%3Cpath d='M5 10h22M9 5h14M8 11v14h16V11M4 26h24' fill='none' stroke='%23fff0cc' stroke-width='2'/%3E%3C/svg%3E"
+  />
+  <title>山河行 · 溪水人家</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background:
+        url('/src/core/hills.svg') center / 100% 100% no-repeat,
+        radial-gradient(circle at 69.44% 16.9%, #d66d49d6 5.55vmin, transparent 5.7vmin),
+        linear-gradient(#f5ebd5, #e5eadc 50%, #c4d5c6);
+      color: #173e40;
+      font: 16px/1.6 system-ui;
+    }
+    body:has(.playing [data-layer='depths']) {
+      background: radial-gradient(ellipse, #26464a, #0d1c26);
+    }
+    main {
+      height: 100dvh;
+      position: relative;
+      isolation: isolate;
+    }
+    #view {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      touch-action: none;
+      cursor: grab;
+    }
+    #view:active {
+      cursor: grabbing;
+    }
+    header,
+    footer {
+      position: absolute;
+      left: 6vw;
+      right: 6vw;
+      pointer-events: none;
+    }
+    header {
+      top: 6vh;
+    }
+    footer {
+      bottom: 6vh;
+    }
+    small {
+      font: bold 12px monospace;
+      letter-spacing: 0.23em;
+      color: #244c46;
+    }
+    h1,
+    #location,
+    #trial,
+    nav button,
+    #prompt {
+      font-family: 'Songti SC', 'STSong', 'Noto Serif CJK SC', serif;
+    }
+    header small::before {
+      content: '山河行';
+      display: inline-block;
+      margin-right: 12px;
+      background: #ad3825;
+      color: #fff0cc;
+      border: 3px double #fff0cc;
+      padding: 5px 6px;
+      font:
+        bold 15px 'Songti SC',
+        serif;
+    }
+    aside small {
+      color: #ead3a2;
+    }
+    #location {
+      color: #fff1cf;
+      letter-spacing: 0.2em;
+    }
+    #trial {
+      box-shadow:
+        inset 0 0 0 3px #ae3d2b,
+        inset 0 0 0 4px #edc98a;
+    }
+    h1 {
+      font-size: clamp(30px, 5vw, 68px);
+      letter-spacing: 0.05em;
+      margin: 4px 0;
+    }
+    p {
+      margin: 0;
+      color: #284c49;
+      font-size: 14px;
+    }
+    nav {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+    button {
+      font: inherit;
+      font-weight: 600;
+      background: #244c46;
+      color: #fff3d8;
+      border: 0;
+      border-radius: 3px;
+      padding: 10px 20px;
+      cursor: pointer;
+      pointer-events: auto;
+    }
+    .zoom {
+      position: absolute;
+      right: 5vw;
+      top: 6vh;
+      display: flex;
+      gap: 2px;
+    }
+    .zoom button {
+      background: #254d49;
+      color: #fff;
+      padding: 8px;
+      min-width: 40px;
+    }
+    #reset {
+      font-size: 14px;
+      min-width: 62px;
+    }
+    .zoom button:hover {
+      background: #30617a;
+    }
+    @media (max-width: 600px) {
+      .zoom {
+        top: 2vh;
+      }
+      header {
+        top: 10vh;
+      }
+    }
+    #trial {
+      position: absolute;
+      right: 6vw;
+      bottom: 6vh;
+      color: #fff4d8;
+      background: #a53321;
+      padding: 10px 18px;
+      border-radius: 3px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    #trial:hover {
+      background: #bc4a33;
+    }
+    aside,
+    #prompt {
+      display: none;
+    }
+    .playing aside,
+    .playing #prompt:not(:empty) {
+      display: block;
+      position: absolute;
+      background: #122e2fe8;
+      border: 1px solid #cfa660;
+      border-radius: 4px;
+      pointer-events: none;
+    }
+    aside {
+      left: 3vw;
+      top: 4vh;
+      text-align: center;
+      padding: 10px;
+    }
+    #map {
+      width: clamp(135px, 17vw, 220px);
+      display: block;
+    }
+    #prompt {
+      left: 50%;
+      bottom: 23%;
+      transform: translateX(-50%);
+      padding: 10px 22px;
+      color: #ffda76;
+      font-weight: bold;
+    }
+    .playing #trial {
+      right: 3vw;
+      top: 4vh;
+      left: auto;
+      bottom: auto;
+    }
+    .playing footer {
+      left: 3vw;
+      bottom: 4vh;
+    }
+    .playing header,
+    .playing .zoom,
+    .playing nav {
+      display: none;
+    }
+    .playing #hint {
+      display: inline-block;
+      padding: 8px 14px;
+      background: #122e2fe6;
+      color: white;
+      border-radius: 3px;
+    }
+    @media (max-width: 720px) {
+      #trial {
+        bottom: auto;
+        top: 2vh;
+        left: 5vw;
+        right: auto;
+        padding: 8px;
+      }
+      .playing footer {
+        bottom: 2vh;
+      }
+    }
+    button:hover {
+      background: #38685e;
+    }
+    #levels,
+    .stack header p,
+    .stack footer nav {
+      display: none;
+    }
+    .stack header {
+      top: 3vh;
+      left: 5vw;
+    }
+    .stack header small {
+      font-size: 0;
+    }
+    .stack header small::before {
+      margin-right: 0;
+      letter-spacing: 2px;
+    }
+    .stack h1 {
+      display: inline-block;
+      vertical-align: middle;
+      font-size: clamp(22px, 3vw, 42px);
+      margin: 0 0 0 12px;
+    }
+    .stack footer {
+      left: 5vw;
+      bottom: 4vh;
+    }
+    .stack .zoom {
+      top: 3vh;
+    }
+    .stack #trial {
+      top: auto;
+      left: auto;
+      bottom: 3vh;
+      right: 5vw;
+    }
+    .stack #levels {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+      position: absolute;
+      inset: 11% auto 10% 6vw;
+    }
+    #levels button {
+      background: #f7efdaed;
+      color: #183e39;
+      font:
+        bold clamp(18px, 1.65vw, 28px) / 1.3 'Songti SC',
+        serif;
+      padding: 0.48em 0.8em;
+      letter-spacing: 0.05em;
+      border: 1px solid #9f8251;
+      box-shadow:
+        inset 0 0 0 3px #f7efda,
+        inset 0 0 0 4px #d3bd90;
+    }
+    #levels button:hover {
+      color: #a33324;
+      background: #fff7e4;
+    }
+    #levels span {
+      display: block;
+      font: 600 14px/1.6 system-ui;
+      color: #963c2a;
+    }
+    #levels::before,
+    #levels::after {
+      position: absolute;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font: 600 14px/1.7 system-ui;
+      color: #254d49;
+      white-space: nowrap;
+      background: #f8f2e1b8;
+      padding: 0 6px;
+    }
+    #levels::before {
+      content: '↕　山路';
+      top: 33.333%;
+    }
+    #levels::after {
+      content: '↕　洞道';
+      top: 66.666%;
+    }
+    #levels {
+      background: linear-gradient(#957b53, #957b53) center/1px 67% no-repeat;
+    }
+    #overview {
+      pointer-events: auto;
+      margin-top: 12px;
+    }
+    @media (max-width: 700px) {
+      .stack #levels {
+        left: 2vw;
+      }
+      #levels button {
+        font-size: 15px;
+        padding: 9px;
+      }
+      #levels span,
+      #levels::before,
+      #levels::after {
+        font-size: 12px;
+      }
+      .stack h1 {
+        font-size: 19px;
+        margin-left: 6px;
+      }
+      .stack .zoom button {
+        font-size: 13px;
+        min-width: 30px;
+        padding: 6px;
+      }
+      .stack footer p {
+        font-size: 12px;
+      }
+      main:not(.playing):not(.stack) #trial {
+        top: 2vh;
+        right: auto;
+        left: 4vw;
+        bottom: auto;
+      }
+      main:not(.playing):not(.stack) header {
+        top: 10vh;
+      }
+      main:not(.playing):not(.stack) nav button {
+        padding: 8px;
+        font-size: 14px;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="/src/systems/chapter.css" />
+  <link rel="stylesheet" href="/src/systems/folkSheet.css" />
+  <link rel="stylesheet" href="/src/systems/yardSheet.css" />
+  <main>
+    <div id="view"></div>
+    <div class="zoom">
+      <button id="minus" aria-label="缩小">−</button>
+      <button id="reset" aria-label="恢复默认视角" title="恢复默认视角">
+        100%
+      </button>
+      <button id="plus" aria-label="放大">+</button>
+    </div>
+    <div id="levels" aria-label="查看各地风貌"></div>
+    <header>
+      <small>山河行　山河图</small>
+      <h1 id="name">正在加载</h1>
+      <p>拖动旋转 · 滚轮缩放 · 点击百分比复位</p>
+      <button id="overview" hidden>返回全境总览</button>
+    </header>
+    <a id="trial" href="?trial">开始探索</a>
+    <aside>
+      <strong id="location"></strong
+      ><canvas id="map" width="440" height="304"></canvas
+      ><small>金方通道 · 红点目标</small>
+    </aside>
+    <div id="prompt" role="status"></div>
+    <footer>
+      <p id="hint" aria-live="polite"></p>
+      <nav aria-label="可用通道"></nav>
+    </footer>
+  </main>
+  <div id="boot" role="status"><strong>山河行</strong><p>正在展开山河图…</p></div>
+  <script type="module" src="/src/core/launch.ts"></script>
+</html>

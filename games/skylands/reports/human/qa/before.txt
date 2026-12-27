@@ -1,0 +1,118 @@
+✖ 溪水县开局，三地通过关道和矿道双向连接，驿站锚点保持兼容 (0.900125ms)
+✔ 三类 36 件商品可按固定标价购置，旧档编号、余额和装备槽保持一致 (1.553083ms)
+✔ 新手套装只能领取一次，旧档已有装备保持，精铁可用于强化 (0.096375ms)
+✖ 商队案七段目标与旧事件兼容，关卡凭证、药材、账页仅按进度结算 (0.920041ms)
+✖ 十处衙署按原地标编号分配独立职责，交互在所属建筑内 (0.831125ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 2
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 50.614
+
+✖ failing tests:
+
+test at tests/d-01.mjs:7:1
+✖ 溪水县开局，三地通过关道和矿道双向连接，驿站锚点保持兼容 (0.900125ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    {
+  +   id: 'camp',
+  +   layer: 'sky'
+  -   id: 'meadow',
+  -   layer: 'surface'
+    }
+  
+      at TestContext.<anonymous> (file:///Users/yu/code/vibe-coding/codex-gen-games/games/skylands/tests/d-01.mjs:8:10)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.start (node:internal/test_runner/test:1292:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: { layer: 'sky', id: 'camp' },
+    expected: { layer: 'surface', id: 'meadow' },
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at tests/d-04.mjs:5:1
+✖ 商队案七段目标与旧事件兼容，关卡凭证、药材、账页仅按进度结算 (0.920041ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+  +   '云端初醒',
+  +   '散落的灵玉'
+  -   '初入江湖',
+  -   '失踪的商队'
+    ]
+  
+      at TestContext.<anonymous> (file:///Users/yu/code/vibe-coding/codex-gen-games/games/skylands/tests/d-04.mjs:7:10)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.start (node:internal/test_runner/test:1292:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ '云端初醒', '散落的灵玉' ],
+    expected: [ '初入江湖', '失踪的商队' ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at tests/d-05.mjs:6:1
+✖ 十处衙署按原地标编号分配独立职责，交互在所属建筑内 (0.831125ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+  +   '凌霄殿',
+  +   '北辰殿',
+  +   '听风殿',
+  +   '天枢殿',
+  +   '曜星殿',
+  +   '朝霞殿',
+  +   '栖鹤殿',
+  +   '玄月殿',
+  +   '玉衡殿',
+  +   '鸣凤殿'
+  -   '兵器坊',
+  -   '司天监',
+  -   '大朝殿',
+  -   '太医院',
+  -   '御书房',
+  -   '演武场',
+  -   '皇家库房',
+  -   '礼部',
+  -   '藏书阁',
+  -   '驿馆'
+    ]
+  
+      at TestContext.<anonymous> (file:///Users/yu/code/vibe-coding/codex-gen-games/games/skylands/tests/d-05.mjs:9:10)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.start (node:internal/test_runner/test:1292:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [
+      '凌霄殿', '北辰殿',
+      '听风殿', '天枢殿',
+      '曜星殿', '朝霞殿',
+      '栖鹤殿', '玄月殿',
+      '玉衡殿', '鸣凤殿'
+    ],
+    expected: [
+      '兵器坊',   '司天监',
+      '大朝殿',   '太医院',
+      '御书房',   '演武场',
+      '皇家库房', '礼部',
+      '藏书阁',   '驿馆'
+    ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }

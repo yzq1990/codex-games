@@ -1,0 +1,28 @@
+{
+  "id": "I-01",
+  "status": "done",
+  "goal": "回灵缩短剑阵冷却，格挡、闪避与灵宠反馈",
+  "owner": "systems",
+  "depends_on": [
+    "H-05"
+  ],
+  "read": [
+    "contracts/collection.ts",
+    "contracts/save.ts",
+    "contracts/runtime.ts"
+  ],
+  "write": [
+    "src/systems/battle.ts",
+    "src/systems/realm.ts",
+    "src/systems/realm.css"
+  ],
+  "acceptance": [
+    "回灵缩短剑阵冷却",
+    "格挡、闪避与灵宠反馈"
+  ],
+  "check": "i-01",
+  "evidence": [
+    "2026-12-20 node --test tests/i-01.mjs 通过，见 reports/loadout/checks.txt",
+    "reports/loadout/compare.txt"
+  ]
+}

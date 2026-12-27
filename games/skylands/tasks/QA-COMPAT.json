@@ -1,0 +1,74 @@
+{
+  "id": "QA-COMPAT",
+  "status": "done",
+  "owner": "qa",
+  "goal": "复核旧档兼容和可复用的引擎能力",
+  "depends_on": [
+    "QA-ARCHITECTURE"
+  ],
+  "read": [
+    "docs/STATE.md",
+    "studio.json",
+    "tests/d-02.mjs",
+    "tests/d-03.mjs",
+    "tests/r-02.mjs",
+    "tests/r-04.mjs",
+    "tests/i-03.mjs",
+    "tests/r-03.mjs",
+    "tests/r-05.mjs"
+  ],
+  "write": [
+    "tests/q-00.mjs",
+    "tests/h-06.mjs",
+    "tests/r-09.mjs",
+    "tests/s1-02.mjs",
+    "tests/s1-03.mjs",
+    "tests/s1-04.mjs",
+    "tests/s1-05.mjs",
+    "tests/l-02.mjs",
+    "tests/b-01.mjs",
+    "tests/b-02.mjs",
+    "tests/b-03.mjs",
+    "tests/b-04.mjs",
+    "tests/w-02.mjs",
+    "tests/g-01.mjs",
+    "tests/g-02.mjs",
+    "tests/g-03.mjs",
+    "tests/s1-01.mjs",
+    "tests/s1-06.mjs",
+    "tests/b-05.mjs",
+    "tests/b-06.mjs",
+    "tests/g-04.mjs",
+    "tests/g-05.mjs",
+    "tests/h-02.mjs",
+    "tests/h-04.mjs",
+    "tests/h-05.mjs",
+    "tests/i-01.mjs",
+    "tests/i-02.mjs",
+    "tests/m-03.mjs",
+    "tests/r-08.mjs",
+    "tests/r-10.mjs",
+    "reports/agents/compat.log"
+  ],
+  "acceptance": [
+    "覆盖三档、旧事件与装备、落点、切换回滚和资源释放",
+    "保留所有原始断言，单列未测范围"
+  ],
+  "check": "qa-compat",
+  "evidence": [
+    "reports/agents/compat.log",
+    "reports/p0/game.log"
+  ],
+  "brief": {
+    "kind": "test",
+    "decisions": [
+      "项目 docs/STATE.md#checks，按用途分组，原任务状态与测试复用分开。"
+    ],
+    "pitfalls": [
+      "旧 d-01 仍检查皇城山道，禁止按旧目标改产品。"
+    ],
+    "user_requirements": [
+      "复用上层的工作室框架, 只改agent架构和相关配置, 游戏内容不进行改动"
+    ]
+  }
+}

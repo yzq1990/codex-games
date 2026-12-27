@@ -1,0 +1,25 @@
+{
+  "id": "C-01",
+  "status": "done",
+  "owner": "world",
+  "goal": "天空宫城一主九分殿布局",
+  "depends_on": [
+    "B-06"
+  ],
+  "read": [
+    "contracts/world.ts",
+    "data/layers/index.ts"
+  ],
+  "write": [
+    "data/layers/court.ts"
+  ],
+  "acceptance": [
+    "100×80 米范围内十殿屋檐不重叠",
+    "位于营地岛内"
+  ],
+  "check": "c-01",
+  "evidence": [
+    "2026-12-18 node --test tests/c-01.mjs 通过，见 reports/court/checks.txt",
+    "reports/court/plan.png 十殿布局"
+  ]
+}

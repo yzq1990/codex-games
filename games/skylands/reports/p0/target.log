@@ -1,0 +1,34 @@
+✖ 推荐整套替换、刷新恢复和回灵剑阵反馈 (34.050292ms)
+
+Interrupted while running:
+
+⚠ tests/i-03.mjs (tests/i-03.mjs:1:1)
+✖ tests/i-03.mjs (249961.337958ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 1
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 249963.623542
+
+✖ failing tests:
+
+test at tests/i-03.mjs:5:1
+✖ 推荐整套替换、刷新恢复和回灵剑阵反馈 (34.050292ms)
+  Error: listen EPERM: operation not permitted ::1:5173
+      at Server.setupListenHandle [as _listen2] (node:net:2368:21)
+      at listenInCluster (node:net:2504:12)
+      at GetAddrInfoReqWrap.callback (node:net:2733:7)
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:135:8) {
+    code: 'EPERM',
+    errno: -1,
+    syscall: 'listen',
+    address: '::1',
+    port: 5173
+  }
+
+test at tests/i-03.mjs:1:1
+✖ tests/i-03.mjs (249961.337958ms)
+  'Promise resolution is still pending but the event loop has already resolved'

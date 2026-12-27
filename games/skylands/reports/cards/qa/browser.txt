@@ -1,0 +1,18 @@
+Apple M1 159.0.8154.59 1280x800 simulated 84ms RAF
+entrance {
+  layer: 'sky',
+  elevation: '-0.000',
+  x: '-210.002',
+  z: '-15.997',
+  yaw: '0.0000',
+  distance: '11.46',
+  state: '接地',
+  colliders: '2453',
+  geometries: '30',
+  textures: '1'
+} E　朝霞殿 · 天机阁
+draw {"stones":0,"shards":6,"free":false,"levels":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,1,1,1,1,1,0,0,0],"slots":[-1,-1,-1],"pity":[[0,0,0],[0,0,0],[1,1,10]]}
+reload {"stones":0,"shards":4,"free":false,"levels":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,1,1,1,1,2,0,0,0],"slots":[-1,-1,32],"pity":[[0,0,0],[0,0,0],[1,1,10]]}
+hp 150
+first floor 60 OK
+all OK

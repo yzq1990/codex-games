@@ -1,0 +1,27 @@
+{
+  "id": "R-01",
+  "status": "done",
+  "goal": "发行基线与独立验收脚本",
+  "owner": "qa",
+  "read": [
+    "contracts"
+  ],
+  "write": [
+    "tests/r-01.mjs",
+    "tests/r-02.mjs",
+    "tests/r-03.mjs",
+    "reports/release/baseline"
+  ],
+  "acceptance": [
+    "验证三层往返、首跳、读档、性能实测",
+    "存档与音效检查先证明缺失会失败"
+  ],
+  "depends_on": [
+    "I-03"
+  ],
+  "evidence": [
+    "2026-12-21 node --test tests/r-01.mjs 三层往返首跳及短时采样见 reports/release/baseline/smoke.txt",
+    "r-02 与 r-03 缺少功能时失败见 reports/release/baseline/red.txt"
+  ],
+  "check": "r-01"
+}

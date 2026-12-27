@@ -1,0 +1,32 @@
+{
+  "id": "Q-03",
+  "status": "done",
+  "owner": "systems",
+  "goal": "第一章交互与面板集成",
+  "depends_on": [
+    "Q-00",
+    "Q-01",
+    "Q-02"
+  ],
+  "read": [
+    "docs/GDD.md",
+    "contracts"
+  ],
+  "write": [
+    "src/main.ts",
+    "src/systems/chapter.ts",
+    "src/systems/chapter.css"
+  ],
+  "acceptance": [
+    "对话接取、追踪、保存恢复",
+    "日志、角色、背包、功法可用",
+    "三层主线通关"
+  ],
+  "check": "q-03",
+  "evidence": [
+    "2026-12-18 node --test tests/q-0[0123].mjs tests/s1-0[123456].mjs 28 项通过，见 reports/chapter/checks.txt",
+    "node tests/chapter.mjs 由初始接取实走至炼气，答错重试、四次切层及刷新恢复通过，见 reports/chapter/play.txt",
+    "Chrome 独立分段存档试走药箱与两宝匣，见 reports/chapter/bonus.txt",
+    "2026-12-18 沿直路收集三块灵玉及第一章实走通过，见 reports/straight/chapter.txt"
+  ]
+}

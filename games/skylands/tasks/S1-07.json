@@ -1,0 +1,23 @@
+{
+  "id": "S1-07",
+  "status": "proposed",
+  "owner": "qa",
+  "goal": "灰盒里程碑验收",
+  "depends_on": [
+    "S1-06"
+  ],
+  "read": [
+    "docs/GDD.md",
+    "docs/ARCHITECTURE.md",
+    "contracts"
+  ],
+  "write": [
+    "reports/graybox"
+  ],
+  "acceptance": [
+    "三层往返、重开、首跳通过",
+    "提供浏览器和帧耗时证据"
+  ],
+  "check": "s1-07",
+  "evidence": []
+}

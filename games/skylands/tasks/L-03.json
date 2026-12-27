@@ -1,0 +1,28 @@
+{
+  "id": "L-03",
+  "status": "done",
+  "owner": "systems",
+  "goal": "天空林地连续升降与双层镜头",
+  "depends_on": [
+    "L-01",
+    "L-02"
+  ],
+  "read": [
+    "contracts/world.ts",
+    "contracts/runtime.ts",
+    "contracts/save.ts"
+  ],
+  "write": [
+    "src/main.ts",
+    "src/systems/lift.ts",
+    "src/systems/chapter.ts"
+  ],
+  "acceptance": [
+    "双向连续实景、高度变化、到站存档、途中锁定输入"
+  ],
+  "check": "l-03",
+  "evidence": [
+    "reports/lift/checks.txt 升降及切层测试通过",
+    "reports/lift/qa/browser.txt 双尺寸往返和刷新通过"
+  ]
+}

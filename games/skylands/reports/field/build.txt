@@ -1,0 +1,43 @@
+
+> skylands@1.0.0-rc.1 desktop
+> npm run build && python3.12 desktop/build.py
+
+
+> skylands@1.0.0-rc.1 build
+> tsc --noEmit && vite build
+
+vite v7.3.1 building client environment for production...
+transforming...
+✓ 64 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                           10.50 kB │ gzip:   3.59 kB
+dist/assets/brush-DNVK-Xut.woff2          45.25 kB
+dist/assets/architecture-BMBdY0vb.glb    387.56 kB
+dist/assets/nature-DZbi7rLB.glb          957.16 kB
+dist/assets/travellers-DooDW9gb.glb    1,124.85 kB
+dist/assets/index-ozeYIph4.css            12.53 kB │ gzip:   4.15 kB
+dist/assets/preview-Cf7ZyB_C.css          13.51 kB │ gzip:   4.43 kB
+dist/assets/map-B6iSRSJ_.js                7.04 kB │ gzip:   3.29 kB
+dist/assets/index-CuUpfsQS.js             18.83 kB │ gzip:   8.57 kB
+dist/assets/title-CsDVHtNR.js             31.84 kB │ gzip:  14.04 kB
+dist/assets/preview-DYRZvsMJ.js          193.67 kB │ gzip:  80.53 kB
+dist/assets/three-DknhMDKz.js            546.54 kB │ gzip: 138.36 kB
+dist/assets/physics-ByaTtX8I.js        2,047.52 kB │ gzip: 751.08 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 663ms
+/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/release/.staging-9eufgy82/macos-arm64/Skylands.app/Contents/Frameworks/Electron Framework.framework: replacing existing signature
+/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/release/.staging-9eufgy82/macos-arm64/Skylands.app/Contents/Frameworks/Mantle.framework: replacing existing signature
+/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/release/.staging-9eufgy82/macos-arm64/Skylands.app/Contents/Frameworks/ReactiveObjC.framework: replacing existing signature
+/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/release/.staging-9eufgy82/macos-arm64/Skylands.app/Contents/Frameworks/Squirrel.framework: replacing existing signature
+/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/release/.staging-9eufgy82/macos-arm64/Skylands.app/Contents/Frameworks/Electron Helper (GPU).app: replacing existing signature
+/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/release/.staging-9eufgy82/macos-arm64/Skylands.app/Contents/Frameworks/Electron Helper (Plugin).app: replacing existing signature
+/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/release/.staging-9eufgy82/macos-arm64/Skylands.app/Contents/Frameworks/Electron Helper (Renderer).app: replacing existing signature
+/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/release/.staging-9eufgy82/macos-arm64/Skylands.app/Contents/Frameworks/Electron Helper.app: replacing existing signature
+/Users/yu/code/vibe-coding/codex-gen-games/games/skylands/release/.staging-9eufgy82/macos-arm64/Skylands.app: replacing existing signature
+macos-arm64 1.0.0-rc.1 288 files 275016628 bytes
+windows-x64 1.0.0-rc.1 93 files 380472854 bytes

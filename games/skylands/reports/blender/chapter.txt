@@ -1,0 +1,252 @@
+159.0.8154.59 http://localhost:5196/?trial 1440x900, accelerated RAF, 5 physics steps/frame
+00-camp sky -244.000 0.000 凡人 · Lv.1　修为 0 / 1000
+云端初醒
+
+与守阁老人交谈
+
+↖　守阁老人　2 米
+J 任务
+B 背包
+C 角色
+K 功法 []
+01-elder-dialog sky -244.000 0.000 凡人 · Lv.1　修为 0 / 1000
+云端初醒
+
+与守阁老人交谈
+
+↖　守阁老人　2 米
+J 任务
+B 背包
+C 角色
+K 功法 []
+01-elder sky -244.000 0.000 凡人 · Lv.2　修为 100 / 1000
+散落的灵玉
+
+沿朱栏桥收集三块灵玉　0/3
+
+→　迎风灵玉　15 米
+J 任务
+B 背包
+C 角色
+K 功法 [ 'elder' ]
+02-jade1 sky -228.502 -0.000 凡人 · Lv.2　修为 100 / 1000
+散落的灵玉
+
+沿朱栏桥收集三块灵玉　1/3
+
+→　云桥灵玉　229 米
+J 任务
+B 背包
+C 角色
+K 功法 [ 'elder', 'jade1' ]
+03-jade2 sky -0.109 -0.000 凡人 · Lv.2　修为 100 / 1000
+散落的灵玉
+
+沿朱栏桥收集三块灵玉　2/3
+
+→　望楼灵玉　229 米
+J 任务
+B 背包
+C 角色
+K 功法 [ 'elder', 'jade1', 'jade2' ]
+04-jade3 sky 229.377 -0.001 凡人 · Lv.3　修为 250 / 1000
+初入凡尘
+
+下到地面，向阿芷打听村中近况
+
+→　前往地面林地　15 米
+J 任务
+B 背包
+C 角色
+K 功法 [ 'elder', 'jade1', 'jade2', 'jade3' ]
+05-villager-dialog surface -34.000 0.000 凡人 · Lv.3　修为 250 / 1000
+初入凡尘
+
+下到地面，向阿芷打听村中近况
+
+↗　采药人阿芷　2 米
+J 任务
+B 背包
+C 角色
+K 功法 [ 'elder', 'jade1', 'jade2', 'jade3' ]
+05-villager surface -34.000 0.000 凡人 · Lv.4　修为 350 / 1000
+山林异象
+
+沿林间石径采集两株云灵草　0/2
+
+→　西林云灵草　18 米
+J 任务
+B 背包
+C 角色
+K 功法 [ 'elder', 'jade1', 'jade2', 'jade3', 'villager' ]
+06-herb1 surface -15.514 -0.000 凡人 · Lv.4　修为 350 / 1000
+山林异象
+
+沿林间石径采集两株云灵草　1/2
+
+→　东林云灵草　32 米
+J 任务
+B 背包
+C 角色
+K 功法 [ 'elder', 'jade1', 'jade2', 'jade3', 'villager', 'herb1' ]
+07-herb2 surface 16.438 0.002 凡人 · Lv.6　修为 500 / 1000
+幽境寻踪
+
+前往地下，解读三界古碑
+
+→　前往地下洞穴　24 米
+J 任务
+B 背包
+C 角色
+K 功法 [
+  'elder',    'jade1',
+  'jade2',    'jade3',
+  'villager', 'herb1',
+  'herb2'
+]
+08-tablet-dialog depths -30.000 0.000 凡人 · Lv.6　修为 500 / 1000
+幽境寻踪
+
+前往地下，解读三界古碑
+
+↗　三界古碑　2 米
+J 任务
+B 背包
+C 角色
+K 功法 [
+  'elder',    'jade1',
+  'jade2',    'jade3',
+  'villager', 'herb1',
+  'herb2'
+]
+08-tablet depths -30.000 0.000 凡人 · Lv.7　修为 600 / 1000
+重燃阵眼
+
+取两块矿晶，按碑文点燃阵眼　0/3
+
+→　月白矿晶　15 米
+J 任务
+B 背包
+C 角色
+K 功法 [
+  'elder',    'jade1',
+  'jade2',    'jade3',
+  'villager', 'herb1',
+  'herb2',    'tablet'
+]
+09-ore1 depths -14.504 0.002 凡人 · Lv.7　修为 600 / 1000
+重燃阵眼
+
+取两块矿晶，按碑文点燃阵眼　1/3
+
+→　青碧矿晶　15 米
+J 任务
+B 背包
+C 角色
+K 功法 [
+  'elder',    'jade1',
+  'jade2',    'jade3',
+  'villager', 'herb1',
+  'herb2',    'tablet',
+  'ore1'
+]
+10-ore2 depths 0.475 0.004 凡人 · Lv.7　修为 600 / 1000
+重燃阵眼
+
+取两块矿晶，按碑文点燃阵眼　2/3
+
+→　地脉阵眼　16 米
+J 任务
+B 背包
+C 角色
+K 功法 [
+  'elder',    'jade1',
+  'jade2',    'jade3',
+  'villager', 'herb1',
+  'herb2',    'tablet',
+  'ore1',     'ore2'
+]
+11-altar-wrong depths 16.453 0.006 凡人 · Lv.7　修为 600 / 1000
+重燃阵眼
+
+取两块矿晶，按碑文点燃阵眼　2/3
+
+←　地脉阵眼　0 米
+J 任务
+B 背包
+C 角色
+K 功法 [
+  'elder',    'jade1',
+  'jade2',    'jade3',
+  'villager', 'herb1',
+  'herb2',    'tablet',
+  'ore1',     'ore2'
+]
+11-altar depths 16.453 0.006 凡人 · Lv.10　修为 900 / 1000
+重返云端
+
+穿过林地返回天空，在阵印处突破
+
+→　前往地面林地　14 米
+J 任务
+B 背包
+C 角色
+K 功法 [
+  'elder',    'jade1',
+  'jade2',    'jade3',
+  'villager', 'herb1',
+  'herb2',    'tablet',
+  'ore1',     'ore2',
+  'altar'
+]
+12-seal-dialog sky 238.000 0.000 凡人 · Lv.10　修为 900 / 1000
+重返云端
+
+穿过林地返回天空，在阵印处突破
+
+↑　云端阵印　2 米
+J 任务
+B 背包
+C 角色
+K 功法 [
+  'elder',    'jade1',
+  'jade2',    'jade3',
+  'villager', 'herb1',
+  'herb2',    'tablet',
+  'ore1',     'ore2',
+  'altar'
+]
+12-seal sky 238.000 0.000 炼气 · Lv.11　修为 1000 / 1000
+三界初醒 · 已圆满
+
+灵气感知已开启 · 探访遗宝
+
+↓　云纹宝匣　17 米
+J 任务
+B 背包
+C 角色
+K 功法 [
+  'elder',    'jade1',
+  'jade2',    'jade3',
+  'villager', 'herb1',
+  'herb2',    'tablet',
+  'ore1',     'ore2',
+  'altar',    'seal'
+]
+13-restored sky 238.000 0.000 炼气 · Lv.11　修为 1000 / 1000
+三界初醒 · 已圆满
+
+灵气感知已开启 · 探访遗宝
+
+↓　云纹宝匣　17 米
+J 任务
+B 背包
+C 角色
+K 功法 [
+  'elder',    'jade1',
+  'jade2',    'jade3',
+  'villager', 'herb1',
+  'herb2',    'tablet',
+  'ore1',     'ore2',
+  'altar',    'seal'
+]

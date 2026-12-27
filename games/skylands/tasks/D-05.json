@@ -1,0 +1,23 @@
+{
+  "id": "D-05",
+  "status": "blocked",
+  "goal": "皇城十署与溪水市井交互数据",
+  "owner": "content",
+  "depends_on": [
+    "W-04"
+  ],
+  "read": [
+    "contracts",
+    "docs/ARCHITECTURE.md"
+  ],
+  "write": [
+    "data/entities/field.ts"
+  ],
+  "acceptance": [
+    "皇城十署与溪水市井交互数据",
+    "独立验收 d-05"
+  ],
+  "check": "d-05",
+  "evidence": [],
+  "blocker": "SKY-021 变更设计基线。按 docs/PLAN.md 重定范围与验收后再排期。"
+}

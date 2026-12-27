@@ -1,0 +1,23 @@
+{
+  "id": "V-01",
+  "status": "done",
+  "owner": "world",
+  "goal": "河道、湖泊及山路布局",
+  "depends_on": [
+    "L-05"
+  ],
+  "read": [
+    "contracts/world.ts"
+  ],
+  "write": [
+    "data/layers/valley.ts"
+  ],
+  "acceptance": [
+    "河道、湖泊及山路布局"
+  ],
+  "check": "v-01",
+  "evidence": [
+    "2026-12-19 node --test tests/v-01.mjs 通过，见 reports/valley/checks.txt",
+    "reports/valley/view.png"
+  ]
+}

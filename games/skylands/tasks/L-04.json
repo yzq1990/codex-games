@@ -1,0 +1,30 @@
+{
+  "id": "L-04",
+  "status": "done",
+  "owner": "architect",
+  "goal": "天空升降站固定顶棚",
+  "depends_on": [
+    "L-03"
+  ],
+  "read": [
+    "contracts/world.ts",
+    "contracts/runtime.ts"
+  ],
+  "write": [
+    "src/core/hoist.ts",
+    "src/core/canopy.ts",
+    "src/core/relief.ts",
+    "src/core/landmarks.ts"
+  ],
+  "acceptance": [
+    "悬点对齐",
+    "顶棚固定",
+    "入口可达"
+  ],
+  "check": "l-04",
+  "evidence": [
+    "2026-12-19 node --test tests/l-04.mjs 通过，见 reports/canopy/checks.txt",
+    "reports/canopy/qa/browser.txt 双尺寸上下行、环视和刷新通过",
+    "reports/canopy/station.png 天空站外观"
+  ]
+}

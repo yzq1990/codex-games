@@ -1,0 +1,18 @@
+{
+  "id": "QA-ARCHITECTURE",
+  "owner": "qa",
+  "status": "done",
+  "goal": "核对上层工作室接入、真实队列、六项说明和 QA 测试归属",
+  "read": ["AGENTS.md", "docs/STATE.md", "studio.json", "package.json", "tasks"],
+  "write": ["tests/architecture.mjs", "tests/agent-routing.py", "tests/suites.mjs", "reports/agents/architecture.log"],
+  "depends_on": [],
+  "acceptance": ["当前队列与依赖图分别验证，旧发行批次不占用角色", "登记检查不遗漏，行为测试只归入一个组，QA 路径可定位"],
+  "check": "architecture",
+  "evidence": ["reports/agents/architecture.log"],
+  "brief": {
+    "kind": "test",
+    "decisions": ["项目 docs/STATE.md#dispatch 与 #checks。使用上层计划器、技能解析和派发函数，防止两套规则漂移。"],
+    "pitfalls": ["把全部任务模拟为 ready 不能验证实际工作位。历史坐标与地名不属于当前验收。"],
+    "user_requirements": ["复用上层的工作室框架, 只改agent架构和相关配置, 游戏内容不进行改动"]
+  }
+}

@@ -1,0 +1,32 @@
+vite v7.3.1 building client environment for production...
+transforming...
+✓ 50 modules transformed.
+rendering chunks...
+computing gzip size...
+reports/release/baseline/candidate/index.html                           10.41 kB │ gzip:   3.55 kB
+reports/release/baseline/candidate/assets/architecture-BMBdY0vb.glb    387.56 kB
+reports/release/baseline/candidate/assets/nature-DZbi7rLB.glb          957.16 kB
+reports/release/baseline/candidate/assets/travellers-DooDW9gb.glb    1,124.85 kB
+reports/release/baseline/candidate/assets/index-BKkoVqxz.css            14.97 kB │ gzip:   4.86 kB
+reports/release/baseline/candidate/assets/index-Bogr-ttL.js          2,763.10 kB │ gzip: 960.17 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 514ms
+http://127.0.0.1:50589/
+3:05:06 AM [vite] (client) Re-optimizing dependencies because vite config has changed
+✔ 正式分支三层往返、复位和落点首跳、读档及独立时钟实测 (378367.706292ms)
+ℹ native {"layer":"sky","warmup":10000,"measuredMs":60014,"ticks":3601,"fps":60,"p50":16.7,"p95":16.7,"p99":16.8,"maxMs":16.8,"css":[1440,900],"buffer":[2160,1350],"gpu":"ANGLE (Apple, ANGLE Metal Renderer: Apple M6, Unspecified Version)","pose":{"layer":"sky","elevation":"0.015","x":"-244.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2453","geometries":"30","textures":"1"}}
+ℹ native {"layer":"surface","warmup":10000,"measuredMs":60014,"ticks":3601,"fps":60,"p50":16.7,"p95":16.7,"p99":16.8,"maxMs":16.8,"css":[1440,900],"buffer":[2160,1350],"gpu":"ANGLE (Apple, ANGLE Metal Renderer: Apple M6, Unspecified Version)","pose":{"layer":"surface","elevation":"0.015","x":"-34.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"2171","geometries":"35","textures":"1"}}
+ℹ native {"layer":"depths","warmup":10000,"measuredMs":60014,"ticks":3601,"fps":60,"p50":16.7,"p95":16.7,"p99":16.8,"maxMs":16.8,"css":[1440,900],"buffer":[2160,1350],"gpu":"ANGLE (Apple, ANGLE Metal Renderer: Apple M6, Unspecified Version)","pose":{"layer":"depths","elevation":"0.015","x":"-30.000","z":"0.000","yaw":"0.0000","distance":"11.46","state":"接地","colliders":"1231","geometries":"12","textures":"1"}}
+ℹ {"rounds":10,"acceleratedClock":"84ms","resources":{"meadow":[2171,37,1],"grotto":[1231,18,1],"trail":[2171,37,1],"updraftLanding":[2453,30,1]}}
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 378490.942292

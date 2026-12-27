@@ -1,0 +1,27 @@
+✔ 四链同步伸缩，悬点固定在105米 (6.86675ms)
+✔ 过渡中禁止重复提交，落点失效后保留原层 (0.525167ms)
+✔ 双向升降海拔连续单调且停靠准确 (0.903292ms)
+{ round: 1, live: 1, peak: 2 }
+{ round: 2, live: 1, peak: 2 }
+{ round: 3, live: 1, peak: 2 }
+{ round: 4, live: 1, peak: 2 }
+{ round: 5, live: 1, peak: 2 }
+{ round: 6, live: 1, peak: 2 }
+{ round: 7, live: 1, peak: 2 }
+{ round: 8, live: 1, peak: 2 }
+{ round: 9, live: 1, peak: 2 }
+{ round: 10, live: 1, peak: 2 }
+✔ prepare 失败保留旧层、释放候选并可重试 (1.207333ms)
+✔ validate 失败保留旧层、释放候选并可重试 (0.222792ms)
+✔ commit 失败保留旧层、释放候选并可重试 (0.105625ms)
+✔ 加载期间拒绝重复触发，跨层后拒绝原入口 (0.280166ms)
+✔ 销毁取消加载，迟到结果释放且不能提交 (0.235041ms)
+✔ 十轮三层往返，每次先验落点再提交和释放，最多两层共存 (2.826625ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 131.191542

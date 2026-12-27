@@ -1,0 +1,54 @@
+{
+  pillar: 100,
+  cloudWindow: 56,
+  lantern: 116,
+  roof: 25,
+  window: 400,
+  finial: 1,
+  plum: 8,
+  plumFar: 36,
+  ginkgo: 5,
+  ginkgoFar: 37,
+  lamp: 1,
+  flowers: 46,
+  grass: 738,
+  rock: 947,
+  pine: 10,
+  pineFar: 88,
+  post: 24,
+  roofLong: 0
+}
+{
+  pillar: 50,
+  window: 139,
+  lantern: 46,
+  roofLong: 5,
+  roof: 8,
+  lamp: 29,
+  grass: 631,
+  rock: 307,
+  pine: 4,
+  pineFar: 142,
+  flowers: 47,
+  ginkgo: 1,
+  ginkgoFar: 54,
+  plum: 4,
+  plumFar: 81
+}
+{
+  lamp: 50,
+  rock: 521,
+  crystal: 607,
+  pillar: 2,
+  lantern: 2,
+  roofLong: 1
+}
+✔ 实际加载三层模型、近远景替换、回收实例 (1998.709792ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2267.624834

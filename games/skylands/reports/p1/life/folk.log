@@ -1,0 +1,36 @@
+Chrome 159.0.8154.113 isolated new context, accelerated RAF 84 ms
+life {
+  day: 1,
+  veg: 2,
+  coins: 0,
+  seed: false,
+  harvested: true,
+  sold: 0,
+  delivered: false,
+  yesterday: 'none'
+}
+pier-1440 E　望溪桥 · 垂钓 -60.187
+pier-390 E　望溪桥 · 垂钓 -60.187
+fishing-1440 E　望溪桥 · 垂钓 -60.187
+fishing-390 E　望溪桥 · 垂钓 -60.187
+bite E　望溪桥 · 垂钓 -60.187
+day veg coins seed fish soup favor caught [1,2,0,false,0,0,0,0]
+day veg coins seed fish soup favor caught [1,2,0,false,1,0,0,1]
+catch E　望溪桥 · 垂钓 -60.187
+stove-1440 E　桂婶家的灶台 -12.187
+stove-390 E　桂婶家的灶台 -12.187
+kitchen-1440 E　桂婶家的灶台 -12.187
+kitchen-390 E　桂婶家的灶台 -12.187
+day veg coins seed fish soup favor caught [1,0,0,false,0,2,0,1]
+day veg coins seed fish soup favor caught [1,0,0,false,0,2,0,1]
+gift-rollback E　桂婶家的灶台 -12.187
+day veg coins seed fish soup favor caught [1,0,0,false,0,1,1,1]
+gift E　桂婶家的灶台 -12.187
+soup-menu-1440 E　溪市 · 沈掌柜 -49.187
+soup-menu-390 E　溪市 · 沈掌柜 -49.187
+day veg coins seed fish soup favor caught [1,0,26,false,0,0,1,1]
+soup-sale E　溪市 · 沈掌柜 -49.187
+day veg coins seed fish soup favor caught [1,0,26,false,0,0,1,1]
+day veg coins seed fish soup favor caught [2,0,26,true,0,0,1,0]
+folk-morning E　采收两筐青菜 -7.000
+OK

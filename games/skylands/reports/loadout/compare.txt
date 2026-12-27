@@ -1,0 +1,4 @@
+空装备 won 10 381.47s 63 HP 102 casts
+疾雷刃 won 10 368.08s 76 HP 96 casts
+清心篇 won 10 361.25s 72 HP 112 casts
+玄羽鹤 won 10 381.47s 91 HP 102 casts

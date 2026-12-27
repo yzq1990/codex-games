@@ -1,0 +1,33 @@
+{
+  "id": "W-04",
+  "status": "done",
+  "goal": "商铺、支线、修行、十殿、采矿、地图与安全传送",
+  "owner": "systems",
+  "depends_on": [
+    "W-01",
+    "W-02",
+    "W-03",
+    "R-02"
+  ],
+  "read": [
+    "contracts",
+    "docs/ARCHITECTURE.md"
+  ],
+  "write": [
+    "src/systems/field.ts",
+    "src/systems/field.css",
+    "src/systems/chapter.ts",
+    "src/main.ts",
+    "src/systems/realm.ts"
+  ],
+  "acceptance": [
+    "商铺、支线、修行、十殿、采矿、地图与安全传送",
+    "独立行为检查 w-04"
+  ],
+  "check": "w-04",
+  "evidence": [
+    "2026-12-24 w-04 独立验收通过，见 reports/field/qa/browser.txt 与 reports/field/qa/README.md",
+    "npm run test:game 98 项通过，见 reports/field/regression.txt",
+    "新档三层实走 node reports/field/route.mjs 通过，见 reports/field/final-route.txt 与 reports/field/ 下截图"
+  ]
+}

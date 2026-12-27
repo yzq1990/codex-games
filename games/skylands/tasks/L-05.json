@@ -1,0 +1,29 @@
+{
+  "id": "L-05",
+  "status": "done",
+  "owner": "systems",
+  "goal": "升降环视控制",
+  "depends_on": [
+    "L-04"
+  ],
+  "read": [
+    "contracts/world.ts",
+    "contracts/runtime.ts"
+  ],
+  "write": [
+    "src/systems/lift.ts",
+    "src/systems/liftLook.ts",
+    "src/systems/chapter.css"
+  ],
+  "acceptance": [
+    "摇杆控制视角",
+    "升降时不移动角色",
+    "离台恢复"
+  ],
+  "check": "l-05",
+  "evidence": [
+    "2026-12-19 node --test tests/l-05.mjs 通过，见 reports/canopy/checks.txt",
+    "reports/canopy/qa/browser.txt 双尺寸上下行、环视和刷新通过",
+    "reports/canopy/station.png 天空站外观"
+  ]
+}

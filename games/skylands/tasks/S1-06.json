@@ -1,0 +1,31 @@
+{
+  "id": "S1-06",
+  "status": "done",
+  "owner": "systems",
+  "goal": "第三人称控制与三层集成",
+  "depends_on": [
+    "S1-03",
+    "S1-05"
+  ],
+  "read": [
+    "docs/GDD.md",
+    "docs/ARCHITECTURE.md",
+    "contracts"
+  ],
+  "write": [
+    "src/main.ts"
+  ],
+  "acceptance": [
+    "旋转后移动方向正确",
+    "镜头避障",
+    "刷新回到安全位置"
+  ],
+  "check": "s1-06",
+  "evidence": [
+    "2026-12-18 node --test tests/s1-0[123456].mjs 21 项通过，含转向、遮挡、失焦、刷新恢复，见 reports/journey/checks.txt",
+    "Chrome 159 ROUNDS=10 node tests/journey.mjs 加速往返 40 次切层见 reports/journey/loops.txt；完善访问区域记录后单轮复测 reports/journey/walk.txt",
+    "2026-12-18 轻量古典风调整，node tests/style.mjs 双视口与 21 项回归通过；桥面碰撞修复后四条通道与刷新见 reports/classical/walk.txt",
+    "2026-12-18 node tests/stack.mjs 三种视口总览、单层、返回通过，实走上下行与刷新见 reports/stack/walk.txt",
+    "2026-12-18 直桥及三层键盘往返、刷新恢复通过，见 reports/straight/journey.txt"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "B-06",
+  "status": "done",
+  "owner": "systems",
+  "goal": "游戏镜头上下拖动与复位",
+  "depends_on": [
+    "B-05"
+  ],
+  "read": [
+    "contracts/runtime.ts"
+  ],
+  "write": [
+    "src/main.ts"
+  ],
+  "acceptance": [
+    "游戏镜头上下拖动与复位",
+    "双尺寸实景检查"
+  ],
+  "check": "b-06",
+  "evidence": [
+    "2026-12-18 node --test tests/b-06.mjs 通过，见 reports/blender/checks.txt",
+    "Chrome 双尺寸 reports/blender/browser.txt 和 reports/blender/qa/browser.txt",
+    "reports/blender/journey.txt 十轮往返与刷新，reports/blender/chapter.txt 第一章通过"
+  ]
+}

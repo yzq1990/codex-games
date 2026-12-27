@@ -1,0 +1,43 @@
+✖ 直行与斜行移动等速，松开疾行恢复普通速度 (11.851958ms)
+✔ 疾行不穿薄墙，复位后首跳和再次接地 (7.241417ms)
+✔ 战斗静音使用重绑键，弹窗内输入不会触发静音 (922.002042ms)
+✔ 昼夜天气按游戏时钟循环，雨不会进入地下 (0.429958ms)
+ℹ {"morning":{"minutes":480,"period":"白昼","weather":"晴","daylight":1,"twilight":0,"rain":0,"fog":0},"rain":{"minutes":840,"period":"白昼","weather":"雨","daylight":1,"twilight":0,"rain":1,"fog":0.6},"night":{"minutes":1200,"period":"夜晚","weather":"晴","daylight":0,"twilight":0,"rain":0,"fog":0},"cave":{"minutes":840,"period":"白昼","weather":"洞中","daylight":1,"twilight":0,"rain":0,"fog":0}}
+✔ 市集、山门、秘洞、矿脉与宫殿模型足点和范围 (4.073458ms)
+ℹ {"kind":"trader","size":{"x":2.3849998712539673,"y":2.284999903291464,"z":1.6600000150501728},"base":0}
+ℹ {"kind":"smith","size":{"x":2.201903585344553,"y":1.6220000311732292,"z":0.8924999833106995},"base":0}
+ℹ {"kind":"healer","size":{"x":1.3377504702657461,"y":1.7754999846220016,"z":1.0014999769628048},"base":0}
+ℹ {"kind":"master","size":{"x":1.030927449464798,"y":2.042927496135235,"z":0.6515000071376562},"base":0}
+ℹ {"kind":"child","size":{"x":1.286000020802021,"y":1.3589999452233315,"z":0.668000016361475},"base":0}
+ℹ {"kind":"miner","size":{"x":1.5394792295992374,"y":1.8000000566244125,"z":0.7790000028908253},"base":0}
+ℹ {"kind":"vein","size":{"x":2.1700000166893005,"y":1.6976200006902218,"z":0.9967425018548965},"base":0}
+ℹ {"kind":"ruin","size":{"x":5.203999876976013,"y":3.687210291624069,"z":1.3485000133514404},"base":0}
+ℹ {"kind":"cave","size":{"x":7.813999772071838,"y":4.512000098824501,"z":4.26800000667572},"base":0}
+ℹ {"kind":"shrine","size":{"x":1.8300000429153442,"y":1.7974615395069122,"z":0.9150000214576721},"base":0}
+✔ 十殿、村落和地下地标均在正确层，标识不得与第一章冲突 (0.389ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 5
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1057.271458
+
+✖ failing tests:
+
+test at tests/r-09.mjs:25:1
+✖ 直行与斜行移动等速，松开疾行恢复普通速度 (11.851958ms)
+  AssertionError [ERR_ASSERTION]: {"position":[7.154106481241797,-0.2563659146836114,7.154106481241797],"velocity":[7.424620985984802,0,7.424620985984802],"yaw":-2.356194490192345,"grounded":true}
+      at TestContext.<anonymous> (file:///Users/yu/code/vibe-coding/codex-gen-games/games/skylands/tests/r-09.mjs:33:12)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.start (node:internal/test_runner/test:1292:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

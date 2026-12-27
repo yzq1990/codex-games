@@ -1,0 +1,1 @@
+direct draw, equip, phone-width rules OK

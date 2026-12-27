@@ -1,0 +1,50 @@
+{
+  "id": "YARD-01",
+  "status": "done",
+  "goal": "播种、养鸡鸭、置屋、摆摊和熟客记录共用三档交易与跨日结算",
+  "owner": "systems",
+  "depends_on": [
+    "FOLK-01",
+    "FOLK-ART"
+  ],
+  "read": [
+    "docs/STATE.md",
+    "contracts/save.ts",
+    "src/save/index.ts",
+    "src/systems/life.ts",
+    "src/systems/folk.ts"
+  ],
+  "write": [
+    "src/systems/yard.ts",
+    "src/systems/yardSheet.ts",
+    "src/systems/yardSheet.css",
+    "src/systems/chapter.ts",
+    "src/systems/chapter.css",
+    "src/main.ts"
+  ],
+  "acceptance": [
+    "播种、养鸡鸭、置屋、摆摊和熟客记录共用三档交易与跨日结算",
+    "独立检查 yard-01 与双尺寸实走"
+  ],
+  "check": "yard-01",
+  "evidence": [
+    "reports/yard/README.md",
+    "reports/yard/unit.txt",
+    "reports/yard/browser.txt",
+    "reports/yard/regression.txt",
+    "reports/yard/build.txt",
+    "reports/yard/returning-390.png",
+    "reports/yard/contacts-1440.png",
+    "reports/yard/sale-failure.png"
+  ],
+  "brief": {
+    "kind": "implement",
+    "decisions": [
+      "项目 docs/STATE.md#yard，沿用 SKY-021 民间生活基线。"
+    ],
+    "pitfalls": [
+      "顾客索引已写入旧档，禁止重排。置屋和售货失败应还原钱货。"
+    ],
+    "user_requirements": []
+  }
+}

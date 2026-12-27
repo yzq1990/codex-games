@@ -1,0 +1,24 @@
+{
+  "id": "V-06",
+  "status": "done",
+  "owner": "systems",
+  "goal": "升降穿云与登山镜头",
+  "depends_on": [
+    "V-05"
+  ],
+  "read": [
+    "contracts/world.ts"
+  ],
+  "write": [
+    "src/main.ts",
+    "src/systems/lift.ts"
+  ],
+  "acceptance": [
+    "升降穿云与登山镜头"
+  ],
+  "check": "v-06",
+  "evidence": [
+    "2026-12-19 node --test tests/v-06.mjs 通过，见 reports/valley/checks.txt",
+    "reports/valley/qa/browser.txt"
+  ]
+}

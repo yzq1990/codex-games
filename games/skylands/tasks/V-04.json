@@ -1,0 +1,23 @@
+{
+  "id": "V-04",
+  "status": "done",
+  "owner": "artist",
+  "goal": "北部山脉和瀑布崖壁",
+  "depends_on": [
+    "V-01"
+  ],
+  "read": [
+    "contracts/world.ts"
+  ],
+  "write": [
+    "src/art/mountains.ts"
+  ],
+  "acceptance": [
+    "北部山脉和瀑布崖壁"
+  ],
+  "check": "v-04",
+  "evidence": [
+    "2026-12-19 node --test tests/v-04.mjs 通过，见 reports/valley/checks.txt",
+    "reports/valley/view.png"
+  ]
+}
