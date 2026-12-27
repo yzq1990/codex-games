@@ -1,0 +1,202 @@
+{
+  "clean": {
+    "status": "done",
+    "history": [
+      {
+        "task": "A",
+        "role": "arsenal",
+        "check": "catalog",
+        "attempts": [
+          {
+            "ok": true,
+            "command": [
+              "node",
+              "tests/catalog.mjs"
+            ],
+            "detail": ""
+          }
+        ],
+        "repairs": [],
+        "status": "done"
+      },
+      {
+        "task": "B",
+        "role": "gameplay",
+        "check": "flow",
+        "attempts": [
+          {
+            "ok": true,
+            "command": [
+              "node",
+              "{root}/tests/browser.mjs",
+              "--no-screenshot"
+            ],
+            "detail": "Chrome 159.0.8154.113 通过：三角色、重复抽取保护、冷却与重开"
+          }
+        ],
+        "repairs": [],
+        "status": "done"
+      },
+      {
+        "task": "C",
+        "role": "qa",
+        "check": "regression",
+        "attempts": [
+          {
+            "ok": true,
+            "command": [
+              "node",
+              "--test",
+              "tests/game.test.mjs"
+            ],
+            "detail": "✔ 角色顺序、名称、冷却符合设计，技能 ID 非空且唯一 (0.40675ms)\n✔ 抽取在左右边界归属正确，重复抽取不消耗卡池 (0.055958ms)\n✔ 均匀输入网格在不同大小的卡池中均分 (0.105ms)\n✔ 拒绝空卡池与越界、非数值的随机输入 (0.094166ms)\n✔ 首次释放、同秒重复、到期前后和重开 (0.04775ms)\nℹ tests 5\nℹ suites 0\nℹ pass 5\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 42.500583"
+          }
+        ],
+        "repairs": [],
+        "status": "done"
+      }
+    ],
+    "deferred": []
+  },
+  "cooldown": {
+    "status": "done",
+    "history": [
+      {
+        "task": "A",
+        "role": "arsenal",
+        "check": "catalog",
+        "attempts": [
+          {
+            "ok": false,
+            "command": [
+              "node",
+              "tests/catalog.mjs"
+            ],
+            "detail": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    [\n      'ember',\n      '烬羽',\n+     99\n-     4\n    ],\n    [\n      'frost',\n      '凛川',\n      7\n\n    at checkCatalog (file://<workspace>/games/cubetrail/contracts/check-catalog.mjs:6:10)\n    at file://<workspace>/tests/catalog.mjs:4:1 {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: [ [ 'ember', '烬羽', 99 ], [ 'frost', '凛川', 7 ], [ 'moss', '苔铃', 10 ] ],\n  expected: [ [ 'ember', '烬羽', 4 ], [ 'frost', '凛川', 7 ], [ 'moss', '苔铃', 10 ] ],\n  operator: 'deepStrictEqual',\n  diff: 'simple'\n}\n\nNode.js v24.24.0"
+          },
+          {
+            "ok": true,
+            "command": [
+              "node",
+              "tests/catalog.mjs"
+            ],
+            "detail": ""
+          }
+        ],
+        "repairs": [
+          {
+            "role": "arsenal",
+            "path": "src/heroes/catalog.mjs",
+            "changes": [
+              {
+                "id": "ember",
+                "old": "99",
+                "new": "4"
+              }
+            ]
+          }
+        ],
+        "status": "done"
+      },
+      {
+        "task": "B",
+        "role": "gameplay",
+        "check": "flow",
+        "attempts": [
+          {
+            "ok": true,
+            "command": [
+              "node",
+              "{root}/tests/browser.mjs",
+              "--no-screenshot"
+            ],
+            "detail": "Chrome 159.0.8154.113 通过：三角色、重复抽取保护、冷却与重开"
+          }
+        ],
+        "repairs": [],
+        "status": "done"
+      },
+      {
+        "task": "C",
+        "role": "qa",
+        "check": "regression",
+        "attempts": [
+          {
+            "ok": true,
+            "command": [
+              "node",
+              "--test",
+              "tests/game.test.mjs"
+            ],
+            "detail": "✔ 角色顺序、名称、冷却符合设计，技能 ID 非空且唯一 (0.438291ms)\n✔ 抽取在左右边界归属正确，重复抽取不消耗卡池 (0.0625ms)\n✔ 均匀输入网格在不同大小的卡池中均分 (0.10875ms)\n✔ 拒绝空卡池与越界、非数值的随机输入 (0.100542ms)\n✔ 首次释放、同秒重复、到期前后和重开 (0.04975ms)\nℹ tests 5\nℹ suites 0\nℹ pass 5\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 45.579458"
+          }
+        ],
+        "repairs": [],
+        "status": "done"
+      }
+    ],
+    "deferred": []
+  },
+  "unknown": {
+    "status": "blocked",
+    "history": [
+      {
+        "task": "A",
+        "role": "arsenal",
+        "check": "catalog",
+        "attempts": [
+          {
+            "ok": false,
+            "command": [
+              "node",
+              "tests/catalog.mjs"
+            ],
+            "detail": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    [\n      'ember',\n+     '未知',\n-     '烬羽',\n      4\n    ],\n    [\n      'frost',\n      '凛川',\n\n    at checkCatalog (file://<workspace>/games/cubetrail/contracts/check-catalog.mjs:6:10)\n    at file://<workspace>/tests/catalog.mjs:4:1 {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: [ [ 'ember', '未知', 4 ], [ 'frost', '凛川', 7 ], [ 'moss', '苔铃', 10 ] ],\n  expected: [ [ 'ember', '烬羽', 4 ], [ 'frost', '凛川', 7 ], [ 'moss', '苔铃', 10 ] ],\n  operator: 'deepStrictEqual',\n  diff: 'simple'\n}\n\nNode.js v24.24.0"
+          }
+        ],
+        "repairs": [],
+        "status": "blocked"
+      }
+    ]
+  },
+  "flow": {
+    "status": "blocked",
+    "history": [
+      {
+        "task": "A",
+        "role": "arsenal",
+        "check": "catalog",
+        "attempts": [
+          {
+            "ok": true,
+            "command": [
+              "node",
+              "tests/catalog.mjs"
+            ],
+            "detail": ""
+          }
+        ],
+        "repairs": [],
+        "status": "done"
+      },
+      {
+        "task": "B",
+        "role": "gameplay",
+        "check": "flow",
+        "attempts": [
+          {
+            "ok": false,
+            "command": [
+              "node",
+              "{root}/tests/browser.mjs",
+              "--no-screenshot"
+            ],
+            "detail": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: 抽取后必须禁用按钮\n    at file://<root>/tests/browser.mjs:32:12 {\n  generatedMessage: false,\n  code: 'ERR_ASSERTION',\n  actual: false,\n  expected: true,\n  operator: '==',\n  diff: 'simple'\n}\n\nNode.js v24.24.0"
+          }
+        ],
+        "repairs": [],
+        "status": "blocked"
+      }
+    ]
+  }
+}

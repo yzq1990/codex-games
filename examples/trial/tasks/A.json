@@ -1,0 +1,16 @@
+{
+  "id": "A",
+  "owner": "arsenal",
+  "write": [
+    "src/heroes/catalog.mjs"
+  ],
+  "goal": "三角色数值与设计一致",
+  "status": "ready",
+  "read": [],
+  "depends_on": [],
+  "acceptance": [
+    "三角色数值与设计一致"
+  ],
+  "evidence": [],
+  "check": "catalog"
+}

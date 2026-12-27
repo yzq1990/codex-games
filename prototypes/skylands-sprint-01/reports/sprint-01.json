@@ -1,0 +1,58 @@
+{
+  "status": "blocked",
+  "history": [
+    {
+      "task": "01",
+      "role": "world",
+      "check": "world",
+      "attempts": [
+        {
+          "ok": true,
+          "command": [
+            "node",
+            "--test",
+            "tests/world.mjs"
+          ],
+          "detail": "✔ 所有通道落点可站立且能返回 (0.779834ms)\n✔ 两桥连通，房屋与树干不可站立 (1.313042ms)\nℹ tests 2\nℹ suites 0\nℹ pass 2\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 95.875708"
+        }
+      ],
+      "repairs": [],
+      "status": "done"
+    },
+    {
+      "task": "02",
+      "role": "save",
+      "check": "save",
+      "attempts": [
+        {
+          "ok": true,
+          "command": [
+            "node",
+            "--test",
+            "tests/save.mjs"
+          ],
+          "detail": "✔ three layers round-trip, stars deduplicate, restart preserves unrelated data (1.575417ms)\n✔ corrupt saves fail closed and invalid updates preserve the last valid save (0.55725ms)\n✔ blocked localStorage does not prevent playing or restarting (0.201583ms)\nℹ tests 3\nℹ suites 0\nℹ pass 3\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 96.071542"
+        }
+      ],
+      "repairs": [],
+      "status": "done"
+    },
+    {
+      "task": "03",
+      "role": "qa",
+      "check": "journey",
+      "attempts": [
+        {
+          "ok": false,
+          "command": [
+            "node",
+            "tests/browser.mjs"
+          ],
+          "detail": "{ layer: 'sky', z: 5, stars: 0 }\n{ layer: 'sky', z: -0.1, stars: 1 }\n{ layer: 'surface', z: 3.8, stars: 1 }\n{ layer: 'surface', z: -0.1, stars: 2 }\n{ layer: 'depths', z: 3.8, stars: 2 }\n{ layer: 'depths', z: -0.1, stars: 3 }\n{ layer: 'depths', z: -2, stars: 3 }\n{ layer: 'surface', z: -3.8, stars: 3 }\n{ layer: 'sky', z: -3.8, stars: 3 }\n失败时状态 { layer: 'sky', z: 5, stars: 3 } []\nnode:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\npage.waitForFunction: Timeout 9000ms exceeded.\n    at <workspace>/games/skylands/tests/browser.mjs:82:16 {\n  name: 'TimeoutError'\n}\n\nNode.js v24.14.0"
+        }
+      ],
+      "repairs": [],
+      "status": "blocked"
+    }
+  ]
+}

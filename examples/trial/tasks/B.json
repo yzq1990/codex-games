@@ -1,0 +1,20 @@
+{
+  "id": "B",
+  "owner": "gameplay",
+  "write": [
+    "src/gameplay/main.mjs"
+  ],
+  "goal": "抽取与冷却流程可执行",
+  "status": "ready",
+  "read": [
+    "src/heroes/catalog.mjs"
+  ],
+  "depends_on": [
+    "A"
+  ],
+  "acceptance": [
+    "抽取与冷却流程可执行"
+  ],
+  "evidence": [],
+  "check": "flow"
+}

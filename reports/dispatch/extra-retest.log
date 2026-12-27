@@ -1,0 +1,55 @@
+('--rework', '/root/qa=0', '--rework', '/root/dev=1') 0 {
+  "sessions": [
+    {
+      "role": "producer",
+      "usage": {
+        "input_tokens": 10,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "uncached_input_tokens": 10,
+        "first_observed_input_tokens": 10,
+        "total_tokens": 10
+      }
+    },
+    {
+      "role": "/root/qa",
+      "usage": {
+        "input_tokens": 20,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "uncached_input_tokens": 20,
+        "first_observed_input_tokens": 20,
+        "total_tokens": 20
+      },
+      "rework_count": 0
+    },
+    {
+      "role": "/root/dev",
+      "usage": {
+        "input_tokens": 30,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "uncached_input_tokens": 30,
+        "first_observed_input_tokens": 30,
+        "total_tokens": 30
+      },
+      "rework_count": 1
+    }
+  ],
+  "known_total": 60,
+  "dispatch_metrics": {
+    "dispatches": 2,
+    "missing_first_inputs": 0,
+    "mean_first_input_tokens": 25.0,
+    "rework_count": 1,
+    "mean_reworks": 0.5
+  }
+}
+ 
+('--rework', 'producer=0') 2  usage: usage.py [-h] [--rework ROLE=N] [files ...]
+usage.py: error: 请为唯一子会话指定一次 角色或文件名=非负返工次数：producer=0
+
+('--rework', '/root/qa=0', '--rework', '/root/dev=1') 2  usage: usage.py [-h] [--rework ROLE=N] [files ...]
+usage.py: error: 请为唯一子会话指定一次 角色或文件名=非负返工次数：/root/qa=0
+
+PASS auto direct, day, parent, duplicates

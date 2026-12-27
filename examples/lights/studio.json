@@ -1,0 +1,11 @@
+{
+  "roles": {
+    "puzzle": {
+      "template": "gameplay",
+      "scope": "灯阵翻转规则",
+      "paths": ["src/board"],
+      "skills": ["grid-rules"]
+    }
+  },
+  "checks": {"toggle": ["node", "--test", "tests/board.mjs"]}
+}

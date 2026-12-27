@@ -1,0 +1,16 @@
+{
+  "id": "02",
+  "owner": "save",
+  "goal": "存档往返、损坏恢复、无存储权限时仍可玩",
+  "status": "ready",
+  "read": [],
+  "write": [
+    "src/save.ts"
+  ],
+  "acceptance": [
+    "存档往返、损坏恢复、无存储权限时仍可玩"
+  ],
+  "check": "save",
+  "depends_on": [],
+  "evidence": []
+}

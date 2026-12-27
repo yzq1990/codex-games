@@ -1,0 +1,28 @@
+{
+  "id": "H-001",
+  "status": "proposed",
+  "goal": "定义三名角色的技能配置",
+  "owner": "arsenal",
+  "brief": {
+    "kind": "implement",
+    "decisions": null,
+    "pitfalls": null,
+    "user_requirements": null
+  },
+  "depends_on": [],
+  "read": [
+    "docs/GDD.md",
+    "docs/CONTRACTS.md",
+    "contracts/hero.ts"
+  ],
+  "write": [
+    "src/heroes/catalog.ts"
+  ],
+  "acceptance": [
+    "角色 ID 唯一",
+    "三种主动技能效果不同",
+    "冷却时间统一使用秒"
+  ],
+  "evidence": [],
+  "check": "catalog"
+}

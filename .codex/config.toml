@@ -1,0 +1,4 @@
+[agents]
+# 主会话之外最多三个并行工作位，九个专业角色按任务轮换
+max_concurrent_threads_per_session = 3
+max_depth = 1

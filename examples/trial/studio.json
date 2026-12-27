@@ -1,0 +1,20 @@
+{
+  "rolesFrom": "games/cubetrail",
+  "checks": {
+    "catalog": [
+      "node",
+      "tests/catalog.mjs"
+    ],
+    "flow": [
+      "node",
+      "{root}/tests/browser.mjs",
+      "--no-screenshot"
+    ],
+    "regression": [
+      "node",
+      "--test",
+      "tests/game.test.mjs"
+    ]
+  },
+  "cwd": "workspace"
+}

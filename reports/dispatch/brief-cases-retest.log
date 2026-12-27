@@ -1,0 +1,23 @@
+('--focus', 'examples/lights', 'L1', '--context', PosixPath('/private/tmp/dispatch-qa.LX7YWH/tmp.json')) 2  usage: studio.py [-h] [--brief DIR] [--context CONTEXT] [--project DIR]
+                 [--plan DIR] [--run DIR] [--build DIR] [--focus DIR]
+                 [paths ...]
+studio.py: error: --context 仅用于 --brief
+
+('--brief', 'examples/lights', 'L1', 'L2', '--context', PosixPath('/private/tmp/dispatch-qa.LX7YWH/tmp.json')) 2  usage: studio.py [-h] [--brief DIR] [--context CONTEXT] [--project DIR]
+                 [--plan DIR] [--run DIR] [--build DIR] [--focus DIR]
+                 [paths ...]
+studio.py: error: --brief 需要项目目录和一个任务 ID
+
+('--brief', 'examples/lights', 'L1', '--context', PosixPath('/private/tmp/dispatch-qa.LX7YWH/tmp.json')) 0 {"agent_type": "gameplay", "fork_turns": "none", "message": "examples/lights · L1 · puzzle · 独立复核\n1. 目标｜独立核对是否达标「翻转中心与上下左右的灯」。验收｜角落影响三灯；连续两次复原；全部熄灭即胜利。登记检查｜toggle\n2. 范围｜项目内只读 src/board/index.mjs，可读写 无。禁止任何写入。按需读技能（仓库相对路径）examples/lights/skills/grid-rules/SKILL.md\n3. 已定决策与原因｜无\n4. 已知坑与失败方案｜无\n5. 用户要求原话｜无\n6. 返回｜结论、改动文件、验证结果（含证据路径和未测项）、不确定点。缺信息先列明缺项并返回，不猜测，不再委派。"}
+ 
+请补齐 brief 字段，确认无相关条目用空数组，近期摘要用非空文字：decisions、pitfalls、user_requirements
+L1 不在首批可调度任务中，请核对状态、依赖和冲突
+L1 不在首批可调度任务中，请核对状态、依赖和冲突
+L1 不在首批可调度任务中，请核对状态、依赖和冲突
+L1 不在首批可调度任务中，请核对状态、依赖和冲突
+L1 不在首批可调度任务中，请核对状态、依赖和冲突
+{'agent_type': 'gameplay', 'fork_turns': 'none', 'message': 'examples/lights · L1 · puzzle · 独立复核\n1. 目标｜独立核对是否达标「翻转中心与上下左右的灯」。验收｜角落影响三灯；连续两次复原；全部熄灭即胜利。登记检查｜toggle\n2. 范围｜项目内只读 src/board/index.mjs，可读写 无。禁止任何写入。按需读技能（仓库相对路径）examples/lights/skills/grid-rules/SKILL.md\n3. 已定决策与原因｜无\n4. 已知坑与失败方案｜无\n5. 用户要求原话｜无\n6. 返回｜结论、改动文件、验证结果（含证据路径和未测项）、不确定点。缺信息先列明缺项并返回，不猜测，不再委派。'}
+PASS file, extra, null, states
+请补齐任务 goal，需为非空文字
+请补齐任务 goal，需为非空文字
+请补齐任务 goal，需为非空文字

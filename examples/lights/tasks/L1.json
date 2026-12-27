@@ -1,0 +1,5 @@
+{
+  "id":"L1","owner":"puzzle","status":"ready","goal":"翻转中心与上下左右的灯",
+  "write":["src/board/index.mjs"],"read":[],"depends_on":[],"check":"toggle",
+  "acceptance":["角落影响三灯","连续两次复原","全部熄灭即胜利"],"evidence":[]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "C",
+  "owner": "qa",
+  "write": [
+    "reports/trial.json"
+  ],
+  "goal": "独立验证角色、冷却与重开",
+  "status": "ready",
+  "read": [],
+  "depends_on": [
+    "A",
+    "B"
+  ],
+  "acceptance": [
+    "独立验证角色、冷却与重开"
+  ],
+  "evidence": [],
+  "check": "regression"
+}

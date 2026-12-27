@@ -1,0 +1,4 @@
+PASS blank or non-string goals
+{'input_tokens': 200, 'cached_input_tokens': 0, 'output_tokens': 0, 'uncached_input_tokens': 200, 'first_observed_input_tokens': 0, 'total_tokens': 200}
+{'input_tokens': 220, 'cached_input_tokens': 0, 'output_tokens': 0, 'uncached_input_tokens': 220, 'first_observed_input_tokens': 20, 'total_tokens': 220}
+PASS preliminary notices and 0

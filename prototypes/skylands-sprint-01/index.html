@@ -1,0 +1,12 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>云上行记 · Skylands</title></head>
+<body>
+<div id="hud">
+<header><div class="emblem"><svg viewBox="0 0 32 32"><path fill="#ffdc89" d="M14 1h4v4h-4zM7 6h18v4H7zM2 11h28v4H2zM6 17h20v4H6zM10 22h12v4H10zM14 27h4v4h-4z"/></svg></div>
+<div><small id="region">SKYLANDS</small><strong id="name">云上行记</strong></div></header>
+<nav><div class="stat"><b>✦</b> 星晶　<span id="score">0 / 3</span></div><button id="restart" title="重新开始" aria-label="重新开始">↻</button></nav>
+<div id="mission">寻找散落在三层世界的星晶</div>
+<div id="prompt"></div>
+<footer><label><kbd>← →</kbd> 转向</label><label><kbd>W A S D</kbd> 移动</label><label><kbd>空格</kbd> 跳跃</label><label><kbd>E</kbd> 穿行</label><label><kbd>R</kbd> 回到起点</label></footer>
+</div>
+<dialog><h2>重新开始旅程？</h2><p>将清空已收集的星晶和当前位置。</p><form method="dialog"><button>取消</button><button value="reset">重新开始</button></form></dialog>
+<script type="module" src="/src/main.ts"></script></body></html>

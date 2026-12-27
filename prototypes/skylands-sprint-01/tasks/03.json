@@ -1,0 +1,22 @@
+{
+  "id": "03",
+  "owner": "qa",
+  "goal": "三层穿行，刷新后保留进度并能返回天空",
+  "status": "ready",
+  "read": [
+    "src/world.ts",
+    "src/save.ts"
+  ],
+  "write": [
+    "tests/browser.mjs"
+  ],
+  "acceptance": [
+    "三层穿行，刷新后保留进度并能返回天空"
+  ],
+  "check": "journey",
+  "depends_on": [
+    "01",
+    "02"
+  ],
+  "evidence": []
+}

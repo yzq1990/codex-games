@@ -1,0 +1,16 @@
+{
+ "roles":{
+  "architect":{"paths":["index.html","src/scene.ts","src/style.css","contracts","package.json","tsconfig.json"],"skills":["mac-render"]},
+  "world":{"template":"level","paths":["src/world.ts"],"skills":["island-level"]},
+  "artist":{"paths":["src/art.ts"],"skills":["voxel-art"]},
+  "systems":{"template":"gameplay","paths":["src/main.ts"],"skills":[]},
+  "save":{"template":"gameplay","paths":["src/save.ts"],"skills":[]},
+  "qa":{"paths":["tests","reports"],"skills":["game-regression"]}
+ },
+ "checks":{
+   "world":["node","--test","tests/world.mjs"],
+   "save":["node","--test","tests/save.mjs"],
+   "journey":["node","tests/browser.mjs"]
+ },
+ "build":["npm","run","build"]
+}

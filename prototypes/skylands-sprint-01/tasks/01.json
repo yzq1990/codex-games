@@ -1,0 +1,16 @@
+{
+  "id": "01",
+  "owner": "world",
+  "goal": "三岛桥面连通，所有通道能往返且落点安全",
+  "status": "ready",
+  "read": [],
+  "write": [
+    "src/world.ts"
+  ],
+  "acceptance": [
+    "三岛桥面连通，所有通道能往返且落点安全"
+  ],
+  "check": "world",
+  "depends_on": [],
+  "evidence": []
+}
