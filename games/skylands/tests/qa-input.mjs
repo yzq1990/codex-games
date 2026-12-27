@@ -1,0 +1,96 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import {chromium} from 'playwright-core'
+import {createServer} from 'vite'
+
+test('探索移动松键、组合键、焦点和丢失释放事件',async t=>{
+  const server=await createServer({server:{host:'127.0.0.1',port:0,watch:null,hmr:false}})
+  t.after(()=>server.close())
+  await server.listen()
+  const browser=await chromium.launch({channel:'chrome'})
+  t.after(()=>browser.close())
+  const p=await browser.newPage({viewport:{width:960,height:640}})
+  p.setDefaultTimeout(10000)
+  await p.goto(server.resolvedUrls.local[0]+'?trial&slot=1')
+  await p.waitForSelector('#hint[data-state=接地]',{state:'attached'})
+  const pos=()=>p.evaluate(()=>{
+    const {x,z}=document.querySelector('#hint').dataset
+    return [+x,+z]
+  })
+  const pause=ms=>p.waitForTimeout(ms)
+  const still=async name=>{
+    await pause(90)
+    const a=await pos()
+    await pause(250)
+    const b=await pos()
+    console.log(name,a,b)
+    assert.deepEqual(b,a,name)
+  }
+  const {keyboard:k}=p
+  for(const code of ['KeyW','KeyS','KeyA','KeyD']){
+    const a=await pos()
+    await k.down(code)
+    await pause(290)
+    await k.up(code)
+    await still(code)
+    assert.notDeepEqual(await pos(),a)
+  }
+  await k.down('KeyW')
+  await k.down('KeyD')
+  await pause(160)
+  await k.up('KeyW')
+  await pause(80)
+  const diag=await pos()
+  await pause(200)
+  await k.up('KeyD')
+  assert.equal((await pos())[1],diag[1])
+  assert.ok((await pos())[0]>diag[0])
+  await still('diagonal')
+  await k.down('KeyW')
+  await pause(200)
+  await p.evaluate(()=>document.addEventListener('keyup',e=>e.stopPropagation(),{once:true}))
+  await k.up('KeyW')
+  await still('release intercepted by widget')
+  await k.down('KeyS')
+  await pause(180)
+  await p.evaluate(()=>window.dispatchEvent(new PageTransitionEvent('pagehide',{persisted:true})))
+  await still('pagehide')
+  await k.up('KeyS')
+
+  await k.down('KeyW')
+  await pause(150)
+  await p.evaluate(()=>window.dispatchEvent(new KeyboardEvent('keyup',{key:'w'})))
+  await still('missing physical code')
+  await k.up('KeyW')
+  await k.down('KeyW')
+  await pause(150)
+  await k.press('Meta')
+  await still('Command')
+  await k.up('KeyW')
+  await k.down('KeyW')
+  await pause(150)
+  await p.evaluate(()=>window.dispatchEvent(new Event('blur')))
+  await k.down('KeyW')
+  await still('blur then stale repeat')
+  await k.up('KeyW')
+  await k.down('KeyS')
+  const start=await pos()
+  await pause(1200)
+  assert.ok((await pos())[1]>start[1]+2,'hold without repeat')
+  await k.up('KeyS')
+  await still('long hold')
+  await k.down('KeyW')
+  for(let i=0;i<10;i++){
+    await pause(55)
+    await k.down('KeyW')
+  }
+  // Suppress release before it reaches the page, as in a host losing focus.
+  await pause(900)
+  await still('repeat stream stopped without release')
+  await k.up('KeyW')
+  await k.down('KeyD')
+  await pause(160)
+  await p.evaluate(()=>document.dispatchEvent(new Event('visibilitychange')))
+  await still('visibility change')
+  await k.up('KeyD')
+})

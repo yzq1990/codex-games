@@ -1,0 +1,29 @@
+Apple M6
+Chrome 159.0.8154.113 isolated new context, accelerated RAF 84 ms
+yard-1440 E　溪头村 · 农家小院 -18.000
+yard-390 E　溪头村 · 农家小院 -18.000
+yard-panel-1440 E　溪头村 · 农家小院 -18.000
+yard-panel-390 E　溪头村 · 农家小院 -18.000
+slot 1 {"grain":2,"crop":0,"fed":false,"duck":false,"house":false,"nest":0,"eggs":1,"sales":0,"orders":0,"net":0,"meal":0,"ties":[0,0,0,0,0,0],"day":2}
+mill-1440 E　溪头村 · 石磨坊 -28.000
+mill-390 E　溪头村 · 石磨坊 -28.000
+mill-panel-1440 E　溪头村 · 石磨坊 -28.000
+mill-panel-390 E　溪头村 · 石磨坊 -28.000
+slot 1 {"grain":0,"crop":0,"fed":false,"duck":false,"house":false,"nest":0,"eggs":0,"sales":0,"orders":0,"net":0,"meal":1,"ties":[0,0,0,0,0,0],"day":2}
+stall-1440 E　县门外 · 自家摊位 -39.000
+stall-390 E　县门外 · 自家摊位 -39.000
+stall-panel-1440 E　县门外 · 自家摊位 -39.000
+stall-panel-390 E　县门外 · 自家摊位 -39.000
+slot 1 {"grain":0,"crop":0,"fed":false,"duck":false,"house":false,"nest":0,"eggs":0,"sales":1,"orders":0,"net":30,"meal":2,"ties":[0,1,0,0,0,0],"day":2}
+paid-1440 E　县门外 · 自家摊位 -39.000
+paid-390 E　县门外 · 自家摊位 -39.000
+slot 1 {"grain":0,"crop":0,"fed":false,"duck":false,"house":false,"nest":0,"eggs":0,"sales":1,"orders":0,"net":30,"meal":2,"ties":[0,1,0,0,0,0],"day":2}
+slot 1 {"grain":0,"crop":0,"fed":false,"duck":false,"house":false,"nest":0,"eggs":0,"sales":0,"orders":0,"net":30,"meal":0,"ties":[0,1,0,0,0,0],"day":3}
+slot 2 {"grain":2,"crop":0,"fed":false,"duck":false,"house":false,"nest":0,"eggs":1,"sales":0,"orders":0,"net":10,"meal":1,"ties":[2,0,0,0,0,0],"day":1}
+rain-1440 E　县门外 · 自家摊位 -39.000
+rain-390 E　县门外 · 自家摊位 -39.000
+slot 2 {"grain":2,"crop":0,"fed":false,"duck":false,"house":false,"nest":0,"eggs":1,"sales":1,"orders":0,"net":48,"meal":2,"ties":[3,0,0,0,0,0],"day":1}
+closed E　县门外 · 自家摊位 -39.000
+slot 3 {"grain":2,"crop":0,"fed":false,"duck":false,"house":false,"nest":0,"eggs":1,"sales":0,"orders":0,"net":10,"meal":1,"ties":[2,0,0,0,0,0],"day":2}
+slot 3 {"grain":2,"crop":0,"fed":false,"duck":false,"house":false,"nest":0,"eggs":1,"sales":1,"orders":0,"net":40,"meal":2,"ties":[2,1,0,0,0,0],"day":2}
+OK

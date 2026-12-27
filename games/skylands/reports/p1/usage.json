@@ -3,12 +3,12 @@
     {
       "role": "producer",
       "usage": {
-        "input_tokens": 2629339,
-        "cached_input_tokens": 2546056,
-        "output_tokens": 11539,
-        "uncached_input_tokens": 83283,
+        "input_tokens": 3231631,
+        "cached_input_tokens": 3142191,
+        "output_tokens": 13049,
+        "uncached_input_tokens": 89440,
         "first_observed_input_tokens": 18690,
-        "total_tokens": 2640878
+        "total_tokens": 3244680
       }
     },
     {
@@ -26,17 +26,17 @@
     {
       "role": "/root/marketqa",
       "usage": {
-        "input_tokens": 330492,
-        "cached_input_tokens": 315330,
-        "output_tokens": 3306,
-        "uncached_input_tokens": 15162,
+        "input_tokens": 435902,
+        "cached_input_tokens": 417315,
+        "output_tokens": 3662,
+        "uncached_input_tokens": 18587,
         "first_observed_input_tokens": 18483,
-        "total_tokens": 333798
+        "total_tokens": 439564
       },
       "rework_count": 0
     }
   ],
-  "known_total": 3222319,
+  "known_total": 3931887,
   "dispatch_metrics": {
     "dispatches": 2,
     "missing_first_inputs": 0,

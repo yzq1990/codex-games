@@ -552,6 +552,21 @@
       "node",
       "--test",
       "tests/qa-market.mjs"
+    ],
+    "qa-input": [
+      "node",
+      "--test",
+      "tests/qa-input.mjs"
+    ],
+    "qa-mill": [
+      "node",
+      "--test",
+      "tests/qa-mill.mjs"
+    ],
+    "qa-atlas": [
+      "node",
+      "--test",
+      "tests/qa-atlas.mjs"
     ]
   },
   "build": [
@@ -573,7 +588,10 @@
       "v-03",
       "v-04",
       "v-05",
-      "qa-market"
+      "qa-market",
+      "qa-input",
+      "qa-mill",
+      "qa-atlas"
     ],
     "compat": [
       "d-02",

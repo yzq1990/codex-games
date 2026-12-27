@@ -193,6 +193,7 @@ export function createChapter(
             青菜: l.veg,
             谷子: yard().grain,
             禽蛋: yard().eggs,
+            谷香蛋饼: Number(yard().meal===1),
             菜种: Number(l.seed && l.harvested),
             铜钱: field?.().coins() ?? state.bag.铜钱 ?? 0,
           })
@@ -218,7 +219,7 @@ export function createChapter(
     }
     if (key === 'KeyJ')
       content +=
-        '<p>剿匪 · 黑风寨　皇城南门往西 34 米，再向北 16 米，进入演武场按 E 挑战。</p>'
+        `<h3>石磨坊 · ${['备料','已包好','今日已交饼'][yard().meal]}</h3><p>小院往北十米，用两份谷、一枚蛋摊饼。每天可做一张，到南市交给当前客人，占一单。没送完可留到明天。</p>`
     const c = collection()
     if (key === 'KeyB' || key === 'KeyK') {
       content +=
@@ -240,7 +241,7 @@ export function createChapter(
     }
     if (key === 'KeyJ')
       content +=
-        '<p>按 T 前往兵器坊，可领行装、购置与磨炼兵器。</p>'
+        `<p>按 ${keyLabel('KeyT')} 跟着路标送饼。雨天多得四文，熟客每级多付两文。</p>`
     content += field?.().journal(key) ?? ''
     const ui = open(tabs[key], content)
     if (manage && (key === 'KeyB' || key === 'KeyK'))
@@ -254,9 +255,10 @@ export function createChapter(
   }
   let destination: Place | keyof typeof yardPlaces | undefined
   const nav = quest.querySelector('nav')!
-  for (const [id, label] of [['farm','农事'], ['yard','小院'], ['stall','摆摊'], ['river','钓鱼'], ['kitchen','煮汤'], ['market','赶集']] as const) {
+  for (const [id, label] of [['farm','农事'], ['yard','小院'], ['mill','送饼'], ['stall','摆摊'], ['river','钓鱼'], ['kitchen','煮汤'], ['market','赶集']] as const) {
     const button = document.createElement('button')
     button.textContent = label
+    button.dataset.route = id
     button.setAttribute('aria-pressed', String(id === 'farm'))
     button.onclick = () => {
       destination = id === 'farm' ? undefined : id
@@ -294,12 +296,18 @@ export function createChapter(
     const f = folk()
     const price = prices(market(),worldMinutes())
     const farm = errand(l, worldMinutes(), f.gifted,price.vegetables)
-    const task = destination ? routes[destination] : farm
+    const y = yard()
+    // Resolve from the ledger on every frame, including after re-entering the village.
+    const baking = destination === 'mill'
+    const task = baking && y.meal === 1 ? routes.stall : destination ? routes[destination] : farm
     const step = ['harvest','sell','seed','sleep'].indexOf(farm.action)
     const closed = worldMinutes() < 360 || worldMinutes() >= 1080
-    const y = yard()
     const buyer = quote(y,l.day,f.favor)
-    const detail = destination === 'yard'
+    const detail = baking
+      ? y.meal === 2 ? '今日已交饼，明日再开磨'
+      : y.meal === 1 ? closed || y.sales >= buyer.limit ? '饼已包好，明早六点再送' : '把蛋饼交给' + buyer.customer
+      : '备两份谷、一枚蛋，到石磨坊摊饼'
+      : destination === 'yard'
       ? ['留一份谷子播种','给谷田浇水','隔夜可收谷','谷子熟了，去收割'][y.crop] + (y.nest ? ' · 待捡蛋' : y.fed ? ' · 已喂' : ' · 待喂')
       : destination === 'stall' ? (closed ? '明早六点开市' : y.sales >= buyer.limit ? '今日已售罄' : buyer.customer + '想买' + (buyer.wants === 'egg' ? '蛋' : '谷子') + ' · ' + y.sales + '/' + buyer.limit)
       : destination === 'river' ? '今日已钓 ' + f.caught + '/3 尾 · ' + (f.caught < 3 ? '桥南借竿' : '明日再来')
@@ -313,7 +321,7 @@ export function createChapter(
     if (title.textContent !== task.name) title.textContent = task.name
     if (goal.textContent !== detail) goal.textContent = detail
     const bar = quest.querySelector('progress')!
-    const value = destination === 'yard' ? y.crop * 100 / 3
+    const value = baking ? y.meal * 50 : destination === 'yard' ? y.crop * 100 / 3
       : destination === 'stall' ? y.sales * 100 / buyer.limit
       : destination === 'river' ? f.caught * 100 / 3
       : destination === 'kitchen' ? (f.gifted ? 100 : f.soup ? 75 : (Number(f.fish > 0) + Number(l.veg > 0))*25)
@@ -331,6 +339,9 @@ export function createChapter(
   }
   return {
     message,
+    trackMeal() {
+      nav.querySelector<HTMLButtonElement>('[data-route=mill]')!.click()
+    },
     setTravelling(active: boolean) {
       root.inert = active
       if (active) for (const { mesh } of models) mesh.visible = false

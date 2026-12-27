@@ -1,0 +1,11 @@
+✔ 河湖、瀑布和雾滴覆盖范围与资源回收 (1.926792ms)
+✔ 昼夜天气按游戏时钟循环，雨不会进入地下 (0.349ms)
+ℹ {"morning":{"minutes":480,"period":"白昼","weather":"晴","daylight":1,"twilight":0,"rain":0,"fog":0},"rain":{"minutes":840,"period":"白昼","weather":"雨","daylight":1,"twilight":0,"rain":1,"fog":0.6},"night":{"minutes":1200,"period":"夜晚","weather":"晴","daylight":0,"twilight":0,"rain":0,"fog":0},"cave":{"minutes":840,"period":"白昼","weather":"洞中","daylight":1,"twilight":0,"rain":0,"fog":0}}
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 54.774333

@@ -1,0 +1,23 @@
+Port 5173 is in use, trying another one...
+KeyW [ -34, -2.4 ] [ -34, -2.4 ]
+KeyS [ -34, -0.7 ] [ -34, -0.7 ]
+KeyA [ -35.7, -0.7 ] [ -35.7, -0.7 ]
+KeyD [ -33.9, -0.7 ] [ -33.9, -0.7 ]
+diagonal [ -31.493, -1.407 ] [ -31.493, -1.407 ]
+release intercepted by widget [ -31.493, -2.607 ] [ -31.493, -2.607 ]
+pagehide [ -31.493, -1.507 ] [ -31.493, -1.507 ]
+missing physical code [ -31.493, -2.407 ] [ -31.493, -2.407 ]
+Command [ -31.493, -3.307 ] [ -31.493, -3.307 ]
+blur then stale repeat [ -31.493, -4.207 ] [ -31.493, -4.207 ]
+long hold [ -31.493, 2.993 ] [ -31.493, 2.993 ]
+repeat stream stopped without release [ -31.493, -2.507 ] [ -31.493, -2.507 ]
+visibility change [ -30.493, -2.507 ] [ -30.493, -2.507 ]
+✔ 探索移动松键、组合键、焦点和丢失释放事件 (10757.218833ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 10942.97825

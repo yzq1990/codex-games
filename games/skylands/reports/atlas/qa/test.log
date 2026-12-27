@@ -1,0 +1,15 @@
+✔ atlas surface wide=false open=false (0.75725ms)
+✔ atlas sky wide=false open=false (0.11725ms)
+✔ atlas sky wide=true open=false (0.056917ms)
+✔ atlas depths wide=false open=false (0.068958ms)
+✔ atlas depths wide=false open=true (0.058417ms)
+✔ local map labels clear the player and respect the mine lock (1.444ms)
+✔ tracked merchant is highlighted independently of adjacent labels (0.101666ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 53.988917

@@ -1,0 +1,16 @@
+
+> skylands@1.0.0-rc.1 test
+> tsc --noEmit && node --test tests/architecture.mjs
+
+86 tasks, 10 roles, next: []
+✔ 任务有明确负责人、验收条件和独立行为测试入口 (2.144334ms)
+✔ 分组互斥且完整，每个生效的测试都有 QA 写入任务 (0.3775ms)
+✔ 复用工作室检查真实队列、六项交接、并发与权限 (201.154666ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 234.114333

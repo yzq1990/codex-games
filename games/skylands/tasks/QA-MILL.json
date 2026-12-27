@@ -1,0 +1,44 @@
+{
+  "id": "QA-MILL",
+  "owner": "qa",
+  "status": "done",
+  "goal": "磨坊备餐、南市交饼与买卖平衡",
+  "depends_on": [
+    "QA-INPUT"
+  ],
+  "read": [
+    "src/systems/yard.ts",
+    "src/main.ts",
+    "docs/STATE.md"
+  ],
+  "write": [
+    "tests/qa-mill.mjs",
+    "tests/economy.test.ts",
+    "reports/mill"
+  ],
+  "acceptance": [
+    "实走小院、磨坊、南市，刷新不重领，晴雨与跨日、旧档和三槽隔离，留双尺寸截图"
+  ],
+  "check": "qa-mill",
+  "brief": {
+    "kind": "test",
+    "decisions": [
+      "SKY-028，沿用同一小院账目和六位顾客，避免重复支付"
+    ],
+    "pitfalls": [
+      "旧版谷子倒卖盈利，注意持饼跨日及闭市"
+    ],
+    "user_requirements": [
+      "根据games/skylands/skills下的每个技能, 依次串行进行丰富游戏玩法"
+    ]
+  },
+  "evidence": [
+    "reports/mill/README.md",
+    "reports/mill/qa/QA.md",
+    "reports/mill/qa/walk1.log",
+    "reports/mill/test.log",
+    "reports/mill/game.log",
+    "reports/mill/build.log",
+    "reports/mill/usage.json"
+  ]
+}

@@ -1,0 +1,27 @@
+✖ 只倒卖谷子不应盈利 (1.110791ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 46.459375
+
+✖ failing tests:
+
+test at tests/economy.test.ts:6:1
+✖ 只倒卖谷子不应盈利 (1.110791ms)
+  AssertionError [ERR_ASSERTION]: 倒卖 30 天后有 629 文
+      at TestContext.<anonymous> (file:///Users/yu/code/vibe-coding/codex-gen-games/games/skylands/tests/economy.test.ts:24:10)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.start (node:internal/test_runner/test:1292:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

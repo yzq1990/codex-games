@@ -1,7 +1,7 @@
 {
   "id": "QA-MARKET",
   "owner": "qa",
-  "status": "ready",
+  "status": "done",
   "goal": "独立验收溪市与南市有限库存、天气、供需、跨日与失败回滚",
   "depends_on": [
     "QA-CURRENT",
@@ -19,7 +19,11 @@
   "write": [
     "tests/qa-market.mjs",
     "reports/p1/walk.mjs",
-    "reports/p1/walk.log"
+    "reports/p1/walk.log",
+    "reports/p1/weather.mjs",
+    "reports/p1/life/walk.mjs",
+    "reports/p1/life/folk-route.mjs",
+    "reports/p1/life/delivery-route.mjs"
   ],
   "acceptance": [
     "对照晴雨、玩家送货和缺席，库存与价格、两日和存档一致",
@@ -38,5 +42,12 @@
       "先执行P0, 再执行P1, 先做这两个, 其余的不做"
     ]
   },
-  "evidence": []
+  "evidence": [
+    "reports/p1/README.md",
+    "reports/p1/unit.log",
+    "reports/p1/walk.log",
+    "reports/p1/weather.log",
+    "reports/p1/game.log",
+    "reports/p1/build.log"
+  ]
 }

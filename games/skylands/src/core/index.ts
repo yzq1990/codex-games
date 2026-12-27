@@ -47,6 +47,11 @@ async function start(host: HTMLElement): Promise<Engine> {
   let nextFrame = 0
   let needsRedraw = true
   let limit = options.limit
+  // A background tab can receive no animation frames until it is visible again.
+  function resetClock() {
+    last = performance.now()
+    accumulated = nextFrame = 0
+  }
   function render(now: number) {
     if (disposed) return
     if (limit !== options.limit) {
@@ -112,6 +117,7 @@ async function start(host: HTMLElement): Promise<Engine> {
     engines.delete(host)
     cancelAnimationFrame(frame)
     observer.disconnect()
+    document.removeEventListener('visibilitychange', resetClock)
     window.removeEventListener('resize', resize)
     window.removeEventListener('skylands-options', resize)
     canvas.remove()
@@ -125,6 +131,7 @@ async function start(host: HTMLElement): Promise<Engine> {
     host.append(canvas)
     resize()
     observer.observe(host)
+    document.addEventListener('visibilitychange', resetClock)
     window.addEventListener('resize', resize)
     window.addEventListener('skylands-options', resize)
     frame = requestAnimationFrame(render)

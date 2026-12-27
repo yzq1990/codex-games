@@ -1,0 +1,18 @@
+
+> skylands@1.0.0-rc.1 dev
+> vite --host 127.0.0.1 --port 5192 --strictPort
+
+
+  VITE v7.3.1  ready in 38 ms
+
+  ➜  Local:   http://127.0.0.1:5192/
+4:10:26 AM [vite] (client) page reload index.html
+4:10:26 AM [vite] (client) page reload src/core/map.ts
+4:10:26 AM [vite] (client) page reload src/core/chart.ts
+4:10:26 AM [vite] (client) page reload src/systems/cartography.ts
+4:10:26 AM [vite] (client) page reload src/systems/field.ts
+4:10:38 AM [vite] (client) page reload src/systems/field.ts
+4:10:47 AM [vite] (client) page reload src/core/map.ts
+4:10:47 AM [vite] (client) page reload src/systems/field.ts
+4:10:47 AM [vite] (client) page reload src/core/chart.ts
+4:10:47 AM [vite] (client) page reload src/systems/cartography.ts

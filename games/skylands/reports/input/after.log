@@ -1,0 +1,22 @@
+KeyW [ -34, -2.3 ] [ -34, -2.3 ]
+KeyS [ -34, -0.5 ] [ -34, -0.5 ]
+KeyA [ -35.7, -0.5 ] [ -35.7, -0.5 ]
+KeyD [ -33.9, -0.5 ] [ -33.9, -0.5 ]
+diagonal [ -31.493, -1.207 ] [ -31.493, -1.207 ]
+release intercepted by widget [ -31.493, -2.407 ] [ -31.493, -2.407 ]
+pagehide [ -31.493, -1.307 ] [ -31.493, -1.307 ]
+missing physical code [ -31.493, -2.207 ] [ -31.493, -2.207 ]
+Command [ -31.493, -3.107 ] [ -31.493, -3.107 ]
+blur then stale repeat [ -31.493, -4.007 ] [ -31.493, -4.007 ]
+long hold [ -31.493, 3.193 ] [ -31.493, 3.193 ]
+repeat stream stopped without release [ -31.493, -2.307 ] [ -31.493, -2.307 ]
+visibility change [ -30.493, -2.307 ] [ -30.493, -2.307 ]
+✔ 探索移动松键、组合键、焦点和丢失释放事件 (10669.961916ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 10800.365667

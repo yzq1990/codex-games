@@ -21,7 +21,10 @@
   "read": [
     "docs/STATE.md",
     "studio.json",
-    "tests/qa-market.mjs"
+    "tests/qa-market.mjs",
+    "tests/qa-input.mjs",
+    "tests/qa-mill.mjs",
+    "tests/qa-atlas.mjs"
   ],
   "write": [
     "tests/life-01.mjs",

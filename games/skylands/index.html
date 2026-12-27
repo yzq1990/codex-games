@@ -78,6 +78,10 @@
     aside small {
       color: #ead3a2;
     }
+    aside small i { font-style: normal; color: #ffd368 }
+    aside small i:nth-child(2) { color: #ff6746 }
+    aside small i:last-child { color: #5affee }
+    aside #map + small { letter-spacing: 0; white-space: nowrap }
     #location {
       color: #fff1cf;
       letter-spacing: 0.2em;
@@ -176,7 +180,7 @@
       padding: 10px;
     }
     #map {
-      width: clamp(135px, 17vw, 220px);
+      width: min(42vw, clamp(180px, 19vw, 240px));
       display: block;
     }
     #prompt {
@@ -377,7 +381,7 @@
     <aside>
       <strong id="location"></strong
       ><canvas id="map" width="440" height="304"></canvas
-      ><small>金方通道 · 红点目标</small>
+      ><small><i>■</i> 通道　<i>●</i> 任务　<i>●</i> 追踪</small>
     </aside>
     <div id="prompt" role="status"></div>
     <footer>

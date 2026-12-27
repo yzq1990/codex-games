@@ -22,7 +22,7 @@ type Settings = typeof defaultSettings
 export const actions: Record<string,string> = {
   KeyW: '向前', KeyS: '向后', KeyA: '向左', KeyD: '向右',
   KeyE: '交互', Space: '跳跃 / 闪避', ShiftLeft: '疾行 / 闪避', KeyR: '返回安全点',
-  KeyJ: '任务 / 连斩', KeyK: '武学 / 格挡', KeyQ: '横扫', KeyT: '兵器坊',
+  KeyJ: '任务 / 连斩', KeyK: '武学 / 格挡', KeyQ: '横扫', KeyT: '追踪送饼',
   KeyB: '背包', KeyC: '角色', KeyM: '舆图 / 战斗静音',
 }
 const codes = Object.keys(actions)

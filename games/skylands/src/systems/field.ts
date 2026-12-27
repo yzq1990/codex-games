@@ -1,3 +1,5 @@
+import { localMarks, stops, atlasLabels } from './cartography.ts'
+import { chartSVG } from '../core/chart.ts'
 import * as T from 'three'
 import { sites, routes, type Site } from '../../data/entities/field.ts'
 import { world, islands } from '../../data/layers/index.ts'
@@ -31,7 +33,8 @@ export function createField(
     history.filter((f) => !f.startsWith('clock:') && !f.startsWith('pin:')),
   )
   const has = (id: string) => flags.has(id)
-  const destinations = [...sites, ...routes]
+  const destinations = [...sites, ...routes, ...stops]
+  let target: {x:number; z:number} | undefined
   let pin = destinations.find((p) => history.includes('pin:' + p.id))
   setWorldMinutes(
     Number(history.find((f) => f.startsWith('clock:'))?.slice(6) ?? 480),
@@ -423,52 +426,15 @@ export function createField(
     function render() {
       const laterToday = [5, 8, 14, 17, 20].filter((h) => h * 60 > worldMinutes())
       const points = sites.filter(visible)
-      const local = points.filter((p) => p.layer === tab)
-      const pads = routes.filter((a) => a.layer === tab)
+      const pads = [...routes,...stops].filter((a) => a.layer === tab)
       const wide = tab === 'sky' && overview
       const big = tab === 'sky' && !wide
-      const cx = big ? islands[0][0] : tab === 'surface' ? -8 : 0
-      const cz = wide ? 0 : big ? -39 : tab === 'surface' ? -70 : -20
-      const scale = wide ? 0.66 : big ? 4 : tab === 'surface' ? 2.05 : 5.4
+      const cx = big ? islands[0][0] : 0
+      const cz = wide ? 0 : big ? -39 : tab === 'surface' ? -65 : -20
+      const scale = wide ? 0.66 : big ? 3.6 : tab === 'surface' ? 1.9 : 5.4
       const u = (a: number) => 260 + (a - cx) * scale,
         v = (b: number) => 190 + (b - cz) * scale
-      const line = (a: number, b: number, c: number, e: number) =>
-        '<line x1="' +
-        u(a) +
-        '" y1="' +
-        v(b) +
-        '" x2="' +
-        u(c) +
-        '" y2="' +
-        v(e) +
-        '" stroke="#78af9f" stroke-width="6" opacity=".5"/>'
-      const road = wide
-        ? line(islands[0][0], 0, islands[2][0], 0) +
-          islands
-            .map(
-              ([a], i) =>
-                '<circle cx="' +
-                u(a) +
-                '" cy="190" r="74" fill="#4d918577" stroke="#80b8a8"/><text x="' +
-                u(a) +
-                '" y="168" text-anchor="middle">' +
-                ['西岭驿', '石梁岭', '山道关口'][i] +
-                '</text>',
-            )
-            .join('')
-        : big
-          ? [-34, 0, 34].map((a) => line(cx + a, 0, cx + a, -73)).join('') +
-            [-16, -35, -54, -73]
-              .map((b) => line(cx - 34, b, cx + 34, b))
-              .join('')
-          : tab === 'surface'
-            ? line(-40, 0, 40, 0) +
-              line(-34, 0, -34, -144) +
-              line(-47, -51, -21, -51)
-            : line(-30, 0, 30, 0) +
-              line(-22, 0, -14, -14) +
-              line(-14, -14, 14, -14) +
-              line(0, -14, 0, has('ruin') ? -44 : -25)
+      const road = `<g transform="translate(${u(0)} ${v(0)}) scale(${scale})">${chartSVG(tab,has('ruin'))}</g>`
       body.innerHTML =
         '<div><div class="tabs">' +
         layers
@@ -489,62 +455,20 @@ export function createField(
             '</button>'
           : '') +
         '</div>' +
-        '<svg viewBox="0 0 520 380" aria-label="北朝上，数字对应地点序号"><text x="20" y="32">↑ 北　' +
-        (big ? '西岭详图 · 向东过桥至山道关口' : names[tab]) +
-        '</text>' +
-        road +
-        pads
-          .map(
-            (r) =>
-              '<rect x="' +
-              (u(r.x) - 5) +
-              '" y="' +
-              (v(r.z) - 5) +
-              '" width="10" height="10" fill="#ffe58c"/>',
-          )
-          .join('') +
-        world.portals
-          .filter((t) => t.from.layer === tab)
-          .map((t) => {
-            const [a, , b] = world.layers[tab].anchors[t.from.id]
-            return (
-              '<text x="' +
-              u(a) +
-              '" y="' +
-              (v(b) + 24) +
-              '" text-anchor="middle">↗ ' +
-              names[t.to.layer] +
-              '</text>'
-            )
-          })
-          .join('') +
-        (wide ? [] : local)
-          .map(
-            (p) =>
-              '<g data-track="' +
-              p.id +
-              '" transform="translate(' +
-              u(p.x) +
-              ' ' +
-              v(p.z) +
-              ')"><title>' +
-              p.name +
-              '</title><circle r="12" fill="' +
-              (pin === p ? '#ff9866' : '#ffe3a6') +
-              '"/><text text-anchor="middle" y="5" fill="#16393d">' +
-              (points.indexOf(p) + 1) +
-              '</text></g>',
-          )
-          .join('') +
+        '<svg viewBox="0 0 520 380" aria-label="北朝上，点击地名追踪">' +
+        road + '<text x="15" y="26" font-size="17">↑ 北</text>' +
+        (tab === 'surface' ? '<text x="211" y="98">登云阶</text><text x="350" y="145">湖面</text>' : '') +
+        (wide ? '<text x="260" y="80" text-anchor="middle">西岭驿　·　过桥向东至山道关口</text><text x="158" y="176">西石桥</text><text x="319" y="176">东石桥</text><text x="391" y="165">山道关口</text>' : '') +
+        atlasLabels(tab,wide,has('ruin'),u,v,pin?.id) +
         (layer === tab
           ? '<circle cx="' +
             u(x) +
             '" cy="' +
             v(z) +
-            '" r="7" fill="#61fff2" stroke="white" stroke-width="2"/>'
+            '" pointer-events="none" r="7" fill="#61fff2" stroke="white" stroke-width="2"/>'
           : '') +
         '</svg>' +
-        '<p>青点为当前位置　·　方块为路标　·　选地点追踪</p>' +
+        '<p>青点为当前位置　·　金方为通道　·　点地名追踪</p>' +
         '<h3>沿路寻访</h3><div class="tabs">' +
         pads
           .map(
@@ -577,8 +501,6 @@ export function createField(
                     '<button data-track="' +
                     p.id +
                     '"><b>' +
-                    (points.indexOf(p) + 1) +
-                    '　' +
                     p.name +
                     '</b><span>' +
                     (has(p.id) ? '✓ ' : '') +
@@ -662,6 +584,7 @@ export function createField(
           api.save(0, 0)
         }
     let msg = clock()
+    target = undefined
     if (pin) {
       let dest: { name: string; x: number; z: number } = pin
       if (pin.layer !== layer) {
@@ -673,6 +596,7 @@ export function createField(
         const [x, , z] = world.layers[layer].anchors[next.from.id]
         dest = { name: '前往' + names[next.to.layer], x, z }
       }
+      target = dest
       const dir = Math.round(
         ((Math.atan2(dest.x - x, z - dest.z) - yaw) * 4) / Math.PI,
       )
@@ -697,6 +621,8 @@ export function createField(
     )
   }
   return {
+    marks:localMarks,
+    get target() { return target },
     get locked() {
       return !has('ruin')
     },

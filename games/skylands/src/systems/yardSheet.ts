@@ -1,12 +1,16 @@
+import { climate } from '../effects/weather.ts'
 import { prices, room, type Market } from './market.ts'
 import { sheet } from '../core/settings.ts'
-import { isOpen, quote, type Work, type Yard } from './yard.ts'
+import { grainCost, isOpen, quote, type Work, type Yard } from './yard.ts'
 
 type Ledger = { market: Market; yard: Yard; coins: number; day: number; favor: number; minutes: number }
 
 // The sky and foothills stay fixed. Ears of millet, birds, gate and awning
 // reflect the current household, without loading extra scene assets.
-function landscape(y: Yard, market: boolean) {
+function landscape(y: Yard, market: boolean, minutes: number) {
+  const {period, weather, daylight} = climate(Math.floor(minutes), 'surface')
+  const drizzle = weather === '雨' ? Array.from({length:42}, (_,i) =>
+    `<path d="M${i*12} ${(i*37)%97}l-4 10" stroke="#def6ff" stroke-width="1.6"/>`).join('') : ''
   const millet = Array.from({ length: 12 }, (_, i) => {
     const h = [0, 6, 12, 24][y.crop] + (i % 3) * 2
     return `<g transform="translate(${29 + 11*i} ${95 - i%2*7})">
@@ -50,17 +54,22 @@ function landscape(y: Yard, market: boolean) {
     </g>
     ${y.duck ? `<path d="M222 86q19 3 19-8h8q1 16-12 16t-15-8" fill="#fff6cd"/>
       <circle cx="245" cy="78" r="6" fill="#255a4c"/><path d="M250 78h8v3h-8Z" fill="#d67b2d"/>` : ''}
+    <rect width="480" height="105" fill="#142938" opacity="${(1-daylight)*.58+(drizzle ? .2 : 0)}"/>
+    ${drizzle}
+    <rect x="8" y="8" width="94" height="24" rx="4" fill="#183936"/>
+    <text x="55" y="25" font-size="14" text-anchor="middle" fill="#fff2c4">${period} · ${weather}</text>
   </svg>`
 }
 
 export function openYard(
-  place: 'yard' | 'stall',
+  place: 'yard' | 'stall' | 'mill',
   get: () => Ledger,
   run: (action: Work) => boolean,
   clear: () => void,
 ) {
   if (document.querySelector('#yard[open]')) return
   clear()
+  const mill = place === 'mill'
   const market = place === 'stall'
   const dialog = sheet('yard', '', '', '<div class="yard-view"></div><div class="yard-grid"></div>')
   const view = dialog.querySelector<HTMLElement>('.yard-view')!
@@ -81,12 +90,12 @@ export function openYard(
     const open = isOpen(minutes)
     const sold = y.sales >= q.limit
     dialog.querySelector('small')!.textContent = (market ? '县门南市' : '溪头村') + '　/　第' + day + '日'
-    dialog.querySelector('h2')!.textContent = market ? '自家货摊' : y.house ? '我的小院' : '借住的小院'
-    view.innerHTML = landscape(y, market) + `<div class="yard-stock">
+    dialog.querySelector('h2')!.textContent = mill ? '石磨坊 · 谷香蛋饼' : market ? '自家货摊' : y.house ? '我的小院' : '借住的小院'
+    view.innerHTML = landscape(y, market, minutes) + `<div class="yard-stock">
       <span>铜钱<b>${coins} 文</b></span><span>谷子<b>${y.grain} 份</b></span>
       <span>禽蛋<b>${y.eggs} 枚</b></span><span>${market?'今日成交':'窝中待捡'}<b>${market ? y.sales + ' / ' + q.limit : y.nest + ' 枚'}</b></span>
     </div>`
-    message.textContent = note || (!market && !confirm && day===1 && !y.crop && !y.fed ? '播种、浇水、喂鸡，歇一夜就能收谷捡蛋。' : '')
+    message.textContent = note || (!mill && !market && !confirm && day===1 && !y.crop && !y.fed ? '播种、浇水、喂鸡，歇一夜就能收谷捡蛋。' : '')
     grid.replaceChildren()
     function button(id: Work | 'confirm' | 'cancel', label: string, detail: string, disabled=false, bright=false) {
       const b = document.createElement('button')
@@ -104,7 +113,9 @@ export function openYard(
           sow: '谷种下了地，还要浇水才能长好。', water: rate.rain ? '雨水润田，这一茬多收一份谷。' : '地已浇透，明早就能收谷。',
           reap: `收下 ${harvest} 份谷子。留点口粮给家禽吧。`,
           collect: `捡了 ${y.nest} 枚禽蛋，可以带去县门南市摆摊。`,
-          feed: '食槽添满了，明早来窝里捡蛋吧。', buy: '花了 4 文，添了两份谷子。',
+          feed: '食槽添满了，明早来窝里捡蛋吧。', buy: `花了 ${grainCost} 文，添了两份谷子。`,
+          bake: '蛋饼包好了。沿石路向北走十一米，到自家摊位交饼。',
+          deliver: `${q.customer}付了 ${q.meal} 文。「${q.thanks}」`,
           rest: `天亮了。${y.fed ? '窝里添了 ' + (y.duck ? 3 : 1) + ' 枚蛋。' : ''}${y.crop === 2 ? '谷子熟了。' : ''}`,
           duck: '添了一只鸭，往后每天喂两份谷子。', house: '房契已收好。往后每茬收七份谷，每日能做五笔生意。',
           egg: `${q.customer}付了 ${q.egg} 文，买走一枚蛋。`,
@@ -118,11 +129,20 @@ export function openYard(
       view.insertAdjacentHTML('beforeend', '<p>付一百文买下小院？从此每茬收七份谷，每日可做五笔生意。</p>')
       button('cancel','再想想','暂不付钱')
       button('confirm','立契置屋','付 100 文',coins < 100,true)
+    } else if (mill) {
+      const need = [y.grain<2 ? '谷子' : '', !y.eggs ? '禽蛋' : ''].filter(Boolean).join('、')
+      const order = y.meal===2 ? '今日的饼已送到。明早再来开磨。'
+        : sold || !open ? '客人已散，包好的饼可以留到明早。'
+        : `${q.customer}在南市等饭，眼下出 ${q.meal} 文。`
+      view.insertAdjacentHTML('beforeend', `<p>${order}</p><div class="yard-ledger">磨谷调浆，打入鲜蛋，翻面烙至金黄。<br>每日一张，交饼占一笔摊位生意。<br>雨天多给 4 文，每级交情多给 2 文。</div>`)
+      button('bake',y.meal===2?'今日已交饼':y.meal?'已包好 · 去南市':'摊一张蛋饼',
+        y.meal ? y.meal===1 ? '沿石路北行十一米' : '明日可再做' : need ? '回小院备齐'+need : '用 2 份谷、1 枚蛋',!!y.meal || !!need,true)
     } else if (market) {
       const closed = !open || sold
       const invitation = !open ? '早六点开市，傍晚六点收摊。' : sold ? '今日客人已散，明早再来摆摊。' :
         `${q.customer}「${q.line}」`
       view.insertAdjacentHTML('beforeend', `<p>${invitation}</p><div class="yard-ledger">${rate.rain?"雨中谷贵蛋贱":"市存"} · 谷 ${stock.grain*2} 份 · 蛋 ${stock.egg} 枚<br>${!closed ? (q.visits ? '回头客' : '新客') + ' · 求购' + (q.wants === 'egg' ? '禽蛋' : '谷子') + '<br>' : ''}按需成交 ${y.orders} 笔　·　${y.orders>=3?'熟客每单多付 1 文':'满三笔，往后每单多得 1 文'}<br>${favor>=2?'桂婶引荐，每单多得 2 文':'给桂婶送两回汤，她会帮你揽客'}</div>`)
+      if (y.meal===1) button('deliver','交谷香蛋饼',closed ? '明早再来' : `得 ${q.meal} 文 · ${q.visits<3?'交情 +1':'老主顾'}`,closed,true)
       button('egg','卖一枚蛋',`${room(stock,'egg')?'得 '+q.egg+' 文':'已收足'}`,closed || !room(stock,'egg') || !y.eggs,q.wants==='egg')
       button('grain','卖两份谷',`${room(stock,'grain')?'得 '+q.grain+' 文':'已收足'}`,closed || !room(stock,'grain') || y.grain<2,q.wants==='grain')
     } else {
@@ -132,7 +152,7 @@ export function openYard(
       if (y.crop === 3) button('reap','收割',`得 ${harvest} 份谷`,false,true)
       button('feed',y.fed?'已经喂过':y.duck?'喂鸡鸭':'喂鸡',y.fed?'明早捡蛋':`用 ${feed} 份谷`,y.fed || y.grain < feed,true)
       button('collect','捡蛋',y.nest ? `收 ${y.nest} 枚蛋` : '窝里还没有蛋',!y.nest,!!y.nest)
-      button('buy','添谷',stock.grain?'4 文买 2 份 · 余'+stock.grain+'袋':'售罄 · 明早补货',!stock.grain || coins < 4)
+      button('buy','添谷',stock.grain?grainCost+' 文买 2 份 · 余'+stock.grain+'袋':'售罄 · 明早补货',!stock.grain || coins < grainCost)
       button('duck',y.duck?'已养鸭':'添鸭',y.duck?'鸡鸭共下 3 枚蛋':y.fed?'已喂过，明日再添鸭':'24 文 · 每日多喂 1 份',y.duck || y.fed || coins<24)
       button('house',y.house?'已置屋':'买下小院',y.house?'收谷 7 份 · 摊位 5 单':'100 文 · 增产扩摊',y.house || coins<100)
       button('rest','歇到明早',y.crop===1 ? '还没浇水，谷子不会成熟' : !y.fed ? '还没喂食，明早没有新蛋' : '鸡鸣起身，再忙农事')

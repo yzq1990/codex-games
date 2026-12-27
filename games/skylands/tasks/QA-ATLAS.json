@@ -1,0 +1,10 @@
+{
+  "id":"QA-ATLAS","owner":"qa","status":"ready",
+  "goal":"分区舆图、随行小地图与追踪可读性",
+  "depends_on":["QA-MILL"],
+  "read":["src/core/map.ts","src/systems/field.ts","docs/STATE.md","data/entities/field.ts"],
+  "write":["tests/qa-atlas.mjs","reports/atlas/qa"],
+  "acceptance":["三地舆图和西岭缩放、村口实走、追踪与刷新，检查标注，1440×900 和 390×844 截图"],
+  "evidence":[],"check":"qa-atlas",
+  "brief":{"kind":"test","decisions":["SKY-029，复用地标数据，北朝上，保持石门解锁条件"],"pitfalls":["旧舆图商户数字重叠，村口通道贴近玩家"],"user_requirements":["不同区域的地图再详细些, 对应小地图标注清晰些"]}
+}

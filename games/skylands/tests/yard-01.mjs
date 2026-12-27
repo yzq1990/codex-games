@@ -107,8 +107,10 @@ test('谷价和顾客偏好；购粮、喂养与有房收成',()=>{
   const prices=quote(y,2,0)
   assert.deepEqual([prices.egg,prices.grain,prices.wants],[15,6,'egg'])
   rejected(y,'buy',3)
-  const bought=step(y,'buy',4)
-  assert.equal(bought.cost,4)
+  rejected(y,'buy',4)
+  rejected(y,'buy',15)
+  const bought=step(y,'buy',16)
+  assert.equal(bought.cost,16)
   assert.equal(bought.yard.grain,5)
   const fed=step(y,'feed').yard
   rejected(fed,'duck',100)

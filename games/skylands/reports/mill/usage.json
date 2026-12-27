@@ -1,0 +1,35 @@
+{
+  "sessions": [
+    {
+      "role": "producer",
+      "usage": {
+        "input_tokens": 4436967,
+        "cached_input_tokens": 4331668,
+        "output_tokens": 15142,
+        "uncached_input_tokens": 105299,
+        "first_observed_input_tokens": 18676,
+        "total_tokens": 4452109
+      }
+    },
+    {
+      "role": "/root/millqa",
+      "usage": {
+        "input_tokens": 364864,
+        "cached_input_tokens": 330531,
+        "output_tokens": 2754,
+        "uncached_input_tokens": 34333,
+        "first_observed_input_tokens": 18537,
+        "total_tokens": 367618
+      },
+      "rework_count": 0
+    }
+  ],
+  "known_total": 4819727,
+  "dispatch_metrics": {
+    "dispatches": 1,
+    "missing_first_inputs": 0,
+    "mean_first_input_tokens": 18537.0,
+    "rework_count": 0,
+    "mean_reworks": 0.0
+  }
+}

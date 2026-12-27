@@ -159,7 +159,29 @@ export function startGame(engine: Engine, build: Terrain) {
     disposed = false
   const keys = new Set<string>()
   const pending = new Set<string>()
+  // Only arm a watchdog after a steady stream of native key repeats.
+  // A single keydown can be a valid long hold (repeat disabled, or a chord).
+  let repeating = '', lastRepeat = 0, repeatTimer = 0
+  function stopRepeat() {
+    window.clearTimeout(repeatTimer)
+    repeating = ''
+  }
+  function watchRepeat(code: string) {
+    if (!keys.has(code) || !['KeyW', 'KeyA', 'KeyS', 'KeyD'].includes(code)) return
+    const now = performance.now()
+    const interval = now - lastRepeat
+    if (repeating === code && interval < 160) {
+      window.clearTimeout(repeatTimer)
+      repeatTimer = window.setTimeout(() => {
+        keys.delete(code)
+        repeating = ''
+      }, Math.max(350, interval * 5))
+    }
+    repeating = code
+    lastRepeat = now
+  }
   const clear = () => {
+    stopRepeat()
     keys.clear()
     pending.clear()
   }
@@ -293,7 +315,7 @@ export function startGame(engine: Engine, build: Terrain) {
   }
   function manageYard(action:Work) {
     if (action === 'rest') return exchange('sleep')
-    if ((action === 'egg' || action === 'grain') && !isOpen(worldMinutes())) return false
+    if ((action === 'egg' || action === 'grain' || action === 'deliver') && !isOpen(worldMinutes())) return false
     const stock = supply(market,action,worldMinutes(),life.delivered)
     if (!stock) return false
     const result = work(yard,action,field.coins(),life.day,folk.favor,rates(),market.bonus)
@@ -382,6 +404,7 @@ export function startGame(engine: Engine, build: Terrain) {
   }
   let summon = new URLSearchParams(location.search).get('trial') === 'cards'
   let direct = new URLSearchParams(location.search).get('trial') === 'grove'
+  const combatTrial = summon || direct
   const events = new AbortController()
   const options = { signal: events.signal }
   link.addEventListener(
@@ -479,7 +502,8 @@ export function startGame(engine: Engine, build: Terrain) {
         !e.altKey
       ) {
         clear()
-        hallUI.open()
+        if (combatTrial) hallUI.open()
+        else chapter.trackMeal()
         return
       }
       if (
@@ -513,18 +537,37 @@ export function startGame(engine: Engine, build: Terrain) {
       )
         return
       e.preventDefault()
-      if (loading || e.repeat) return
+      if (loading) return
+      if (e.repeat) {
+        watchRepeat(code)
+        return
+      }
       keys.add(code)
       pending.add(code)
     },
     options,
   )
-  window.addEventListener(
-    'keyup',
-    (e) => keys.delete(actionCode(e.code)),
-    options,
-  )
+  // Receive releases before focused controls can consume them. Some embedded
+  // views supply a letter but no physical code on keyup.
+  const capture = { ...options, capture: true }
+  window.addEventListener('keyup', (e) => {
+    const physical = e.code && e.code !== 'Unidentified' ? e.code
+      : /^[a-z]$/i.test(e.key) ? 'Key' + e.key.toUpperCase()
+      : e.keyCode >= 65 && e.keyCode <= 90 ? 'Key' + String.fromCharCode(e.keyCode) : ''
+    const code = actionCode(physical)
+    if (code === repeating) stopRepeat()
+    keys.delete(code)
+    if (e.key === 'Meta') clear()
+  }, capture)
+  window.addEventListener('keydown', (e) => {
+    // Command shortcuts on macOS can swallow the original letter's keyup.
+    if (e.metaKey || e.ctrlKey || e.altKey) clear()
+    else if (!e.repeat) stopRepeat()
+  }, capture)
   window.addEventListener('blur', clear, options)
+  window.addEventListener('pagehide', clear, options)
+  document.addEventListener('visibilitychange', clear, options)
+  events.signal.addEventListener('abort', stopRepeat, {once:true})
   const down = (code: string) => Number(keys.has(code))
 
   async function travel(portal: Portal) {
@@ -671,7 +714,7 @@ export function startGame(engine: Engine, build: Terrain) {
       keyLabel('KeyR') +
       ' 复位　' +
       keyLabel('KeyT') +
-      ' 兵器坊　Esc 暂停　·　' +
+      (combatTrial ? ' 兵器坊' : ' 送饼') + '　Esc 暂停　·　' +
       state
     if (hint.textContent !== controls) hint.textContent = controls
     const before = worldMinutes()
@@ -716,7 +759,7 @@ export function startGame(engine: Engine, build: Terrain) {
               : ''
     const labelText = text.replace(/^E　/, keyLabel('KeyE') + '　')
     if (prompt.textContent !== labelText) prompt.textContent = labelText
-    drawMap(map, layer, x, z, yaw, local)
+    drawMap(map, layer, x, z, yaw, local, field.marks, !field.locked, field.target)
     if (pose.grounded && (summon || (summons && interact))) {
       summon = false
       clear()

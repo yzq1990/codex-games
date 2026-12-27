@@ -4,6 +4,7 @@ import type { Solid } from '../world/region.ts'
 import { worldMinutes } from '../effects/weather.ts'
 
 type YardView = {
+  meal?: number
   duck: boolean
   house: boolean
   crop: 0 | 1 | 2 | 3
@@ -19,6 +20,7 @@ const vermilion = 0xbe3526,
   ink = 0x262330,
   flax = 0xffe5b8
 const signs = [-1, 1]
+const millX = -30.9, millZ = -28
 const stallX = -37.75,
   stallZ = -38.65
 const fieldX = -30.3,
@@ -30,6 +32,31 @@ export function yardBuildings(
   kit: ReturnType<typeof landmarks>,
   solid?: Solid,
 ) {
+  // Roadside griddle and stone mill under an indigo striped awning.
+  box(millX,.53,millZ,1.62,1.06,2.74,timber)
+  box(millX,1.08,millZ,1.83,.13,2.97,bamboo)
+  for (const side of signs) {
+    const z = millZ + 1.28*side
+    box(millX+.7,1.55,z,.16,3.1,.16,timber)
+    box(millX,2.89,z,2.42,.14,.16,timber)
+    kit.lantern(millX-.98,2.5,z)
+  }
+  for(let i=-4;i<=4;i++){
+    const z = millZ + i*.38
+    const dye = i%2 ? 0x245356 : 0x46817c
+    box(millX,3,z,2.55,.13,.38,dye)
+    box(millX-1.2,2.82,z,.12,.33,.38,dye)
+    box(millX-1.2,2.65,z,.13,.06,.38,gold)
+  }
+  for(let i=0;i<4;i++){
+    const angle = i*Math.PI/4
+    box(millX,1.27,millZ-.65,1.18,.25,.5,0x777777,angle)
+    box(millX,1.52,millZ-.65,1.08,.22,.45,0xb2aa96,angle)
+    box(millX,1.18,millZ+.7,1.22,.1,.51,ink,angle)
+  }
+  box(millX,1.78,millZ-.65,.14,.38,.14,timber)
+  box(millX-.32,1.93,millZ-.65,.81,.12,.12,bamboo)
+  solid?.(millX, 0.55, millZ, 1.65, 1.1, 2.75)
   const x = -29.6,
     z = -17
   box(fieldX, 0.042, -18.67, 3.15, 0.085, 6.88, 0xae884e)
@@ -265,6 +292,11 @@ export function attachYard(root: T.InstancedMesh) {
     root.add(mesh)
     return mesh
   }
+  const pancakes = batch('pancakes', (box) => {
+    for (let i=0;i<3;i++) for (let j=0;j<4;j++)
+      box(0,1.31+i*.115,0,.84,.11,.36,i===2?gold:straw,j*Math.PI/4)
+    for (const side of signs) box(.18*side,1.61,.12*side,.14,.025,.07,0xa35821)
+  })
   const buyer = batch('customer', (box) => customer(box, 2))
   let lastVisitor = -1
   function dress(visitor: number) {
@@ -371,6 +403,11 @@ export function attachYard(root: T.InstancedMesh) {
     if (buyer.visible) dress((day - 1 + sales) % 6)
     goods.count = Math.max(0, 27 - Math.ceil((27 * sales) / limit))
     goods.visible = goods.count > 0 && buyer.visible
+    pancakes.visible = state.meal === 1 || (state.meal === 2 && minute < 1080)
+    if (pancakes.visible) {
+      if (state.meal === 1) pancakes.position.set(millX,0,millZ+.7)
+      else pancakes.position.set(stallX,.13,stallZ+.4)
+    }
     house.visible = owned
     feed.visible = fed
     eggs.count = Math.min(6, state.nest)

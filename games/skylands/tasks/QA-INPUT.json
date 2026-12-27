@@ -1,0 +1,42 @@
+{
+  "id": "QA-INPUT",
+  "owner": "qa",
+  "status": "done",
+  "goal": "独立复测探索 WASD 松键后停步",
+  "depends_on": [
+    "QA-MARKET"
+  ],
+  "read": [
+    "src/main.ts",
+    "src/core/settings.ts",
+    "docs/STATE.md"
+  ],
+  "write": [
+    "tests/qa-input.mjs",
+    "reports/input/qa.log"
+  ],
+  "acceptance": [
+    "四方向松键即停，长按和组合键正常，失焦和拦截释放可恢复"
+  ],
+  "check": "qa-input",
+  "brief": {
+    "kind": "test",
+    "decisions": [
+      "沿用项目 docs/STATE.md#checks，检查实际游戏坐标。"
+    ],
+    "pitfalls": [
+      "无头浏览器不会自动产生系统连发，不能仅凭无事件时长判断松键。"
+    ],
+    "user_requirements": [
+      "目前游戏的wasd控制有一些问题, 比如按住w之后会一直往前走, 松开w也不停; debug it"
+    ]
+  },
+  "evidence": [
+    "reports/input/before.log",
+    "reports/input/after.log",
+    "reports/input/qa.log",
+    "reports/input/test.log",
+    "reports/input/game.log",
+    "reports/input/build.log"
+  ]
+}

@@ -1,0 +1,40 @@
+KeyW [ -34, -2.2 ] [ -34, -2.2 ]
+KeyS [ -34, -0.5 ] [ -34, -0.5 ]
+KeyA [ -35.8, -0.5 ] [ -35.8, -0.5 ]
+KeyD [ -34.1, -0.5 ] [ -34.1, -0.5 ]
+diagonal [ -31.693, -1.207 ] [ -31.693, -1.207 ]
+release intercepted by widget [ -31.693, -3.007 ] [ -31.693, -4.507 ]
+✖ 探索移动松键、组合键、焦点和丢失释放事件 (4887.310208ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5084.975042
+
+✖ failing tests:
+
+test at tests/qa-input.mjs:6:1
+✖ 探索移动松键、组合键、焦点和丢失释放事件 (4887.310208ms)
+  AssertionError [ERR_ASSERTION]: release intercepted by widget
+  + actual - expected
+  
+    [
+      -31.693,
+  +   -4.507
+  -   -3.007
+    ]
+  
+      at still (file:///Users/yu/code/vibe-coding/codex-gen-games/games/skylands/tests/qa-input.mjs:27:12)
+      at async TestContext.<anonymous> (file:///Users/yu/code/vibe-coding/codex-gen-games/games/skylands/tests/qa-input.mjs:53:3)
+      at async Test.run (node:internal/test_runner/test:1439:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: [ -31.693, -4.507 ],
+    expected: [ -31.693, -3.007 ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }

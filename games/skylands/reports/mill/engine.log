@@ -1,0 +1,24 @@
+159.0.8154.113 1440x900 @2
+┌─────────┬────────┬───────────┬────────┬────────────────────────────────┐
+│ (index) │ canvas │ listeners │ frames │ memory                         │
+├─────────┼────────┼───────────┼────────┼────────────────────────────────┤
+│ 0       │ 0      │ []        │ 0      │ { geometries: 0, textures: 0 } │
+│ 1       │ 0      │ []        │ 0      │ { geometries: 0, textures: 0 } │
+│ 2       │ 0      │ []        │ 0      │ { geometries: 0, textures: 0 } │
+│ 3       │ 0      │ []        │ 0      │ { geometries: 0, textures: 0 } │
+│ 4       │ 0      │ []        │ 0      │ { geometries: 0, textures: 0 } │
+│ 5       │ 0      │ []        │ 0      │ { geometries: 0, textures: 0 } │
+│ 6       │ 0      │ []        │ 0      │ { geometries: 0, textures: 0 } │
+│ 7       │ 0      │ []        │ 0      │ { geometries: 0, textures: 0 } │
+│ 8       │ 0      │ []        │ 0      │ { geometries: 0, textures: 0 } │
+│ 9       │ 0      │ []        │ 0      │ { geometries: 0, textures: 0 } │
+└─────────┴────────┴───────────┴────────┴────────────────────────────────┘
+✔ 十轮并发启动、渲染及销毁 (1145.905458ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1266.657166

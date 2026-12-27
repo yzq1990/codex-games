@@ -66,9 +66,9 @@ export function pauseMenu(session: Session) {
         <h3>探索</h3>
         <p>${moveLabel()} 移动　·　${keyLabel('ShiftLeft')} 疾行　·　${keyLabel('Space')} 跳跃<br>拖动或左右方向键转向。${keyLabel('KeyR')} 返回最近的安全点并恢复初始朝向，不会清空进度。红点标记目标，金色方块是通往外地的入口。</p>
         <h3>山河舆图</h3><p>按 ${keyLabel('KeyM')} 追踪地点或休息至指定时辰。沿着方向提示步行，过望溪桥向北可登云松观。想找铁匠，去县集西街问问。</p>
-        <h3>行囊与战斗</h3>
+        <h3>行囊与送饼</h3>
         <p>${keyLabel('KeyJ')} 任务　·　${keyLabel('KeyB')} 背包　·　${keyLabel('KeyC')} 角色　·　${keyLabel('KeyK')} 武学<br>
-        ${keyLabel('KeyT')} 打开兵器坊。可领一套行装，换上装备讨伐黑风寨。按住左键连斩，右键抵挡红圈，${keyLabel('ShiftLeft')} 闪避紫圈，1 横扫。</p>`,
+        ${keyLabel('KeyT')} 追踪送饼。小院往北十米就是石磨坊，带两份谷和一枚蛋去摊饼，再到县门南市交货。</p>`,
         )
         break
       case 'reset':

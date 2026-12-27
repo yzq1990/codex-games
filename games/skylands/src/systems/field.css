@@ -23,11 +23,11 @@
   border: 1px solid #679387;
   font: 600 14px system-ui;
 }
-.atlas-body g {
+.atlas-body g[data-track] {
   cursor: pointer;
 }
-.atlas-body g:hover circle {
-  fill: #ff9756;
+.atlas-body g[data-track]:hover rect:last-of-type {
+  fill: #79572e;
 }
 .atlas-body .tabs {
   display: flex;
@@ -100,7 +100,7 @@
     margin-bottom: 8px;
   }
   #atlas .atlas-body svg {
-    max-height: 34vh;
+    max-height: 41vh;
     margin-top: 8px;
   }
   #atlas .atlas-body p {

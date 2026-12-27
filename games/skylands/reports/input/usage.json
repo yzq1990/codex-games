@@ -1,0 +1,59 @@
+{
+  "sessions": [
+    {
+      "role": "producer",
+      "usage": {
+        "input_tokens": 5220533,
+        "cached_input_tokens": 5112407,
+        "output_tokens": 18772,
+        "uncached_input_tokens": 108126,
+        "first_observed_input_tokens": 18690,
+        "total_tokens": 5239305
+      }
+    },
+    {
+      "role": "/root/walk",
+      "usage": {
+        "input_tokens": 246622,
+        "cached_input_tokens": 216981,
+        "output_tokens": 1021,
+        "uncached_input_tokens": 29641,
+        "first_observed_input_tokens": 18397,
+        "total_tokens": 247643
+      },
+      "rework_count": 0
+    },
+    {
+      "role": "/root/marketqa",
+      "usage": {
+        "input_tokens": 435902,
+        "cached_input_tokens": 417315,
+        "output_tokens": 3662,
+        "uncached_input_tokens": 18587,
+        "first_observed_input_tokens": 18483,
+        "total_tokens": 439564
+      },
+      "rework_count": 0
+    },
+    {
+      "role": "/root/inputqa",
+      "usage": {
+        "input_tokens": 150301,
+        "cached_input_tokens": 144526,
+        "output_tokens": 778,
+        "uncached_input_tokens": 5775,
+        "first_observed_input_tokens": 18387,
+        "total_tokens": 151079
+      },
+      "rework_count": 0
+    }
+  ],
+  "known_total": 6077591,
+  "dispatch_metrics": {
+    "dispatches": 3,
+    "missing_first_inputs": 0,
+    "mean_first_input_tokens": 18422.333333333332,
+    "rework_count": 0,
+    "mean_reworks": 0.0
+  }
+}
